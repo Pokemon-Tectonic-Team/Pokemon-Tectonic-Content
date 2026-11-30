@@ -2330,10 +2330,10 @@ Let's.
 Vamos.
 [Map22]
 [Map23]
-I see you! I CAN be stink bombed or fooled with stealth spray.
-I see you! I CAN be stink bombed or fooled with stealth spray.
 Dialogue here.
 Díalogo aquí. (lmao)
+\ml[TestImage]I see you! I CAN be stink bombed or fooled with stealth spray.
+\ml[TestImage]I see you! I CAN be stink bombed or fooled with stealth spray.
 I see you! I CANNOT be stink bombed or fooled with stealth spray.
 I see you! I CANNOT be stink bombed or fooled with stealth spray.
 Your Pokemon are now healed.
@@ -3561,18 +3561,12 @@ You know what? I'd best be spending me money instead of losin' it!
 ¿Sabes qué? ¡Debería gastar mi dinero en vez de perderlo!
 Well, there goes me shore leave money.
 Bueno, ahí van mis únicos ahorros.
-I developed a multi-hit attack during Lambert's self-defense course.
-Desarrollé un movimiento de multi-golpes durante el curso de defensa personal de Lambert.
-I don't get much chance to battle, though.
-Pero no tengo muchas oportunidades de usarlo.
-Would you allow me the chance to teach my Multi Strike attack to your Pokemon?
-¿Me darías la oportunidad de enseñarle mi Multi Golpe a uno de tus Pokémon?
-It should be simple enough for many Pokemon.
-Debería ser lo suficientemente simple para varios Pokémon.
-Ah, excellent!
-¡Ah, excelente!
-Ah, pardon my indulgence in even asking.
-Ah, perdona mi indulgencia en incluso preguntar.
+Didn't see me comin' did ya!?
+¿¡No me viste venir eh!?
+You won't see me goin' will ya?
+¿No me verás venir eh?
+I'll see you again. You won't see me!
+Te veré de nuevo. ¡Tú no me verás!
 You've checked the documents and returned! Will you accept the mind-reading Yungoos for a mere $3000?
 ¡Viste tus documentos y regresaste! ¿Aceptarás este Yungoos adivino por unos meros $3000?
 Having trouble predicting your opponent's moves, my child?
@@ -3595,6 +3589,18 @@ Now, time to go treat myself to a salon day.
 Ahora, voy a regalarme un día en la peluquería.
 Make some more money and check your MasterDex! This is well worth it.
 ¡Haz algo de dinero y usa tu MasterDex! Esto vale mucho la pena.
+I developed a multi-hit attack during Lambert's self-defense course.
+Desarrollé un movimiento de multi-golpes durante el curso de defensa personal de Lambert.
+I don't get much chance to battle, though.
+Pero no tengo muchas oportunidades de usarlo.
+Would you allow me the chance to teach my Multi Strike attack to your Pokemon?
+¿Me darías la oportunidad de enseñarle mi Multi Golpe a uno de tus Pokémon?
+It should be simple enough for many Pokemon.
+Debería ser lo suficientemente simple para varios Pokémon.
+Ah, excellent!
+¡Ah, excelente!
+Ah, pardon my indulgence in even asking.
+Ah, perdona mi indulgencia en incluso preguntar.
 Wait a minute sis! This loser doesn't even have two pokemon!
 ¡Un minuto hermana! ¡Este perdedor ni tiene dos Pokémon!
 Really? Teeheehee, get lost, loser.
@@ -3607,10 +3613,10 @@ I'm gonna go tell on you!
 ¡Te advierto!
 Our older brother will beat you up!
 ¡Nuestro hermano mayor te derrotará!
-They beat us, sis...
-Nos derrotó, hermana…
 Waaaaaah!
 ¡Waaaaaah!
+This is gonna be the best castle ever!
+¡Este va a ser el mejor castillo de la historia!
 Hey! Hey!
 ¡Hey! ¡Hey!
 Look at this cool Sentret! It's so so fast!
@@ -3633,8 +3639,6 @@ Why did nobody tell me the shop is closed??
 ¿¿Por qué nadie me dijo que la tienda está cerrada??
 Aww...
 Oww...
-This is gonna be the best castle ever!
-¡Este va a ser el mejor castillo de la historia!
 I burnth my thongue...
 'e que'é 'i le'gua...
 You're theriothly too good!
@@ -3725,14 +3729,12 @@ Either way, I’m <i>lichen</i> this idea already!
 ¡Como sea!
 See you there.
 Te veo allí.
-<i>Sniff sniff</i>
-<i>Sniff sniff</i>
-I can smell energy on you! We must battle!
-¡Puedo oler energía en ti! ¡Debemos combatir!
-The stench of defeat!
-¡El odor de la derrota!
-Smell ya later!
-¡Nos olemos luego!
+Wow, you found me again!
+Wow, ¡Me encontraste de nuevo!
+A loss is a loss, I guess I owe you that second TM now.
+Una derrota es una derrota, supongo que ahora te debo la segunda MT.
+I'll head back to town now. That was a fun game. I'm pretty worked up, hehe.
+Volveré al pueblo ahora. Fue un juego divertido. Estoy bastante avivado, jeje.
 You know, I fancy myself quite the battler! Care to see?
 Sabes, ¡Me apetece mostrar un buen combatiente! ¿Quieres ver?
 You... You're quite the battler...\wt[20]
@@ -3741,12 +3743,18 @@ I-I'm going to leave now.
 M-me voy ahora.
 You, defeat me? My goodness!
 Tú, ¿Me derrotaste? ¡Dios mío!
-Wow, you found me again!
-Wow, ¡Me encontraste de nuevo!
-A loss is a loss, I guess I owe you that second TM now.
-Una derrota es una derrota, supongo que ahora te debo la segunda MT.
-I'll head back to town now. That was a fun game. I'm pretty worked up, hehe.
-Volveré al pueblo ahora. Fue un juego divertido. Estoy bastante avivado, jeje.
+<i>Sniff sniff</i>
+<i>Sniff sniff</i>
+I can smell energy on you! We must battle!
+¡Puedo oler energía en ti! ¡Debemos combatir!
+The stench of defeat!
+¡El odor de la derrota!
+Smell ya later!
+¡Nos olemos luego!
+I’m itching to get some more play with this team.
+Ansío seguir usando este equipo.
+Finally using held items again! It’s refreshing.
+¡Finalmente puedo usar objetos equipables de nuevo! Es refresacante
 Wow, you got here fast!
 ¡Wow, llegaste aquí rápido!
 Freakishly fast. How many trainers did you beat on your way here...?
@@ -3773,18 +3781,14 @@ Maybe we’ll see each other there.
 Quizás nos veremos allí.
 Until then, best of luck against Lambert!
 ¡Hasta entonces, te deseo lo mejor contra Lambert!
-I’m itching to get some more play with this team.
-Ansío seguir usando este equipo.
-Finally using held items again! It’s refreshing.
-¡Finalmente puedo usar objetos equipables de nuevo! Es refresacante
-Yes
-Sí
-No
-No
 No way.
 Ni hablar.
 Seems legit.
 Suena légitimo.
+Yes
+Sí
+No
+No
 Nah.
 Nah.
 Yeah.
@@ -4582,6 +4586,16 @@ Dang, you sunk my team...
 Rayos, hundiste a mi equipo...
 ...just like how my house sunk into the swamp...
 ...justo como mi casa fue hundida en el pantano...
+I'm here to report on Trainer readiness for the Avatar Crisis. Care to show a demonstration?
+Estoy aquí para reportar si los Entrenadores están listos para la Crisis Avatar. ¿Te importa dar una demostración?
+Off the record, there might be a party happening soon at the old research station in the Barren Crater. Maybe I'll see you there?
+Esto te lo digo fuera de cámara, puede que haya una fiesta en la antigua estación de investigación en el Cráter Desértica. ¿Quizás te vea allí?
+I think I've some nice stuff from that. A sound bite might have been nice though...
+Creo que pude grabar algo bueno ahí. Aunque algún extracto podría haber estado bien...
+Reporting on battles is a lot more interesting than my assigned task.
+Reportar sobre batallas es mucho más interesantes que lo que me asignaron a hacer.
+Deforestation concerns due to some dirt path? The road's almost a decade old at this point...
+¿Preocupación por la deforestación en un camino de tiera? Este camino tiene ya un década práctivamente...
 I love my little Linoone. I hope nothing bad ever happens to it.
 Amo a mi pequeño Linoone. Espero que nunca le pase algo malo.
 Oh well, a loss in a battle is nothing new. Thankfully no life-altering trauma is headed my way! Let's go travel down some dark alleys Linoone!
@@ -4598,12 +4612,16 @@ Hah! I haven't fought a challenger like you since the Chasm days. G'luck, friend
 ¡Ja! No había combatido con nadie como tú desde los días con Chasm. Te deseo suerte.
 I figure if I stand right here, I can see most of the challengers heading for Rafael. Works like a charm.
 Supuse que si me paraba aquí, podría ver la mayoría de aspirantes que van a por Rafael. Funciona perfectamente.
-The berry plant is growing.
-El árbol de bayas está creciendo.
 CAUTION: The route is considered dangerous!
 CUIDADO: ¡Esta ruta se considera peligrosa!
 Turn back if you have less than 3 badges.
 Regresa si tienes menos de 3 medallas.
+The berry plant is growing.
+El árbol de bayas está creciendo.
+Talking to me like this does demonstrate rather unusual abilities...
+Hablar conmigo así demuestra habilidades bastante inusuales...
+Will you cease bothering me? I'm trying to massage this data into significance.
+¿Vas a dejar de molestarme? Estoy intentando encontrar algo de significado con esta información.
 A'right, sit still for the nice lady and let 'er do 'er job.
 Mu' bien, no te muevas para la señorita y déjala hacer su trabajo.
 We need live-fire data on the apparent surplus of experienced trainers in this quadrant of Makya.
@@ -4622,10 +4640,6 @@ Ya did good, kiddo. We'll be back to conduct more tests.
 Lo hiciste bien, chico. Volveremos para hacer más pruebas.
 Y'know how them folks get about their sample sizes.
 Ya sabes cómo se ponen los tipos con los tamaños de sus pruebas.
-Talking to me like this does demonstrate rather unusual abilities...
-Hablar conmigo así demuestra habilidades bastante inusuales...
-Will you cease bothering me? I'm trying to massage this data into significance.
-¿Vas a dejar de molestarme? Estoy intentando encontrar algo de significado con esta información.
 [Map54]
 A male and female TV host are all smiles as they take a walkthrough of a historic Prizca East house for sale.
 Un par de presentadores, hombre y mujer, sonríen mientras recorren una casa histórica de Prizca Oriental a la venta.
@@ -10594,8 +10608,6 @@ In case you're wondering -- it's a building in the very north of the Battle Plaz
 En caso de que te lo preguntes -- es un edificio en la parte más al norte de la Plaza Batalla.
 Right next to the entrance to the Tournament Grounds.
 Justo al lado de la entrada a las Tierras de Campeonato.
-The door is boarded up.
-La puerta está cerrada.
 Hello! Would you be interested in signing a petition to demolish the road?
 ¡Hola! ¿Te interesaría firmar una petición para demoler el camino?
 This road currently has no financial benefit to the city ever since the bridge to the south was destroyed.
@@ -10616,34 +10628,36 @@ Eventually, we'll get enough signatures that the city's council has to listen.
 Eventualmente, obtendremos firmas suficientes para que el municipio de la ciudad tenga que escuchar.
 The city will be much better off for pedestrians.
 La ciudad será mucho mejor para los pedestres.
+The door is boarded up.
+La puerta está cerrada.
 Look at the shiny bird!
 ¡Mira al ave brillante!
 I wanna go up there to talk to it, but my dads never let me.
 Quiero ir allí arriba para hablar con ella, pero mis papás nunca me dejan.
 When I grow up, I wanna be a shiny bird...
 Cuando crezca, quiero ser una ave brillante...
+A Shiny Corviknight!
+¡Un Corviknight Variocolor!
+It's too busy watching the city to notice you.
+Está muy ocupado observando la ciudad como para prestarte atención.
 There you are. Ready now?
 Ahí estas. ¿Listo?
 You’re insufferable some times, you know that?
 Eres insufrible a veces, ¿Sabes eso?
 That last one was… real close.
 Esa última estuvo… muy cerca.
-A Shiny Corviknight!
-¡Un Corviknight Variocolor!
-It's too busy watching the city to notice you.
-Está muy ocupado observando la ciudad como para prestarte atención.
-It's weird seeing the streets here so empty.
-Es raro ver las calles aquí tan vacías.
-It's a combination of the road closure, and the Battle Festival happening right nearby.
-Es una combinación de la clausura del camino, y la Festival Bastalla ocurriendo aquí cerca.
+It doesn't look like this has moved in a while.
+No parece que esto se haya movido en un tiempo.
+Bence's House
+La Casa de Bence
 The Grand Hotel:
 El Gran Hotel:
 Makya's first five-star hotel!
 ¡El primer hotel de cinco estrellas de Makya!
-Bence's House
-La Casa de Bence
-It doesn't look like this has moved in a while.
-No parece que esto se haya movido en un tiempo.
+It's weird seeing the streets here so empty.
+Es raro ver las calles aquí tan vacías.
+It's a combination of the road closure, and the Battle Festival happening right nearby.
+Es una combinación de la clausura del camino, y la Festival Bastalla ocurriendo aquí cerca.
 I'm a bit of a Striker.
 Soy algo así como un Delantero
 I got all sorts of tools that I can use to put the ball in the net.
@@ -10654,16 +10668,16 @@ You would not believe the mix-ups I do with this.
 No creerías las jugadas que hago con esto.
 I might be the best to ever do it, just saying.
 Podría ser el mejor en la historia, sólo digo.
+Bogdan Cement Company
+Compañía de Cemento Bogdan
+Tourism Sector
+Sector Turístico
 Whooo-ee, look at them water towers!
 ¡Yuju, mira esas torres de agua!
 Always surprises me how much is needed for concrete and other such manufacturin'.
 Siempre me sorprende todo lo que se necesita para el concreto y otras manufacturas.
 And I thought growin' crops needed a lot...
 Y pensaba que los cultivos necesitaban demasiado...
-Tourism Sector
-Sector Turístico
-Bogdan Cement Company
-Compañía de Cemento Bogdan
 What are you doing here?
 ¿Qué estás haciendo aquí?
 Which one are you?
@@ -13828,16 +13842,12 @@ The connecting tunnel from Sweetrock was blocked by an avatar!
 How am I supposed to get my daily shipment of candies?
 ¿Cómo se supone que consiga mi cargamento diario de caramelos?
 [Map195]
+It's a beautifully carved ice sculpture of a Grumpig.
+Es una maravillosa escultura de hielo de un Grumpig.
 A painting of a flower.
 El dibujo de un flor.
 The longer you look, the more Flabébé you notice!
 ¡Cuanto más miras, notas más Flabébé!
-It's a beautifully carved ice sculpture of a Grumpig.
-Es una maravillosa escultura de hielo de un Grumpig.
-It's an overhead view of a Pokémon gym!
-¡Es la vista superior del gimnasio!
-Did the gym look like this before Noel took over?
-¿Así se veía el gimnasio antes de que Noel lo tomara?
 Yo, champ in the making!
 ¡Hey, aspirante!
 Noel is an artist, painting with the colors of Ice-type and Psychic-type.
@@ -13856,10 +13866,10 @@ He'll come if you can make it all the way through the gym.
 Vendrá si puedes darle una vuelta al gym.
 Make a wave and he'll be here. Word gets around quick in these parts.
 Busca un pleito y llegará. La palabra se mueve rápido por estas partes.
-A painting of a house by a pond.
-El dibujo de una casa cerca de un estanque.
-The reflections in the water are broken only by the ripples of falling leaves.
-Los reflejos en el agua son rotos por las ondas que forman las hojas caídas.
+It's an overhead view of a Pokémon gym!
+¡Es la vista superior del gimnasio!
+Did the gym look like this before Noel took over?
+¿Así se veía el gimnasio antes de que Noel lo tomara?
 Your fighting style is truly magnificent! I feel the need to take notes.
 ¡Tu estilo de combate es verdaderamente magnífico! Siento la necesidad de tomar notas.
 Surely I've left my quill around somewhere...
@@ -13868,12 +13878,10 @@ You may have bested me in battle, but you'll still struggle against Noel.
 Podrás haberme ganado en combate, pero no será tan fácil contra Noel.
 Leave me be, you nincompoop.
 Déjame estar, idiota.
-A clear glass statue of a Pidgeotto.
-Una estatua de un Pidgeotto hecha de cristal claro.
-When put between the ice statues, the shape of the blown glass stands out!
-¡Al colocarla entre estatuas de hielo, sobresale la figura del vidrio soplado!
-It's a beautifully carved ice sculpture of an Alakazam.
-Es una maravillosa escultura de hielo de un Alakazam.
+A painting of a house by a pond.
+El dibujo de una casa cerca de un estanque.
+The reflections in the water are broken only by the ripples of falling leaves.
+Los reflejos en el agua son rotos por las ondas que forman las hojas caídas.
 Hey, sorry champ, but Noel's policy here is that everybody's gotta move through the gym counter-clockwise.
 Hey, lo siento campeón, pero la política de Noel es que todos deben moverse por el gimnasio en el sentido contrario de las agujas del reloj.
 I'm assuming its got some artsy-fartsy reason.
@@ -13882,6 +13890,12 @@ So, come on over this way, yeah?
 ¿Así que ve por este camino, sí?
 Yo.
 Hey.
+It's a beautifully carved ice sculpture of an Alakazam.
+Es una maravillosa escultura de hielo de un Alakazam.
+A clear glass statue of a Pidgeotto.
+Una estatua de un Pidgeotto hecha de cristal claro.
+When put between the ice statues, the shape of the blown glass stands out!
+¡Al colocarla entre estatuas de hielo, sobresale la figura del vidrio soplado!
 Ugh... nothing to do but crash at home, I guess.
 Ugh.... nada que hacer más que volver a mi casa, supongo.
 An inspiring battle, fit for feature in my next sculpture!
@@ -13896,10 +13910,6 @@ A bust of a smiling man.
 El busto de un hombre sonriente.
 If you tilt your head, it looks like a Zoroark!
 ¡Si giras la cabezas, parece un Zoroark!
-It's a beautifully carved ice sculpture of the legendary Pokemon Mesprit.
-Es una maravillosa escultura de hielo del Pokémon legendario Mesprit.
-The light shining through the flower petals is enchanting.
-La luz filtrándose por los pétalos es encantadora.
 Dropped and shattered...
 Tirado y hecho añicos…
 Wow, intense fight.
@@ -13914,24 +13924,28 @@ Cause, like...
 Porque, pues…
 The ice...
 El hielo…
-The face of this statue seems vaguely familiar.
-La cara de esta estatua parece vagamente familiar.
+The light shining through the flower petals is enchanting.
+La luz filtrándose por los pétalos es encantadora.
+It's a beautifully carved ice sculpture of an Espeon.
+Es una maravillosa escultura de hielo de un Espeon.
 Noel is, in every sense of the word, and artist.
 Noel es, en cada sentido de la palabra, un artista.
 Wow! Top class art.
 ¡Wow! Arte de alta categoría.
 You bring your medium to a new level.
 Traes tu medio a un nuevo nivel.
-It's a beautifully carved ice sculpture of an Espeon.
-Es una maravillosa escultura de hielo de un Espeon.
+The face of this statue seems vaguely familiar.
+La cara de esta estatua parece vagamente familiar.
 It's a graphite sketch of the Gym's Greeter!
 ¡Es un boceto de grafito del Recepcionista del Gimnasio!
-An ice sculpture of a bird Pokémon.
-Una escultura de hielo de un Pokémon pájaro.
-Wait....
-Espera....
-It's glass, carefully crafted to look like ice!
-¡Es vidrio, construido con cuidado para parecer hielo!
+Ugh, way to ruin the vibes.
+Ugh, vaya forma de arruinar las vibras.
+That was pretty cool, I guess.
+Eso fue bastante cool, supongo.
+You're just here for the badge right?
+¿Estás aquí sólo para la medalla, cierto?
+Heh, poser.
+Je, pretencioso.
 You doing good? Down for a rematch?
 ¿Andas bien? ¿Estás para una revancha?
 How’re you? Holding up? Good.
@@ -14000,22 +14014,20 @@ Maybe it’s common for you, but for me… my life got a whole lot easier.
 Quizás es lo normal para ti, pero para mí… mi vida se hizo mucho más fácil.
 So chill. You deserve it.
 Tan frío. Te lo mereces.
-Ugh, way to ruin the vibes.
-Ugh, vaya forma de arruinar las vibras.
-That was pretty cool, I guess.
-Eso fue bastante cool, supongo.
-You're just here for the badge right?
-¿Estás aquí sólo para la medalla, cierto?
-Heh, poser.
-Je, pretencioso.
-It's an abstract landscape.
-Es un paisaje abstracto.
-Things seem less and less realistic the further away they are.
-Las cosas parecen menos y menos realistas cuanto más te alejas.
+An ice sculpture of a bird Pokémon.
+Una escultura de hielo de un Pokémon pájaro.
+Wait....
+Espera....
+It's glass, carefully crafted to look like ice!
+¡Es vidrio, construido con cuidado para parecer hielo!
 I sparkled and shone... but you much moreso.
 Brillé y me lucí... pero tú todavía más.
 A rare defeat.
 Una extraña derrota
+It's an abstract landscape.
+Es un paisaje abstracto.
+Things seem less and less realistic the further away they are.
+Las cosas parecen menos y menos realistas cuanto más te alejas.
 Not right now.
 No ahora mismo.
 You bet.
@@ -15397,14 +15409,12 @@ El orgullo tiene razón.
 Don't beat yourself up.
 No te mortifiques.
 [Map214]
+Some loose paper displaying the LuxTech logo.
+Un papel suelto mostrando el logo de LuxTech.
 Leaving through -- oh. You -- you’re looking for something down here.
 Te estás yendo – oh. Tú – estás buscando por algo allí abajo.
 Come back and, uh, I’ll still be... around.
 Vuelve y, eh, estaré… por aquí.
-Some loose paper displaying the LuxTech logo.
-Un papel suelto mostrando el logo de LuxTech.
-The door is locked shut.
-La puerta está bloqueada.
 I took some classes in the gym here.
 Tomé algunas clases en el gimnasio aquí.
 I was a bit scared cause I heard how tough Samorn is.
@@ -15413,6 +15423,10 @@ She's the strongest gym leader in the whole region!
 ¡Ella es la líder de gimnasio más fuerte de toda la región!
 But she's really nice. I had a great time.
 Pero ella es muy simpática. Me lo he pasado genial.
+The door is locked shut.
+La puerta está bloqueada.
+Samorn's House
+Casa de Samorn
 Oh! I knew I’d find you here, my hero.
 ¡Oh Sabía que te encontraría aquí, mi héroe.
 You’re looking particularly ravishing today.
@@ -15493,24 +15507,6 @@ Just like you. Goodbye, \PN. I love you.
 Justo como tú. Adiós, \PN. Te amo.
 Forever.
 Para siempre.
-Samorn's House
-Casa de Samorn
-"Attention: All Team Chasm Grunts"
-“Atención: A todos los Reclutas del Team Chasm”
-"Team Chasm is no longer in operation, and activities here are to cease."
-“El Team Chasm ya no está en operación, y toda actividad aquí debe cesar.”
-"Until further notice, this base is now part owned by the scholars of Novo College."
-"Hasta nuevo aviso, esta base ahora es parte de los académicos de la Facultad Novo."
-"Your admins thank you for your dedication."
-“Los administradores agradecen su dedicación.”
-You'd think that Samorn, the gym leader down there, would have issues getting around in her wheelchair.
-Pensarías que Samorn, la líder de gimnasio aquí, tendría problemas moviéndose por ahí en su silla de ruedas.
-Especially in difficult terrain like this.
-Especialmente en un terreno como este.
-At first I thought she'd use her dragons to help her down, but apparently that's too awkward.
-Primero pensé que ella usaría a sus dragones para ayudarla, pero aparentemente eso es muy raro.
-Instead she just has her Runerigus do the heavy lifting. It isn't part of her team, so it gets to relax at home the rest of the day, too.
-En su lugar tiene a su Runerigus para hacer el trabajo apsado. No es parte de su equipo, así que puede relajarse en casa el resto del día.
 Hello. My Druddigon and I handle trips down to Samorn's gym.
 Hola. Mi Druddigon y yo nos encargamos de los viajes hasta el gimnasio de Samorn.
 Stay away from the ledge and we won't have any problems.
@@ -15553,6 +15549,22 @@ You've bested the Dreadnaught! Well fought.
 ¡Has vencido a la Acorazada! Bien combatido.
 My congratulations to you and your Pokemon.
 Te felicito a ti y a tus Pokémon.
+You'd think that Samorn, the gym leader down there, would have issues getting around in her wheelchair.
+Pensarías que Samorn, la líder de gimnasio aquí, tendría problemas moviéndose por ahí en su silla de ruedas.
+Especially in difficult terrain like this.
+Especialmente en un terreno como este.
+At first I thought she'd use her dragons to help her down, but apparently that's too awkward.
+Primero pensé que ella usaría a sus dragones para ayudarla, pero aparentemente eso es muy raro.
+Instead she just has her Runerigus do the heavy lifting. It isn't part of her team, so it gets to relax at home the rest of the day, too.
+En su lugar tiene a su Runerigus para hacer el trabajo apsado. No es parte de su equipo, así que puede relajarse en casa el resto del día.
+"Attention: All Team Chasm Grunts"
+“Atención: A todos los Reclutas del Team Chasm”
+"Team Chasm is no longer in operation, and activities here are to cease."
+“El Team Chasm ya no está en operación, y toda actividad aquí debe cesar.”
+"Until further notice, this base is now part owned by the scholars of Novo College."
+"Hasta nuevo aviso, esta base ahora es parte de los académicos de la Facultad Novo."
+"Your admins thank you for your dedication."
+“Los administradores agradecen su dedicación.”
 The 8th gym already. I can't believe how time flies.
 Ya estamos en el octavo gimnasio. No puedo creer cómo vuela el tiempo.
 I've been enjoying this. I really and truly hope that you have, too.
@@ -17210,6 +17222,10 @@ No
 Yes
 Sí
 [Map233]
+The shipping label says "Alola".
+La etiqueta dice "Alola".
+It's covered in stamps.
+Está cubierto con estampas.
 Once in a blue moon someone will send their Pokemon to us from overseas.
 Una vez cada luna de sangre alguien nos envía un Pokémon del extranjero.
 While I appreciate the generosity, it's still quite weird.
@@ -17218,46 +17234,42 @@ It also means we have to check the Pokeball donations to make sure they're empty
 ¡También significa que debemos comprobar toda donación de Poké Ball para asegurarnos de que estén vacías!
 We had some pretty uh...interesting scenarios before that policy.
 Tuvimos unos cuantos eh… interesantes escenarios antes de esa política.
-The shipping label says "Alola".
-La etiqueta dice "Alola".
-It's covered in stamps.
-Está cubierto con estampas.
 A stack of crates, all stamped with the Macro Cosmos logo.
 Un montón de cajas, todas estampadas con el logo de Macrocosmos.
-We've got too many Poké Dolls and Smoke Balls 'cause people keep donating them.
-Tenemos demasiadas Poké Balls y Bolas Humo porque la gente no para de donarlas.
-I don't think they realize that they're useless against avatars..
-No parece que se den cuenta que son inútiles contra los avatares.
 It's hastily taped shut, with the words "DON'T OPEN" on top.
 Está cubierta en cinta, y arriba está escrito "NO ABRIR".
 The box is shaking slightly.
 La caja está temblando ligeramente.
+We've got too many Poké Dolls and Smoke Balls 'cause people keep donating them.
+Tenemos demasiadas Poké Balls y Bolas Humo porque la gente no para de donarlas.
+I don't think they realize that they're useless against avatars..
+No parece que se den cuenta que son inútiles contra los avatares.
+A stack of crates from the Devon Corporation.
+Un montón de cajas de Devon S. A.
 Welcome to the donations center!
 ¡Te doy la bienvenida al centro de donaciones!
 Is there anything you'd like to donate?
 ¿Hay algo que quieras donar?
 Every contribution helps us to meet the Avatar Crisis head on!
 ¡Cada contribución nos ayuda a combatir la Crisis Avatar!
-A stack of crates from the Devon Corporation.
-Un montón de cajas de Devon S. A.
 You resist the temptation to play with the fuses.
 Resistes la tentación de jugar con los fusibles.
 Crates from Silph Co.
 Cajas de Silph S. A.
-A palette of crates from Silph Co.
-Varias cajas de Silph S. A.
 They're locked.
 Están cerradas.
+A palette of crates from Silph Co.
+Varias cajas de Silph S. A.
 A Devon Corporation box is being repurposed to hold donated gear.
 Una caja de Devon S. A. fue readaptada para llevar equipo donado.
+It's labelled "Useless". A note with the word "sell?" is underneath.
+Está marcada como "Inútil". Abajo hay otra que dice "¿vender?".
 People keep coming here asking if we sell Ranger outfits.
 La gente no deja de venir preguntando si vendemos trajes de Rangers.
 Like, uh, no? We never did?
 Osea, eh, ¿No? ¿Nunca lo hicimos?
 Where do people get that idea?
 ¿De dónde sacan esa idea?
-It's labelled "Useless". A note with the word "sell?" is underneath.
-Está marcada como "Inútil". Abajo hay otra que dice "¿vender?".
 Stacks of boxes from LuxTech.
 Montones de cajas de LuxTech.
 [Map234]
@@ -34902,6 +34914,8 @@ Rumble
 Retumbar
 Sandblasting
 Disparo Arena
+Sand Surge
+Sand Surge
 Sand Toss
 Lanza Arena
 Seismic Wave
@@ -34916,8 +34930,6 @@ Stamp Down
 Al Suelo
 Tail Slam
 Tail Slam
-Terraslide
-Terraslide
 Trample
 Pisotear
 Tread On
@@ -37483,6 +37495,8 @@ The user causes the earth to rumble, striking every Pokémon around it and under
 El usuario hace a la tierra rugir, golpeando a todos los Pokémon a su alrededor y bajo tierra.
 The user blasts the target with highly pressurized sand. Can random critical hit.
 El usuario dispara al objetivo con arena altamente presurizada. Puede dar un golpe crítico.
+The user crashes into foes on a wave of hot sand. Can't miss in sandstorm. It has a 30% chance to burn.
+The user crashes into foes on a wave of hot sand. Can't miss in sandstorm. It has a 30% chance to burn.
 The user tosses hot desert sand on the target. It has a 10% chance to burn.
 El usuario lanza arena abrasadora al objetivo. Tiene 10% de probabilidad de quemar al objetivo.
 The user attacks with a tectonic vibration. It also breaks any screens protecting the target's side.
@@ -37497,8 +37511,6 @@ The user attacks by flattening the target into the ground. This resets the targe
 El usuario ataca aplastando al objetivo. Los cambios de stats positivos del objetivo son vueltos a la normalidad.
 The user slams the earth with its tail, creating a shockwave to damage the target. It has a 40% chance to lower Attack.
 The user slams the earth with its tail, creating a shockwave to damage the target. It has a 40% chance to lower Attack.
-The user charges, then attacks on the second turn. Charges instantly in sandstorm.
-The user charges, then attacks on the second turn. Charges instantly in sandstorm.
 The user tramples the target. It has a 20% chance to lower the target's Speed.
 The user tramples the target. It has a 20% chance to lower the target's Speed.
 The user attacks the opposing Pokémon by trampling it. It has a 20% chance to lower Speed.
@@ -37949,8 +37961,8 @@ The target is crushed in the user's shell, mouth, or claws, trapping and binding
 El usuario aplasta al objetivo con su caparazón, boca o garras, atrapándolo y dañándolo durante tres turnos.
 The user rams the target while splashing up a lot of water. This has a 30% chance to waterlog.
 El usuario arremeta contra el objetivo salpicando un montón de agua. Esto tiene un 30% de probabilidad de embeber al objetivo.
-The target gets covered in sticky spines, waterlogging it and losing 1/8th of their current HP.
-The target gets covered in sticky spines, waterlogging it and losing 1/8th of their current HP.
+The target gets covered in sticky spines, waterlogging it and losing 1/8th of their max HP.
+The target gets covered in sticky spines, waterlogging it and losing 1/8th of their max HP.
 The user wields tidal power to grab at the target. This has a 10% chance to waterlog.
 El usuario emplea el poder de las olas para agarrar al objetivo. Esto tiene un 10% de probabilidad de embeber al objetivo.
 The user uses a jet of water like a sword and attacks by slashing. Can random critical hit.
@@ -64718,6 +64730,30 @@ Unable to start triple battle without 3 able Pokemon.
 Unable to start triple battle without 3 able Pokemon.
 But it failed, since {1} can't have its stats modified!
 But it failed, since {1} can't have its stats modified!
+Which battle?
+Which battle?
+A battle with that name already exists.
+A battle with that name already exists.
+Are you sure? This action is permanent.
+Are you sure? This action is permanent.
+Aggression value {1} is not legal for the Avatar defined in PBS/avatars.txt section {2}.
+Aggression value {1} is not legal for the Avatar defined in PBS/avatars.txt section {2}. 
+WARNING: When trying to contruct trainer #{@id} as an extension of trainer #{parentTrainer.id}, the resultant party is larger than the maximum party size!
+WARNING: When trying to contruct trainer #{@id} as an extension of trainer #{parentTrainer.id}, the resultant party is larger than the maximum party size!
+by using {1}
+by using {1}
+by using {1} if it's male
+by using {1} if it's male
+by using {1} if it's female
+by using {1} if it's female
+when traded holding {1}
+when traded holding {1}
+at level {1} if you spend {2}
+at level {1} if you spend {2}
+an {1}
+an {1}
+a {1}
+a {1}
 [27]
 0
 Animated
