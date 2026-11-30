@@ -1579,7 +1579,7 @@ Estaba buscando cerca del sumido por el Líder de Gimnasio, pero no estaba por n
 [Map10]
 I'm training for my doctorate in Pokemon Biology.
 Estoy entrenando para mi doctorado en Biología Pokémon.
-"Do some field work!", they said. "It'll look great on your CV!', they said.
+"Do some field work!", they said. "It'll look great on your CV!", they said.
 ¡"Haz un poco de trabajo de campo!", decían. "¡Se verá genial en tu CV!", decían.
 Now here I am, battling the Raikou down there every day to prevent a rampage.
 Y aquí estoy, combatiendo con este Raikou todos los días para prevenir que arrase con todo.
@@ -3545,22 +3545,16 @@ Sí
 No
 No
 [Map38]
+Okay, now just to dig the moat!
+Ok, ¡Ahora a cavar hasta el foso!
+They beat us, sis...
+Nos derrotó, hermana…
 It’s Michi, Jovan’s Tropius. She seems to be hiding behind him.
 Es Michi, el Tropius de Jovan. Parece estar escondiéndose detrás suyo.
 It’s strange to see such a large creature look so worried.
 Es extraño ver a una criatura tan grande tan preocupada.
-Okay, now just to dig the moat!
-Ok, ¡Ahora a cavar hasta el foso!
-They beat us, sis....
-Nos vencieron, hermana...
 East: Casaba Villa
 Este: Villa Casaba
-Didn't see me comin' did ya!?
-¿¡No me viste venir eh!?
-You won't see me goin' will ya?
-¿No me verás venir eh?
-I'll see you again. You won't see me!
-Te veré de nuevo. ¡Tú no me verás!
 I see some prize money on the horizon!
 ¡Veo un premio en el horizonte!
 You know what? I'd best be spending me money instead of losin' it!
@@ -4550,14 +4544,12 @@ Ya shouldn't be able to do that, kiddo.
 No deberías poder hacer eso, chico.
 Move on along now. We'll be back soon enough.
 Ahora muévete. Volveremos dentro de nada.
-The nature of Makya is so enduring! It's so charming how undeveloped everything is!
-¡La naturaleza de Makya es tan duradera! ¡Es tan encantador lo poco desarrollado que está todo!
-What a lovely encounter with a local! Novo was so quaint, but I must go see Prizca!
-¡Qué encuentro más encantador con un local! ¡Novo fue tan pintoresca, pero debo ver Prizca!
-And Maykan battling is so fierce! It must be in such a rough and tumble region.
-¡Y los combates de Makya son tan fieros! Por supuesto que lo es, en una región tan brusca como esta.
-You know, I heard that this region doesn't even have a proper GTS network! How do trainers manage?!
-¡Ya sabes, escuché que esta región ni siquiera tiene una red de GPS! ¡¿Cómo se las arreglan los entrenadores?!
+East: Novo Town
+Este: Pueblo Novo
+North-West: Repora Forest
+Noroeste: Bosque Repora
+South-West: Barren Crater
+Suroeste: Cráter Desértico.
 Does that girl over there have a Johtoan Furret? I've never seen one myself, only the ones here in Makya.
 ¿Acaso esa chica tiene un Furret de Johto? Nunca he visto uno yo misma, sólo a los que están aquí en Makya.
 ...
@@ -4568,22 +4560,14 @@ I wonder if Johtoan Furrets are sought after...
 Me pregunto si los Furrets de Makya son valiosos...
 I bet Johtoan Furrets are worth quite a pretty penny here in Makya...
 Apuesto a que los Furrets de Johto valen lo suyo aquí en Makya...
-East: Novo Town
-Este: Pueblo Novo
-North-West: Repora Forest
-Noroeste: Bosque Repora
-South-West: Barren Crater
-Suroeste: Cráter Desértico.
-I'm here to report on Trainer readiness for the Avatar Crisis. Care to show a demonstration?
-Estoy aquí para reportar si los Entrenadores están listos para la Crisis Avatar. ¿Te importa dar una demostración?
-Off the record, there might be a party happening soon at the old research station in the Barren Crater. Maybe I'll see you there?
-Esto te lo digo fuera de cámara, puede que haya una fiesta en la antigua estación de investigación en el Cráter Desértica. ¿Quizás te vea allí?
-I think I've some nice stuff from that. A sound bite might have been nice though...
-Creo que pude grabar algo bueno ahí. Aunque algún extracto podría haber estado bien...
-Reporting on battles is a lot more interesting than my assigned task.
-Reportar sobre batallas es mucho más interesantes que lo que me asignaron a hacer.
-Deforestation concerns due to some dirt path? The road's almost a decade old at this point...
-¿Preocupación por la deforestación en un camino de tiera? Este camino tiene ya un década práctivamente...
+The nature of Makya is so enduring! It's so charming how undeveloped everything is!
+¡La naturaleza de Makya es tan duradera! ¡Es tan encantador lo poco desarrollado que está todo!
+What a lovely encounter with a local! Novo was so quaint, but I must go see Prizca!
+¡Qué encuentro más encantador con un local! ¡Novo fue tan pintoresca, pero debo ver Prizca!
+And Makyan battling is so fierce! It must be in such a rough and tumble region.
+¡Y los combates de Makya son tan fieros! Por supuesto que lo es, en una región tan brusca como esta.
+You know, I heard that this region doesn't even have a proper GTS network! How do trainers manage?!
+¡Ya sabes, escuché que esta región ni siquiera tiene una red de GPS! ¡¿Cómo se las arreglan los entrenadores?!
 Velenz is still dealing with its avatar problem.
 Velenz todavía lidiando con su problema con los avatares.
 I even had to leave because of all the chaos.
@@ -10396,8 +10380,8 @@ Pokemon Tectonic Development Team
 Equipo de Desarrollo de Pokémon Tectonic
 Full Blast Records
 Récords A Tope
-Pssst....
-Pssst....
+Pssst...
+Pssst...
 I know I just look like a jogger, but I'm really a detective working with the Makya Rangers.
 Sé que sólo parezco un corredor, pero realmente soy un detective trabajando junto a los Rangers de Makya.
 We received a tip that the folks over at Aegis Insurance were running protection rackets.
@@ -10486,7 +10470,7 @@ Leaders: Bence, Zoé
 Líderes: Bence, Zoé
 Two birds for every stone.
 Dos pájaros para cada piedra.
-Bence and Zoé.... Zence.... Boé....
+Bence and Zoé... Zence... Boé...
 Bence y Zoé.... Zence.... Boé....
 Oh, forgive me, the thought of taking on two gym leaders at the same time is stressing me out a little.
 Oh, perdona, tener que vencer a dos líderes de gimnasio al mismo tiempo me está estresando.
@@ -10502,7 +10486,7 @@ I'll be here until you wish to battle.
 Estaré aquí hasta que desees combatir.
 No regrets!
 ¡Sin arrepentimientos!
-Hmm.... should I go make a different team? Agh, I'm not sure...
+Hmm... should I go make a different team? Agh, I'm not sure...
 Hmm.... ¿debería hacer un equipo diferente? Ahh, no lo sé...
 If only I had chosen different moves. Maybe I could have won that one.
 Si tan solo hubiera elegido diferentes movimientos. Quizás podría haber ganado en ese momento.
@@ -13898,14 +13882,16 @@ So, come on over this way, yeah?
 ¿Así que ve por este camino, sí?
 Yo.
 Hey.
+Ugh... nothing to do but crash at home, I guess.
+Ugh.... nada que hacer más que volver a mi casa, supongo.
+An inspiring battle, fit for feature in my next sculpture!
+Un combate inspirador, ¡Perfecto para mostrarlo en mi siguiente escultura!
 This canvas is empty.
 El lienzo está vacío
 ...or is it an all-white painting?
 ¿...es un cuadro completamente en blanco?
-Ugh.... nothing to do but crash at home, I guess.
-Ugh.... nada que hacer más que volver a mi casa, supongo.
-An inspiring battle, fit for feature in my next sculpture!
-Un combate inspirador, ¡Perfecto para mostrarlo en mi siguiente escultura!
+It's a beautifully carved ice sculpture of the legendary Pokemon Mesprit.
+Es una maravillosa escultura de hielo del Pokémon legendario Mesprit.
 A bust of a smiling man.
 El busto de un hombre sonriente.
 If you tilt your head, it looks like a Zoroark!
@@ -15585,7 +15571,7 @@ I'll be here until you wish to battle.
 Estaré aquí hasta que desees combatir.
 When I win, I'm gonna shout something very quotable.
 Cuando gane, voy a gritar algo que pueda ser citado.
-Rock doggy.... no....
+Rock doggy... no...
 Perrito rocoso... no...
 Heh, now I know how the grunts felt when Yezera whipped their butts.
 Je, ahora sé cómo se sentían los reclutas cuando Yezera pateó sus traseros.
@@ -17230,7 +17216,7 @@ While I appreciate the generosity, it's still quite weird.
 Aunque aprecio la generosidad, sigue siendo algo raro.
 It also means we have to check the Pokeball donations to make sure they're empty!
 ¡También significa que debemos comprobar toda donación de Poké Ball para asegurarnos de que estén vacías!
-We had some pretty uh....interesting scenarios before that policy.
+We had some pretty uh...interesting scenarios before that policy.
 Tuvimos unos cuantos eh… interesantes escenarios antes de esa política.
 The shipping label says "Alola".
 La etiqueta dice "Alola".
@@ -25124,8 +25110,8 @@ There's a witch. A Makyan Aromatisse. An Avatar of one.
 Hay una bruja. Un Aromatisse de Makya. El Avatar de uno.
 Wanna beat it up for the government?
 ¿Quieres derrotarlo para el gobierno?
-Uh.... if you do... come back here and I'll give you something in return.
-Eh.... si lo haces... regresa y te daré algo a cambio.
+Uh... if you do... come back here and I'll give you something in return.
+Eh... si lo haces... regresa y te daré algo a cambio.
 It's in the Highland Lake. Apparently.
 Está en el Lago Montañoso. Aparentemente.
 Um.....is there a reason you're still talking to me?
