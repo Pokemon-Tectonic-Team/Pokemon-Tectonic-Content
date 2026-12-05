@@ -16620,43 +16620,43 @@ It'll bloom into a tree, if given enough time.
 Florescerá em uma árvore, se tiver tempo suficiente.
 [Map220]
 North-West: Exit to Catacombs
-North-West: Exit to Catacombs
+Noroeste: Saída pras Catacumbas
 South: Sewer Junction
-South: Sewer Junction
+Sul: Junção De Esgotos
 The final direction entry has been expertly erased.
-The final direction entry has been expertly erased.
+A última anotação foi apagada completamente.
 You can really feel the essence of Makya down here.
-You can really feel the essence of Makya down here.
+Dá mesmo pra sentir a essência de Makya aqui embaixo.
 Ancient Pokemon: EMPOWER ME!
-Ancient Pokemon: EMPOWER ME!
+Pokémon ancestrais: EMPODEREM-ME!
 The aura here has calmed. As such, I shall take my leave.
-The aura here has calmed. As such, I shall take my leave.
+A aura daqui se acalmou. Sendo assim, vou me retirar.
 I shall continue communing with Makya as it used to be...elsewhere.
-I shall continue communing with Makya as it used to be...elsewhere.
+Continuarei a comungar com a Makya ancestral... em outro lugar.
 If one listens close enough, they can commune with the ancient energy down here.
-If one listens close enough, they can commune with the ancient energy down here.
+Se ouvir com bastante atenção, é possível entrar em sintonia com a energia ancestral daqui debaixo.
 Have you stumbled upon any...strange shops down here?
-Have you stumbled upon any...strange shops down here?
+Você se deparou com alguma... loja estranha aqui embaixo?
 I heard a rumor that someone is selling gleam powder at the black market.
-I heard a rumor that someone is selling gleam powder at the black market.
+Ouvi rumores de que alguém está vendendo Pó Cintilante no mercado negro.
 That would be perfect for my next project, so I'm gonna keep searching for it.
-That would be perfect for my next project, so I'm gonna keep searching for it.
+Isso seria perfeito pro meu próximo projeto, então vou continuar procurando.
 I'm looking for something to spice up my next art project.
-I'm looking for something to spice up my next art project.
+Estou procurando algo para tornar meu próximo projeto de arte mais interessante.
 Something with a sense of sparkling panache.
-Something with a sense of sparkling panache.
+Algo que dê um toque de brilho e elegância.
 Pesha on site for Carnivine Times!
-Pesha on site for Carnivine Times!
+Pesha, reportando pela <i>Carnivine Times</i>!
 We've heard reports of a trainer defeating an Avatar of Goodra, have you seen them?
-We've heard reports of a trainer defeating an Avatar of Goodra, have you seen them?
+Ouvimos relatos de alguém que derrotou um Avatar De Goodra. Você viu essa pessoa?
 Maybe Steven was mistaken...?
-Maybe Steven was mistaken...?
+Talvez Steven estavesse enganado...?
 I'll touch base with him...find out what's going on here.
-I'll touch base with him...find out what's going on here.
+Vou entrar em contato com ele... entender o que está acontecendo por aqui.
 No leads huh? That's fine!
-No leads huh? That's fine!
+Sem pistas, hein? Não tem problema!
 I'll find one somewhere around here.
-I'll find one somewhere around here.
+Vou encontrar uma por aqui em algum lugar.
 [Map221]
 [Map222]
 The Pokemon looks forward with steadfast attention.
