@@ -41099,7 +41099,7 @@ Enfraquece em 50% um ataque Superefetivo do tipo Aço contra o portador.
 Weakens a supereffective Fairy-type attack against the holding Pokémon by 50%.
 Enfraquece em 50% um ataque Superefetivo do tipo Fada contra o portador.
 Weakens a Normal-type attack against the holding Pokémon by 50%.
-Enfraquece em 50% um ataque Superefetivo do tipo Normal contra o portador.
+Enfraquece em 50% um ataque do tipo Normal contra o portador.
 If held by a Pokémon, it raises its Attack by two steps in a pinch.
 Se equipada em um Pokémon, aumenta seu Ataque em dois níveis em uma emergência (PV <= 25%).
 If held by a Pokémon, it raises its Defense by three steps in a pinch.
