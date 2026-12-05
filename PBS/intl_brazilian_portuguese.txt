@@ -16660,79 +16660,79 @@ I'll find one somewhere around here.
 [Map221]
 [Map222]
 The Pokemon looks forward with steadfast attention.
-The Pokemon looks forward with steadfast attention.
+O Pokémon olha para frente com uma atenção inabalável.
 North: Ancient Sewers
-North: Ancient Sewers
+Norte: Esgoto Antigo
 West: Battle Plaza Underground
-West: Battle Plaza Underground
+Oeste: Subterrâneo Da Praça De Batalha
 South: LuxTech Sewers
-South: LuxTech Sewers
+Sul: Esgoto Da LuxTech
 The Poochyena is raring to go!
-The Poochyena is raring to go!
+Este Poochyena parece estar pronto para ação!
 The Poochyena looks ready to attack you!
-The Poochyena looks ready to attack you!
+Este Pocchyena parece pronto para te atacar!
 Oh? Looks like it changed its mind.
-Oh? Looks like it changed its mind.
+Hã? Parece que mudou de ideia.
 Ah, hello. It’s good to see you again.
-Ah, hello. It’s good to see you again.
+Ah, olá. É bom te ver novamente.
 Do not fear: I have no new forms that need combat testing.
-Do not fear: I have no new forms that need combat testing.
+Não tema: não possuo novas formas para testar em combate.
 I am studying the biodiversity of Prizca’s underground. It’s...
-I am studying the biodiversity of Prizca’s underground. It’s...
+Estou estudando a biodiversidade do subterrâneo de Prizca. Ela é...
 That’s not inaccurate. The ecological pressures here are novel, to say the least.
-That’s not inaccurate. The ecological pressures here are novel, to say the least.
+Não deixa de ser verdade. As pressões ecologicas daqui são inéditas, para dizer o mínimo.
 I am a biologist. We are accustomed to filth.
-I am a biologist. We are accustomed to filth.
+Sou um biólogo. Estamos acostumados à sujeira.
 If one has an aversion to creatures adapting to life in a sepulcher, then yes.
-If one has an aversion to creatures adapting to life in a sepulcher, then yes.
+Se você tiver uma aversão a criaturas se adaptando à vida em um sepulcro, sim.
 Perhaps to a trainer. After all, you can catch your preferred selection here just as easily as in the open wilderness, can you not?
-Perhaps to a trainer. After all, you can catch your preferred selection here just as easily as in the open wilderness, can you not?
+Para treinadores, talvez sim. No fim das contas, você pode capturar sua seleta favorita aqui com a mesma facilidade que capturaria na natureza normal, não pode?
 In any case, it is an understudied biome.
-In any case, it is an understudied biome.
+De qualquer forma, é um bioma mal estudado.
 I had rather hoped to find it in pristine condition – as much as a sewer can be pristine – but the avatars have made that difficult.
-I had rather hoped to find it in pristine condition – as much as a sewer can be pristine – but the avatars have made that difficult.
+Honestamente, estava esperando encontrá-lo em condições impecáveis — na medida do possível — mas os avatares tornaram isso difícil.
 This entire region is undergoing dramatic ecological shifts. I have my concerns.
-This entire region is undergoing dramatic ecological shifts. I have my concerns.
+Esta região inteira está passando por mudanças ecológicas dramáticas. Estou preocupado.
 Yes. While avatars do not seem to eat or drink, and they do not prey upon other Pokémon, wild Pokémon still avoid them.
-Yes. While avatars do not seem to eat or drink, and they do not prey upon other Pokémon, wild Pokémon still avoid them.
+Sim. Apesar de avatares não parecerem comer ou beber, e não caçem outros Pokémon, Pokémon selvagens ainda os evitam.
 They are, after all, quite large and threatening.
-They are, after all, quite large and threatening.
+No fim das contas, eles ainda são bem grandes e perigosos.
 I noticed a lack of avatars when I went anywhere you’d been before. I thank you for that.
-I noticed a lack of avatars when I went anywhere you’d been before. I thank you for that.
+Percebi uma falta de avatares quando ia a lugares nos quais você já esteve. Te agradeço por isso.
 I fear a potential climate collapse. That is predicated on very unlikely outcomes, but it is still a sobering idea.
-I fear a potential climate collapse. That is predicated on very unlikely outcomes, but it is still a sobering idea.
+Temo um potencial colapso climático. Isso é baseado em cenários muito improváveis, mas ainda é uma ideia que nos faz refletir.
 I plan to return to <imp>Novo College</imp> and seek the advice of the experts.
-I plan to return to <imp>Novo College</imp> and seek the advice of the experts.
+Planejo retornar ao <imp>Instituto De Nova</imp> e buscar conselho dos especialistas.
 I plan to... well, I plan to ask them about their observations.
-I plan to... well, I plan to ask them about their observations.
+Planejo... bem, planejo perguntar a eles sobre suas observações.
 And I would also like to determine if they’ve been performing their due diligence. I have my suspicions about their overall effectiveness.
-And I would also like to determine if they’ve been performing their due diligence. I have my suspicions about their overall effectiveness.
+E também gostaria de determinar se eles têm tomado as precauções apropriadas. Tenho minhas suspeitas quanto à eficácia deles.
 To say more at this point would be baseless slander.
-To say more at this point would be baseless slander.
+Dizer algo mais, neste momento, não passaria de calúnias sem fundamento.
 If you should happen to want to assist me, meet me there. In fact... I could use someone with a position of perceived competence with regards to battling.
-If you should happen to want to assist me, meet me there. In fact... I could use someone with a position of perceived competence with regards to battling.
+Se, por acaso, você quiser me ajudar, encontre-me lá. Na verdade... alguém em uma posição de reconhecida competência em combate poderia me ser bem útil.
 Could you seek me out after finishing your gym challenge?
-Could you seek me out after finishing your gym challenge?
+Poderia me procurar após o término do seu desafio dos ginásios?
 Between your eight badges and my eight-year degree, I believe our conclusions would demand respect.
-Between your eight badges and my eight-year degree, I believe our conclusions would demand respect.
+Com suas oito insígnias e meus oito anos de experiência, acredito que nossas conclusões demandariam respeito.
 But, no, do not answer me. I have already imposed on you enough, so I’ll leave you be.
-But, no, do not answer me. I have already imposed on you enough, so I’ll leave you be.
+Mas, não: não me responda. Já me impus o suficiente, então te deixarei em paz.
 Goodbye, traveler.
-Goodbye, traveler.
+Até mais, viajante.
 Unique?
-Unique?
+Peculiar?
 Gross?
-Gross?
+Nojenta?
 Horrifying?
-Horrifying?
+Assustadora?
 Pretty standard?
-Pretty standard?
+Bem convencional?
 About avatars?
-About avatars?
+Com os avatares?
 I'm doing my part.
-I'm doing my part.
+Estou fazendo minha parte.
 How bad?
-How bad?
+Quão preocupado?
 [Map223]
 Get out of here!
 Some daqui!
@@ -63837,19 +63837,19 @@ Any other memories?
 Where is she now?
 Where is she now?
 Unique?
-Unique?
+Peculiar?
 Gross?
-Gross?
+Nojenta?
 Horrifying?
-Horrifying?
+Assustadora?
 Pretty standard?
-Pretty standard?
+Bem convencional?
 About avatars?
-About avatars?
+Com os avatares?
 I'm doing my part.
-I'm doing my part.
+Estou fazendo minha parte.
 How bad?
-How bad?
+Quão preocupado?
 Catch Mesprit.
 Catch Mesprit.
 Leave Mesprit.
