@@ -885,7 +885,7 @@ Pokemon = TOGEKISS,55
     # HP, Attack, Defense, Speed, Sp. Atk, Sp. Def
     EV = 20,20,5,0,20,5
 Pokemon = APERSIAN,55
-    Moves = MOONGLOW,PARTINGSHOT,SWEETSELENE,NIGHTCHILL
+    Moves = MOONGLOW,PARTINGSHOT,SWEETSELENE,LUNATICPULSE
     AbilityIndex = 0 # Fur Coat
     Item = MENTALHERB
     # HP, Attack, Defense, Speed, Sp. Atk, Sp. Def
@@ -1575,8 +1575,8 @@ Pokemon = AERODACTYL,30
     AbilityIndex = 0 # Armor Piercing
     Item = FLYINGGEM
 Pokemon = MANECTRIC,30
-    Moves = FLARE,SHOCKWAVE,SHOUT,NUMB
-    AbilityIndex = 0 # Ruinous
+    Moves = BURNINGJEALOUSY,SHOCKWAVE,STELLARATE,AERIALACE
+    AbilityIndex = 0 # Hustle
 Pokemon = DURALUDON,30
     Moves = TAKESHELTER,DRAGONBREATH,SHINESHOT,LOOMOVER
     AbilityIndex = 0 # Stubborn
@@ -2226,7 +2226,7 @@ Pokemon = FURFROU,42
     # HP, Attack, Defense, Speed, Sp. Atk, Sp. Def
     EV = 20,0,15,0,0,15
 Pokemon = LEAFEON,43
-    Moves = DEEPBREATHING,LEAFBLADE,CHACHING,AQUATICCRUNCH
+    Moves = DEEPBREATHING,LEAFBLADE,CHACHING,STOMPINGTANTRUM
     AbilityIndex = 1 # Reluctant Warrior
     Item = SCOPELENS
 Pokemon = GSLOWBRO,42
@@ -2956,7 +2956,6 @@ Pokemon = NIBELONG,70
     Moves = SACREDLOTS,ASSIST,FAKEOUT
     AbilityIndex = 0 # Long Odds
 Pokemon = UNOWN,70
-    Form = 28 # A Form
     Moves = SECRETPOWER,DISCOVEREDPOWER
     AbilityIndex = 0 # Accumulation
 #-------------------------------
@@ -3297,8 +3296,8 @@ Pokemon = MANERGETIC,70
     Name = KATY
     Gender = female
     Moves = CAPACITYBURST,CRUNCH,PROTECT,MACHPULSE
-    AbilityIndex = 0 # Ruinous
-    Item = SHELLBELL
+    AbilityIndex = 0 # Hustle
+    Item = WIDELENS
     # HP, Attack, Defense, Speed, Sp. Atk, Sp. Def
     EV = 20,10,5,10,10,5
 Pokemon = ZEBSTRIKA,70
@@ -3933,10 +3932,10 @@ Pokemon = GRIMMSNARL,38
     Moves = FALSESURRENDER,FAKEOUT,PLAYROUGH,SUCKERPUNCH
     AbilityIndex = 1 # Ruinous
     Item = EJECTBUTTON
-Pokemon = MANECTRIC,36
+Pokemon = GIGACHU,36
     Gender = female
-    Moves = THUNDERBOLT,WHITEFLAME,SHOUT,NUMB
-    AbilityIndex = 0 # Ruinous
+    Moves = BODYSLAM,ELECTROCUTE,FOLLOWME,ASSURANCE
+    AbilityIndex = 1 # Gargantuan
 #-------------------------------
 [GARDENER,Jacek]
 Pokemon = BIBAREL,37
@@ -5644,7 +5643,7 @@ Pokemon = SKARMORY,57
     AbilityIndex = 0 # Mental Block
     Item = ROCKYHELMET
 Pokemon = DRUDDIGON,57
-    Moves = DRACOMETEOR,CROSSCHOP,DREAD,DRAGONTAIL
+    Moves = DRACOMETEOR,CROSSCHOP,TACHYONBEAM,DRAGONTAIL
     AbilityIndex = 1 # Well Suited
 Pokemon = FROSMOTH,57
     Moves = THERMALDRAIN,ROOST,GREYMIST,TERRORSWARM
@@ -5800,7 +5799,7 @@ Pokemon = BRONZONG,56
     AbilityIndex = 1 # Puzzling
     Item = REINFORCINGROD
 Pokemon = ABSOLUS,57
-    Moves = FLAMETHROWER,DARKALLURE,GEASGALE,ICEBEAM
+    Moves = FOULPLAY,INFINITEFORCE,INFERNOIMPACT,ICECALIBUR
     AbilityIndex = 1 # Infamous
 Pokemon = EMPOLEON,58
     Moves = HARBORBREAKER,FLASHCANNON,BRAVEBIRD,AQUAJET
@@ -6569,7 +6568,7 @@ Pokemon = ARMALDO,70
     # HP, Attack, Defense, Speed, Sp. Atk, Sp. Def
     EV = 10,20,0,20,20,0
 Pokemon = GOLEM,70
-    Moves = TERRASLIDE,BEDROCKBREAKER,SANDSTORM,FLAREBLITZ
+    Moves = SANDSURGE,BEDROCKBREAKER,SANDSTORM,FLAREBLITZ
     AbilityIndex = 0 # Sand Reconstruction
     # HP, Attack, Defense, Speed, Sp. Atk, Sp. Def
     EV = 20,20,0,0,20,10
@@ -7897,7 +7896,7 @@ Pokemon = HOUNDOMINUS,70
 Pokemon = MANERGETIC,70
     Moves = MACHPULSE,THUNDERBOLT,OVERHEAT,SHOUT
     AbilityIndex = 1 # Fascinate
-    Item = ICEGEM
+    Item = WHITEHERB
 Pokemon = GIGANTEON,70
     Moves = DOUBLEEDGE,HEALBELL,YAWN,SHADOWBALL
     AbilityIndex = 0 # Ultra Adapted
@@ -8486,7 +8485,7 @@ Pokemon = FLORGES,57
 #-------------------------------
 [ANCIENTPRIEST,Chestibor]
 Pokemon = GOLEM,60
-    Moves = TERRASLIDE,GRINDSTONE,STEALTHROCK,EXPLOSION
+    Moves = SANDSURGE,GRINDSTONE,STEALTHROCK,EXPLOSION
     AbilityIndex = 0 # Sand Reconstruction
     Item = RINDOBERRY
     # HP, Attack, Defense, Speed, Sp. Atk, Sp. Def
@@ -9012,7 +9011,7 @@ Pokemon = RIOJIN,70
 Pokemon = MCARNIVINE,70
     AbilityIndex = 1 # Pestilent
 Pokemon = MANERGETIC,70
-    AbilityIndex = 0 # Ruinous
+    AbilityIndex = 0 # Hustle
 #-------------------------------
 [POKEMONMASTER_Vanya,Vanya,4]
 Flags = NoPerfect
@@ -9664,11 +9663,11 @@ Pokemon = TOGEDEMARU,60
 Policies = ECLIPSE_TEAM
 Flags = NoPerfect
 Pokemon = DRUDDIGON,60
-    Moves = CRUELTY,LOOMOVER,DIAMETRICBREATH,STEALTHROCK
+    Moves = TACHYONBEAM,FLAMEFIST,CALAMITOUSSLASH,STEALTHROCK
     AbilityIndex = 0 # Harbinger
     Item = PINPOINTROCK
 Pokemon = CLAYDOL,60
-    Moves = LIGHTSCREEN,REFLECT,PIERCINGDOUBT,RAPIDSPIN
+    Moves = SANCTUARY,PULVERIZERCHORD,PIERCINGDOUBT,RAPIDSPIN
     AbilityIndex = 0 # Planar Veil
     Item = LIGHTCLAY
 Pokemon = ZOROARK,60
@@ -9676,12 +9675,12 @@ Pokemon = ZOROARK,60
     AbilityIndex = 1 # Territorial
     Item = FOCUSSASH
 Pokemon = LATIOS,60
-    Moves = JETSPEED,SHADOWBALL,EARTHPOWER,NEURALPULSE
+    Moves = JETSPEED,NEURALPULSE,OCCULTATION,EARTHPOWER
     AbilityIndex = 0 # Levitate
     Item = POWERHERB
 Pokemon = LATIAS,60
-    Moves = ICYWIND,MISTYMIRAGE,PROTECT,MYSTICALFIRE
-    AbilityIndex = 0 # Levitate
+    Moves = CALAMITOUSSLASH,MISTYMIRAGE,RECOVER,HEALPULSE
+    AbilityIndex = 1 # Eon Assist
     Item = LEFTOVERS
 Pokemon = WHISCASH,60
     Moves = EARTHQUAKE,HARBORBREAKER,REST,CALAMITOUSSLASH
@@ -10416,7 +10415,7 @@ Pokemon = HYMNUS,70
 Pokemon = FLYGON,70
     AbilityIndex = 1 # Siren Song
 Pokemon = MANERGETIC,70
-    AbilityIndex = 0 # Ruinous
+    AbilityIndex = 0 # Hustle
 #-------------------------------
 [IDEALTRAINER,of Riches]
 Pokemon = ROTOM,70
@@ -10690,10 +10689,10 @@ Pokemon = GIGANTEON,45
     Moves = RUIN,SHADOWBALL,SCHEME,RECOVER
     AbilityIndex = 1 # Friend to All
 Pokemon = GIGANTEON,45
-    Moves = BODYSLAM,GLACIALCRUNCH,WISH,RECOVER
+    Moves = BODYSLAM,ACROBATICS,WISH,RECOVER
     AbilityIndex = 1 # Friend to All
 Pokemon = GIGANTEON,45
-    Moves = DOUBLEEDGE,SEARINGCRUNCH,RECOVER,HEALBELL
+    Moves = DOUBLEEDGE,STOMPINGTANTRUM,RECOVER,HEALBELL
     AbilityIndex = 1 # Friend to All
 Pokemon = GIGANTEON,45
     Moves = LASTRESORT,LASERFOCUS
