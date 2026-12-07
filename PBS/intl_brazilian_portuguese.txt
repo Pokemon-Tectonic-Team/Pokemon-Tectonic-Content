@@ -24003,19 +24003,19 @@ Clone um lendário simples
 [Map360]
 [Map361]
 Hoho! Our new friend appears shy!
-Hoho! Our new friend appears shy!
+Hoho! Nosso novo amigo parece ser tímido!
 Mayhaps we should look for the others, getting lost down here could be a grave mistake!
-Mayhaps we should look for the others, getting lost down here could be a grave mistake!
+Talvez devêssemos procurar pelos outros; quem fica perdido aqui embaixo pode estar com o pé na cova!
 Larper
-Larper
+LARPer
 Great adversity has a beauty. It is the fire that tempers.
-Great adversity has a beauty. It is the fire that tempers.
+Há certa beleza em grandes adversidades. São o fogo da temperança.
 Teetering on the brink, facing the abyss...
-Teetering on the brink, facing the abyss...
+Cambaleando na orla, encarando o abismo...
 Shattered and unmade! Or, perhaps, reborn?
-Shattered and unmade! Or, perhaps, reborn?
+Despedaçada e desfeita! Ou, talvez, renascida?
 Be wary - triumphant pride precipitates a dizzying fall...
-Be wary - triumphant pride precipitates a dizzying fall...
+Tome cuidado: o triunfo de uma vitória é o que precede uma queda atordoante...
 [Map362]
 I come down here for inspiration. Nothing else is quite like it.
 I come down here for inspiration. Nothing else is quite like it.
