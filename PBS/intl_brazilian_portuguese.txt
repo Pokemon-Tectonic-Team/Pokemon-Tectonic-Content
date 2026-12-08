@@ -3936,7 +3936,7 @@ Nem todos acreditam que elas existem. Mas, hã, ei, essa aqui é real.
 Well, you helped me out, didn’t you?
 Bem, você me ajudou, não ajudou?
 Don’t really seem like a Pokémon thief to me. So, yeah, I guess I trust you.
-Não é algo que alguém prestes a roubar meu Pokémon faria. Então, sim, acho que confio em vocẽ.
+Não é algo que alguém prestes a roubar meu Pokémon faria. Então, sim, acho que confio em você.
 I was trying to train it up, but it’s a pretty fragile little thing.
 Estava tentando treiná-la, mas ela é uma coisinha bem frágil.
 Didn’t hatch all that long ago, and, well… I’m used to training hardier Pokémon.
@@ -12114,7 +12114,7 @@ Acho que faz sentido – quer dizer, essa é a minha vida. Primeiro o braço, de
 I go on tangents. Especially with you, it seems. I’m… it’s mortifying.
 Eu desvio muito de assunto. Especialmente com você, pelo jeito. Eu não… é assustador.
 …Yeah. I would too, if I were you.
-…É. Eu também esperaria, se eu fosse vocẽ.
+…É. Eu também esperaria, se eu fosse você.
 If you could be anything, I wouldn’t… I wouldn’t choose me.
 Se eu pudesse ser qualquer coisa, eu não… eu não escolheria ser eu.
 The world must be really nice for you. To you.
@@ -19753,7 +19753,7 @@ Vamos lá.
 Helena's House
 Casa Da Helena
 This place is too dangerous for you, kid. Those avatars'll send you packing -- if I don't first!
-Este lugar é perigoso demais para vocẽ, jovem. Esses avatares vão te mandar de volta chorando pra sua mamãe -- se eu não fizer isso antes!
+Este lugar é perigoso demais para você, jovem. Esses avatares vão te mandar de volta chorando pra sua mamãe -- se eu não fizer isso antes!
 But my team was perfectly geometrically balanced between line, sphere, and triangle!
 Mas a minha equipe era perfeita e geometricamente balanceada entre linha, esfera e triângulo!
 ...Huh? What do you mean, "type?"
@@ -58885,7 +58885,7 @@ Usar uma lâmina metálica para cortá-la?
 You take a swing at the sapling!
 Você golpeia a muda com sua lâmina!
 You decide to leave the sapling alone.
-Vocẽ decide deixar a muda de árvore em paz.
+Você decide deixar a muda de árvore em paz.
 You'd need a tool made of a strong material to cut it.
 Você precisaria de uma ferramenta feita de um material resistente para poder cortá-la.
 Strands of a strangely tough metal hang from the wall.
