@@ -11567,31 +11567,31 @@ Yes
 [Map174]
 [Map175]
 A very dusty-looking PC. It must not have been in use in a very long time.
-A very dusty-looking PC. It must not have been in use in a very long time.
+Um Computador muito empoeirado. Provavelmente não é usado há um bom tempo.
 I don’t know what’s inside.
-I don’t know what’s inside.
+Eu não sei o que tem ali dentro.
 I don’t know why the door’s there.
-I don’t know why the door’s there.
+Não sei por que essa porta tá aqui.
 But Yezera gave us instructions, and I’m going to follow them.
-But Yezera gave us instructions, and I’m going to follow them.
+Mas a Yezera nos passou instruções, e eu vou seguir elas.
 It’s the least I can do.
-It’s the least I can do.
+É o mínimo que eu posso fazer.
 *hiss* It’s done?
-*hiss* It’s done?
+*Ssss* Está feito?
 Huh.
-Huh.
+Caramba.
 If Yezera could’ve done that, why didn’t she?
-If Yezera could’ve done that, why didn’t she?
+Se a Yezera era capaz de fazer isso, por que ela não fez?
 Why’d she leave? Was it related?
-Why’d she leave? Was it related?
+Por que ela foi embora? Tem algo a ver com isso?
 None of it’s your fault. Thanks.
-None of it’s your fault. Thanks.
+Nada disso é culpa sua. Valeu.
 But if you find her, ask her, yeah? Ask her why she abandoned us.
-But if you find her, ask her, yeah? Ask her why she abandoned us.
+Mas, caso você encontre ela, pergunta para ela, ok? Pergunta o motivo de ela ter nos abandonado.
 … Now I feel really uncool.
-… Now I feel really uncool.
+… Agora eu não tô me sentindo nada legal.
 Catch you on the flipside.
-Catch you on the flipside.
+A gente se vê por aí.
 [Map176]
 ...actually, a strange frequency appears again!
 ...actually, a strange frequency appears again!
