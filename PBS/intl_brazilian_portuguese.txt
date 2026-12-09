@@ -10058,35 +10058,35 @@ Uma etiqueta te diz que seu nome oficial é "Polinho"!
 [Map143]
 [Map144]
 Have you taken a stroll down the Eleig River?
-Have you taken a stroll down the Eleig River?
+Você já passeou Rio Eleig abaixo?
 It's quite the adventure, you can travel from its origin all the way to the ocean!
-It's quite the adventure, you can travel from its origin all the way to the ocean!
+É uma aventura e tanto, dá para começar na nascente até chegar ao oceano!
 There are quite a few stops along the way, so take a second to smell the roses.
-There are quite a few stops along the way, so take a second to smell the roses.
+Há algumas paradas interessantes no caminho, então tente tirar um tempinho para parar e cheirar as flores.
 Or the pansies, if you're on the Stretch.
-Or the pansies, if you're on the Stretch.
+Ou, como a gente está falando do Rio Eleig, os amores-perfeitos.
 Shiny Pokemon!
-Shiny Pokemon!
+Pokémon Shiny!
 My life has been spent in pursuit of these Pokemon, the most unique of all!
-My life has been spent in pursuit of these Pokemon, the most unique of all!
+Passei minha vida toda procurando por esses Pokémon. Os mais peculiares de todos!
 Years ago I caught wind of a unique substance called Gleam Powder, that can only be found here in Makya.
-Years ago I caught wind of a unique substance called Gleam Powder, that can only be found here in Makya.
+Anos atŕas, fiquei sabendo de uma substância peculiar, chamada de "Pó Cintilante", que só pode ser encontrada aqui em Makya.
 Shiny Pokemon are hyper rare, but a little bit of Gleam Powder will attract them to you like magic.
-Shiny Pokemon are hyper rare, but a little bit of Gleam Powder will attract them to you like magic.
+Pokémon Shiny são hiper raros, mas um pouco de Pó Cintilante pode atraí-los a você como mágica.
 My artist's instincts drew me to another use: Turning boring standard Pokemon into Shinies!
-My artist's instincts drew me to another use: Turning boring standard Pokemon into Shinies!
+Meus instintos de artista me inspiraram a encontrar outro uso: transformar Pokémon comuns chatos em Shinies!
 If you can find some of that mystical Gleam Powder, it'd be my pleasure to paint one of your Pokemon into a glamorous shiny.
-If you can find some of that mystical Gleam Powder, it'd be my pleasure to paint one of your Pokemon into a glamorous shiny.
+Se você encontrar um pouco desse Pó Cintilante, seria um grande prazer pintar um de seus Pokémon para que ele se torne um glamoroso Shiny.
 I will have to charge, though. $30,000.
-I will have to charge, though. $30,000.
+No entanto, terei que te cobrar. $30.000.
 So, do you have any Gleam Powder? ...and the $30k?
-So, do you have any Gleam Powder? ...and the $30k?
+Então, você tem o Pó Cintilante? ...e os $30.000?
 Oh, how boring it is to live a life without shinies.
-Oh, how boring it is to live a life without shinies.
+Oh, que tediosa é uma vida sem nenhum shiny.
 No
-No
+Não
 Yes
-Yes
+Sim
 [Map145]
 Whew...
 Whew...
