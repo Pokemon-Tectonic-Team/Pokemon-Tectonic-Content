@@ -12278,20 +12278,66 @@ Não quebrar.
 Smash.
 Quebrar.
 [Map185]
-I've been stationed here to look for avatars.
-Fui enviado para cá para procurar avatares.
-I haven't been able to find any, though, so let's battle!
-No entanto, não consegui encontrar nenhum, então vamos batalhar!
-I can probably take a break, with Trainers like you walking around.
-Provavelmente, vou poder tirar uma folga, se pessoas poderosas como você estiverem por aí.
-See ya.
-Té mais.
-Well, they don't pay me to bring my Max Revives home...
-Bom, não sou pago para levar meus suprimentos para casa...
-I'm tending to my Pokemon right now.
-Estou cuidado dos meus Pokémon agora.
+Sewage Maintenance
+Manutenção Do Esgoto
+Eleig Boating and Fishing
+Navegação e Pesca Eleig
+Oh, so it’s you again. You’ve arrived at a rather fortuitous time.
+Ah, então é você de novo. Chegou aqui em um momento muito fortuito.
+I’ve caught this pair of Makyan forms and would like some more data – but excuse me. Again, my manners.
+Capturei este par de formas Makienses e gostaria de coletar mais dados — mas, com licença. Minhas maneiras, de novo.
+May I ask your name?
+Posso perguntar o seu nome?
+Ah, \PN. I’ve heard that name about. A pleasure to meet you properly this time.
+Ah, \PN. Cheguei a ouvir esse nome por aí. É um prazer te conhecer apropriadamente desta vez.
+How droll. I suppose I am a stranger, after all, though.
+Que curioso. Mas suponho que eu seja um estranho, afinal de contas.
+As I was saying: I would like some combat data. You seem to be quite adept at providing it.
+Como estava dizendo: eu gostaria de alguns dados de combate. Você parece ser bem capaz de provê-los.
+Shall we?
+Vamos?
+Of course. I wouldn’t want the results to be tainted.
+Claro. Eu não gostaria que os resultados acabassem sendo comprometidos.
+Adaptation via vendetta – I’m expecting viciousness. Let’s see.
+Adaptação pela vingança — espero uma batalha brutal. Vamos ver.
+Shall we get down to it?
+Vamos lá?
+Highly educational.
+Altamente educativo.
+It would seem that both of them have been honed by their vendetta.
+Parece que ambos foram moldados pela vingança.
+From what I’ve gleaned in local sources, the Sevipers became Steel-type to fend off Zangoose.
+Pelo que consegui apurar em fontes locais, as Seviper desenvolveram o tipo Aço para afastar Zangoose.
+They managed to drive the local Zangoose populations to extinction, yet even that didn’t stop the feud.
+Elas conseguiram levar as populações locais de Zangoose à extinção, mas nem isso foi o suficiente para botar um fim nessa rivalidade.
+Fighting until they died, and then even beyond. The tenacity of the Zangoose is admirable, no?
+Lutaram até morrerem, e ainda além. A tenacidade dos Zagoose é admirável, não?
+The Zangoose counter-adaptation – the Fighting-type – seems to be a product of their indestructible spirit.
+A contra-adaptação dos Zangoose — o tipo Lutador — parece ser resultado de seu espírito indestrutível.
+Curious. Could these be the predators the Furrets adapted to beat?
+Curioso. Seriam esses os predadores aos quais os Furrets se adaptaram para derrotar?
+No, the Psychic type would hurt as much as help.
+Não, o tipo Psíquico tanto atrapalharia quanto ajudaria.
+A mystery for another time. I would like to thank you for your help, but actions speak louder than words.
+Um mistério para uma outra ocasião. Gostaria de te agradecer por sua ajuda, mas atos dizem mais do que palavras.
+Take this, from my homeland.
+Tome isto, é de minha terra natal.
+Goodbye. I can’t say where I’ll end up next.
+Até mais. Não sei dizer qual é minha próxima parada.
+Perhaps the <imp>sewers beneath Prizca</imp>. If any biome might cause new forms to emerge, it would be that.
+Talvez o <imp>esgoto sob Prizca</imp>. Se houver algum bioma capaz de fazer novas formas surgirem, seria ele.
+I've been managing the wildlife here for years, I've become an honorary Bibarel!
+Tenho cuidado da vida selvagem daqui por anos, acabei me tornando um Bibarel honorário!
+Whoa! That last move almost smashed the whole dam! I'll get right back to work fixing it up!
+Uau! Aquele último movimento quase destruiu toda a minha represa! Vou voltar ao trabalho logo para arrumar isso!
+Another day, another trainer recklessly battled on this new dam. My Pokemon love the thrill!
+Mais um dia, mais uma pessoa batalhando agressivamente em cima dessa nova represa. Meus Pokémon adoram a emoção!
+This is such a nice spot, I should bring a couch out here.
+Esse lugar é tão gostoso. Eu deveria trazer um sofá para cá um dia desses.
+Used to look a little more pretty before the Bibarel cut down the trees, but I appreciate the company.
+Costumava ser um pouco mais bonito antes dos Bibaréis cortarem as árvores, mas eu gosto da companhia deles.
 A portent felt, a divination.
-Um agouro, uma adivinhação. 
+Um agouro, uma adivinhação.
 Chaos freed, eradication.
 Caos libertado, erradicação.
 Wishes are a solemn curse.
@@ -12306,20 +12352,38 @@ Old times renewed, ones you must face.
 Velhas memórias retornam, confronte esta ameaça.
 In lashing out, they find their grace.
 Na violência, encontram sua graça.
-YEEHAW, ALL ABOARD THE LOG EXPRESS!
-IIRRÁÁ, TODOS À BORDO DO EXPRESSO DO TRONCO!
-RECKON TO FACE US ON MORTAL, HEARTPOUNDING, LOG COMBAT?!
-ACHA QUE PODE ENFRENTAR A GENTE EM UM DUELO DE TRONCOS MORTAL E EMOCIONANTE?!
-WOWIE! That was some fine log battling!
-Caramba! Foi uma batalha de troncos e tanto!
-Any log rider is a friend o' mine, don'chu forget it!
-Qualquer um que saiba se equilibrar em cima de um tronco pode me considerar uma amiga, não se esqueça disso!
-We're just making sure that the logs sent downstream by the local Bibarel don't clog up the waterway.
-Só estamos aqui para garantir que os troncos que os Bibaréis locais mandam corrente abaixo não obstruam o curso do rio.
-It's honest work, and we get to have a little fun with it.
-É trabalho honesto, e ainda por cima podemos nos divertir um pouco.
-Good battle, Trainer. I'm sure everyone on the Stretch enjoyed watching that.
-Boa batalha, Viajante. Tenho certeza que todos aqui no Trecho gostaram de assistí-la.
+Who lies before me? A former knight?
+Quem coloca-se diante de mim? Fez parte da cavalaria?
+An aspiring champion! What great delight!
+Aspirante a Medalhista! Que grande alegria!
+I too seek strength with my companions.
+Também busco poder ao lado de minhas criaturas companheiras.
+We've travelled far, over mountains and canyons!
+Viajamos longe, por montanhas e cânions, atravessando fronteiras!
+But before I focus too much on scansion...
+Mas, antes que eu comece a focar demais na escansão...
+I'll state the reward, a kit expansion!
+Revelarei a recompensa: pro seu Kit Médico, uma Expansão!
+Eleig Valet, at your service.
+Eleig Valet, ao seu dispor.
+Care to exchange business cards?
+Quer trocar cartões de visita?
+West: Eleig River Crossing
+Oeste: Travessia Do Rio Eleig
+East: Canal Desert
+Leste: Canal Deserto
+This is it!
+É isso!
+The great outdoors! Untamed nature!
+O ar puro! Natureza indomável!
+The great outdoors beckon again!
+O ar livre chama novamente!
+Off! To lands yonder!
+Parto! Rumo a terras distantes!
+And nature remains untamed! Uncaring to our problems!
+E a natureza continua indomável! Indiferente aos nossos problemas!
+The air here is so crisp!
+O ar daqui é tão fresco!
 Hey.
 Oiê.
 Gettin'... kinda nervous.
@@ -12356,20 +12420,6 @@ I am one hundred percent not interested in, like, anything you’re saying. I tr
 Eu, tipo, 100% não tenho interesse nenhum no que você tem para dizer. Eu confio em você. Eu confio em você e pronto.
 So you go in and I’ll scoot ‘round the back, and we’ll do a pincer maneuver, alright? Let’s go!
 Então você entra aqui e eu dou a volta por trás, e a gente vai emboscar ela, beleza? Vamo lá!
-West: Eleig River Crossing
-Oeste: Travessia Do Rio Eleig
-East: Canal Desert
-Leste: Canal Deserto
-I've been managing the wildlife here for years, I've become an honorary Bibarel!
-Tenho cuidado da vida selvagem daqui por anos, acabei me tornando um Bibarel honorário!
-Whoa! That last move almost smashed the whole dam! I'll get right back to work fixing it up!
-Uau! Aquele último movimento quase destruiu toda a minha represa! Vou voltar ao trabalho logo para arrumar isso!
-Another day, another trainer recklessly battled on this new dam. My Pokemon love the thrill!
-Mais um dia, mais uma pessoa batalhando agressivamente em cima dessa nova represa. Meus Pokémon adoram a emoção!
-This is such a nice spot, I should bring a couch out here.
-Esse lugar é tão gostoso. Eu deveria trazer um sofá para cá um dia desses.
-Used to look a little more pretty before the Biberal cut down the trees, but I appreciate the company.
-Costumava ser um pouco mais bonito antes dos Bibaréis cortarem as árvores, mas eu gosto da companhia deles.
 Um... hey.
 Hã... oizinho.
 So, Tamarind and I, like, kissed and made up? Kinda?
@@ -12514,54 +12564,14 @@ But, um, gotta go, I guess. You’re... we’ll see each other again? Right? Yea
 Mas, hã, eu tenho que ir, eu acho. Você... a gente vai se ver de novo? Né? É. É claro que a gente vai.
 I, um, yeah. Love you. Bye. Toodles!
 Eu, hã, é... Te amo. Té mais!
-Oh, so it’s you again. You’ve arrived at a rather fortuitous time.
-Ah, então é você de novo. Chegou aqui em um momento muito fortuito.
-I’ve caught this pair of Makyan forms and would like some more data – but excuse me. Again, my manners.
-Capturei este par de formas Makienses e gostaria de coletar mais dados — mas, com licença. Minhas maneiras, de novo.
-May I ask your name?
-Posso perguntar o seu nome?
-Ah, \PN. I’ve heard that name about. A pleasure to meet you properly this time.
-Ah, \PN. Cheguei a ouvir esse nome por aí. É um prazer te conhecer apropriadamente desta vez.
-How droll. I suppose I am a stranger, after all, though.
-Que curioso. Mas suponho que eu seja um estranho, afinal de contas.
-As I was saying: I would like some combat data. You seem to be quite adept at providing it.
-Como estava dizendo: eu gostaria de alguns dados de combate. Você parece ser bem capaz de provê-los.
-Shall we?
-Vamos?
-Of course. I wouldn’t want the results to be tainted.
-Claro. Eu não gostaria que os resultados acabassem sendo comprometidos.
-Adaptation via vendetta – I’m expecting viciousness. Let’s see.
-Adaptação pela vingança — espero uma batalha brutal. Vamos ver.
-Shall we get down to it?
-Vamos lá?
-Highly educational.
-Altamente educativo.
-It would seem that both of them have been honed by their vendetta.
-Parece que ambos foram moldados pela vingança.
-From what I’ve gleaned in local sources, the Sevipers became Steel-type to fend off Zangoose.
-Pelo que consegui apurar em fontes locais, as Seviper desenvolveram o tipo Aço para afastar Zangoose.
-They managed to drive the local Zangoose populations to extinction, yet even that didn’t stop the feud.
-Elas conseguiram levar as populações locais de Zangoose à extinção, mas nem isso foi o suficiente para botar um fim nessa rivalidade.
-Fighting until they died, and then even beyond. The tenacity of the Zangoose is admirable, no?
-Lutaram até morrerem, e ainda além. A tenacidade dos Zagoose é admirável, não?
-The Zangoose counter-adaptation – the Fighting-type – seems to be a product of their indestructible spirit.
-A contra-adaptação dos Zangoose — o tipo Lutador — parece ser resultado de seu espírito indestrutível.
-Curious. Could these be the predators the Furrets adapted to beat?
-Curioso. Seriam esses os predadores aos quais os Furrets se adaptaram para derrotar?
-No, the Psychic type would hurt as much as help.
-Não, o tipo Psíquico tanto atrapalharia quanto ajudaria.
-A mystery for another time. I would like to thank you for your help, but actions speak louder than words.
-Um mistério para uma outra ocasião. Gostaria de te agradecer por sua ajuda, mas atos dizem mais do que palavras.
-Take this, from my homeland.
-Tome isto, é de minha terra natal.
-Goodbye. I can’t say where I’ll end up next.
-Até mais. Não sei dizer qual é minha próxima parada.
-Perhaps the <imp>sewers beneath Prizca</imp>. If any biome might cause new forms to emerge, it would be that.
-Talvez o <imp>esgoto sob Prizca</imp>. Se houver algum bioma capaz de fazer novas formas surgirem, seria ele.
-The Saurenaid is humming a pleasant tune.
-O Saurenaid está cantarolando uma melodia agradável.
-It's strapped up with multiple cushioned seats for travel.
-Está equipado com vários assentos confortáveis para viagem.
+YEEHAW, ALL ABOARD THE LOG EXPRESS!
+IIRRAA, TODOS A BORDO DO EXPRESSO DO TRONCO!
+RECKON TO FACE US ON MORTAL, HEARTPOUNDING, LOG COMBAT?!
+ACHA QUE PODE ENFRENTAR A GENTE EM UM DUELO DE TRONCOS MORTAL E EMOCIONANTE?!
+WOWIE! That was some fine log battling!
+Caramba! Foi uma batalha de troncos e tanto!
+Any log rider is a friend o' mine, don'chu forget it!
+Qualquer um que saiba se equilibrar em cima de um tronco pode me considerar uma amiga, não se esqueça disso!
 Kid, I, uh, heard the screaming.
 Pivete, eu, hã, escutei a gritaria.
 Figured I ought to stay in case there was an attempted homicide.
@@ -12590,44 +12600,42 @@ But, um, I know I’m not really wanted right now, so I’ll be going.
 Mas, hã, eu sei que não sou bem-vinda aqui no momento, então vou me retirar.
 You... you did the right thing, kid.
 Você... você fez a coisa certa, pivete.
-Eleig Boating and Fishing
-Navegação e Pesca Eleig
-Eleig Valet, at your service.
-Eleig Valet, ao seu dispor.
-Care to exchange business cards?
-Quer trocar cartões de visita?
-Sewage Maintenance
-Manutenção Do Esgoto
+We're just making sure that the logs sent downstream by the local Bibarel don't clog up the waterway.
+Só estamos aqui para garantir que os troncos que os Bibaréis locais mandam corrente abaixo não obstruam o curso do rio.
+It's honest work, and we get to have a little fun with it.
+É trabalho honesto, e ainda por cima podemos nos divertir um pouco.
+Good battle, Trainer. I'm sure everyone on the Stretch enjoyed watching that.
+Boa batalha, Viajante. Tenho certeza que todos aqui no Trecho gostaram de assistí-la.
+I've been stationed here to look for avatars.
+Fui enviado para cá para procurar avatares.
+I haven't been able to find any, though, so let's battle!
+No entanto, não consegui encontrar nenhum, então vamos batalhar!
+I can probably take a break, with Trainers like you walking around.
+Provavelmente, vou poder tirar uma folga, se pessoas poderosas como você estiverem por aí.
+See ya.
+Té mais.
+Well, they don't pay me to bring my healing supplies home...
+Bom, não sou pago para levar meus suprimentos para casa...
+I'm tending to my Pokemon right now.
+Estou cuidado dos meus Pokémon agora.
 LOG RIDE BATTLE! LOG RIDE BATTLE! LOG RIDE BATTLE!
 BATALHA NO TRONCO! BATALHA NO TRONCO! BATALHA NO TRONCO!
 You've mastered the ways of the log in such short time... are you some kinda log riding prodigy?
 Você dominou os caminhos do tronco em tão pouco tempo... você é algum tipo de prodígio do equilíbrio no tronco?
 See you later, log cowboy...
 Até mais, cowboy do tronco...
-This is it!
-É isso!
-The great outdoors! Untamed nature!
-O ar puro! Natureza indomável!
-The great outdoors beckon again!
-O ar livre chama novamente!
-Off! To lands yonder!
-Parto! Rumo a terras distantes!
-And nature remains untamed! Uncaring to our problems!
-E a natureza continua indomável! Indiferente aos nossos problemas!
-The air here is so crisp!
-O ar daqui é tão fresco!
-Who lies before me? A former knight?
-Quem coloca-se diante de mim? Fez parte da cavalaria?
-An aspiring champion! What great delight!
-Aspirante a Medalhista! Que grande alegria!
-I too seek strength with my companions.
-Também busco poder ao lado de minhas criaturas companheiras.
-We've travelled far, over mountains and canyons!
-Viajamos longe, por montanhas e cânions, atravessando fronteiras!
-But before I focus too much on scansion...
-Mas, antes que eu comece a focar demais na escansão...
-I'll state the reward, a kit expansion!
-Revelarei a recompensa: pro seu Kit Médico, uma Expansão!
+The Saurenaid is humming a pleasant tune.
+O Saurenaid está cantarolando uma melodia agradável.
+It's strapped up with multiple cushioned seats for travel.
+Está equipado com vários assentos confortáveis para viagem.
+My name is...
+Meu nome é...
+You can ask.
+Perguntar, até pode.
+Not right now.
+Agora não.
+Let's go.
+Vamos.
 Capisce.
 Capiche.
 You OK?
@@ -12666,14 +12674,6 @@ A kiss?
 Um beijo?
 A forced moral?
 Uma moral pra história?
-My name is...
-Meu nome é...
-You can ask.
-Perguntar, até pode.
-Not right now.
-Agora não.
-Let's go.
-Vamos.
 Almost was.
 Quase foi.
 Please leave.
@@ -14682,14 +14682,14 @@ Sure.
 Maybe later.
 Maybe later.
 [Map207]
-The leaves almost seem to rustle to the beat.
-The leaves almost seem to rustle to the beat.
 I love this band.
 I love this band.
 Normally they wouldn't perform here, but they're currently on the off-season.
 Normally they wouldn't perform here, but they're currently on the off-season.
 I guess they really just like being on the stage.
 I guess they really just like being on the stage.
+The leaves almost seem to rustle to the beat.
+The leaves almost seem to rustle to the beat.
 Would you like some coffee?
 Would you like some coffee?
 We serve it freshly brewed for $550.
@@ -14700,6 +14700,10 @@ Thank you very much for your patronage.
 Thank you very much for your patronage.
 It seems like you don't have enough. I'm afraid I can't sell you this coffee.
 It seems like you don't have enough. I'm afraid I can't sell you this coffee.
+Notes on making specialty coffees are spread across the wall.
+Notes on making specialty coffees are spread across the wall.
+One such note notes flavor notes!
+One such note notes flavor notes!
 Just got back from a month of hiking.
 Just got back from a month of hiking.
 It's so strange being back in a city, but it's nice in its own way.
@@ -14724,10 +14728,8 @@ Our last chat was nice, but I got nothing right now.
 Our last chat was nice, but I got nothing right now.
 Just gonna enjoy the music.
 Just gonna enjoy the music.
-Notes on making specialty coffees are spread across the wall.
-Notes on making specialty coffees are spread across the wall.
-One such note notes flavor notes!
-One such note notes flavor notes!
+She seems too into her performance to notice you.
+She seems too into her performance to notice you.
 Well hey, if it isn't my favorite property investor!
 Well hey, if it isn't my favorite property investor!
 I've been going through some of my contacts trying to get a good deal on renovating the place.
@@ -14766,24 +14768,22 @@ I never thought I'd see the day where that place is back to its full glory.
 I never thought I'd see the day where that place is back to its full glory.
 Enjoy it, it's prime real estate.
 Enjoy it, it's prime real estate.
-She seems too into her performance to notice you.
-She seems too into her performance to notice you.
 Please don't touch that!
 Please don't touch that!
 I can ring you up over here!
 I can ring you up over here!
-A pastoral scene, showing a farm by a river.
-A pastoral scene, showing a farm by a river.
 He seems too into his performance to notice you.
 He seems too into his performance to notice you.
-Oh? Come here often?
-Oh? Come here often?
-No? Oh..
-No? Oh..
+A pastoral scene, showing a farm by a river.
+A pastoral scene, showing a farm by a river.
 The coffees on the highest shelves are resting before being ground.
 The coffees on the highest shelves are resting before being ground.
 The brewing setup is on the shelves that are easier to reach.
 The brewing setup is on the shelves that are easier to reach.
+Oh? Come here often?
+Oh? Come here often?
+No? Oh..
+No? Oh..
 A cheerful scene, featuring wildflowers in a meadow.
 A cheerful scene, featuring wildflowers in a meadow.
 The Makyan Furret is bobbing along to the music. It seems to really enjoy it!
@@ -14942,8 +14942,8 @@ Oh well, I've lost yet again.
 Oh well, I've lost yet again.
 No matter. I'm rich.
 No matter. I'm rich.
-I've paid for a lifetime supply of Max Revives.
-I've paid for a lifetime supply of Max Revives.
+I've paid for a lifetime supply of Full Restores.
+I've paid for a lifetime supply of Full Restores.
 I could fight you again right now if I wanted to, but I don't, since I'm really, really wealthy.
 I could fight you again right now if I wanted to, but I don't, since I'm really, really wealthy.
 People always talk about how beautiful Makya is.
@@ -16746,22 +16746,22 @@ I might be out of Pokemon, but if you try anything funny, you'll regret it.
 Eu posso até estar sem Pokémon, mas se você tentar qualquer gracinha, vai se arrepender.
 I might be out of pokemon, but if you try anything funny, you'll regret it.
 Eu posso até estar sem Pokémon, mas se você tentar qualquer gracinha, vai se arrepender.
-This specific Polywag plushie is really popular on the internet.
+This specific Poliwag plushie is really popular on the internet.
 Essa pelúcia específica de Poliwag é bastante popular na internet.
 It's got some weird name that I can't pronounce.
 Ela tem um nome esquisito que eu nem consigo pronunciar.
-I'm learning so much more than I ever did in school.
-Estou aprendendo tanta coisa que jamais aprenderia na escola.
-Like how to make a pipe bomb!
-Por exemplo, a como fazer uma bomba caseira!
-The stuff about "collective action" or "mutual aid" or whatever is nice too.
-Essa história de "esforço coletivo", ou "apoio mútuo" ou coisa assim é legal, também.
 North-West: Prizca Black Market
 Noroeste: Mercado Negro De Prizca
 East: Exit to the Battle Plaza
 Leste: Saída para a Praça De Batalha
 South-East: Sewer Junction
 Sudeste: Junção De Esgotos
+I'm learning so much more than I ever did in school.
+Estou aprendendo tanta coisa que jamais aprenderia na escola.
+Like how to make a pipe bomb!
+Por exemplo, a como fazer uma bomba caseira!
+The stuff about "collective action" or "mutual aid" or whatever is nice too.
+Essa história de "esforço coletivo", ou "apoio mútuo" ou coisa assim é legal, também.
 You a troublemaker, huh? Like me?
 Você é do tipo que causa encrenca, hein? Igual a mim?
 I see that spark of rebellion in your eye.
@@ -16788,14 +16788,14 @@ And with that, I'm gone!
 E com isso, tô indo embora!
 Hey, I didn't say you could prank ME!
 Ei, eu não disse que você podia pregar uma peça em MIM!
-The basics of first aid are scribbled onto the blackboard.
-Conhecimentos básicos de primeiros socorros estão rabiscados no quadro-negro.
 You look like you've been on a long journey.
 Você parece estar em uma grande jornada.
 Here, you'll never know when you'll need some plain old water.
 Aqui: você nunca sabe quando vai precisar da boa e velha água.
 Helping those a little less fortunate is the least I can do.
 Ajudar aqueles um pouco menos afortunados é o mínimo que posso fazer.
+The basics of first aid are scribbled onto the blackboard.
+Conhecimentos básicos de primeiros socorros estão rabiscados no quadro-negro.
 Opening the fridge, you find stocks of water bottles, bananas, and carrots.
 Abrindo a geladeira, você encontra um estoque de garrafas d'água, bananas e cenouras.
 There's also a brown bag of fast-food leftovers with the name "Zoé" scribbled on the side in black marker.
@@ -19543,42 +19543,6 @@ The PC is turned off.
 O Computador está desligado.
 With how quiet the gym is, you think it'd stand out as rude if you tried to turn it on.
 Com a quietude deste ginásio, você acha que seria rude tentar ligá-lo.
-This statuette is made of a special white clay.
-Esta estatueta é feita de uma argila branca especial.
-Statuettes like this, commonly known as "totems", are found throughout Makya.
-Estatuetas como esta, comumente conhecidas como "totens", são encontradas por toda a Makya.
-They are protected by regional law. Totems must stay where they are found!
-São protegidos por lei regional. Totens devem permanecer no local onde são encontrados!
-Anthropologists believe the spots where totems are found were of special importance to an ancient people.
-Antropologistas acreditam que os locais onde totens são encontrados eram de importância especial para um povo antigo.
-<imp>Question for Kids</imp>: Why do you think these statuettes were made?
-<imp>Pergunta pras crianças</imp>: Por que vocês acham que estas estatuetas foram feitas?
-Among the books on history, a scrapbook stands out.
-Entre os livros de história, um livro de recortes se destaca.
-The title is "Memories of Hoenn."
-O título é "Memórias de Hoenn".
-A cute sticker of a Trapinch dominates the front cover.
-Um adesivo fofo de um Trapinch domina a capa.
-Sorry, am I in your way?
-Desculpa, eu tô no seu caminho?
-Wait, of course I am, I'm a trainer!
-Espera -- é claro que tô: eu sou uma treinadora!
-I've been reading about ancient Makyan hero- trainers.
-Tenho lido a respeito de heró... digo, treinadores antigos de Makya.
-You might be even stronger than them!
-Você pode ser até mais forte que eles!
-I've got to stay here and continue my studies.
-Tenho que ficar aqui e continuar meus estudos.
-An Eevee plushy.
-Uma pelúcia de Eevee.
-A tag around its neck identifies it as "Lark".
-Uma etiqueta em sua coleira exibe o nome "Lark".
-Beakers of chemicals line the shelves.
-Béqueres com produtos químicos ocupam as prateleiras.
-The majority appear to be weak acids.
-A maioria parece consistir de ácidos fracos.
-The inscription is worn and hard to parse.
-A inscrição está desgastada e difícil de ler.
 Ah, \PN! I won’t waste your time by offering something hot to drink.
 Ah, \PN! Não desperdiçarei seu tempo oferecendo algo quente para beber.
 You’ve got a fight on your mind, don’t you?
@@ -19665,6 +19629,42 @@ Thank you, \PN. I think I’ll take a short break. You’re the last challenger 
 Obrigada, \PN. Acho que farei uma pequena pausa. Você é a última pessoa que estava esperando enfrentar antes do campeonato, de qualquer forma.
 You’re always welcome to stop by my home, though!
 Sempre te receberemos bem lá em casa, no entanto!
+This statuette is made of a special white clay.
+Esta estatueta é feita de uma argila branca especial.
+Statuettes like this, commonly known as "totems", are found throughout Makya.
+Estatuetas como esta, comumente conhecidas como "totens", são encontradas por toda a Makya.
+They are protected by regional law. Totems must stay where they are found!
+São protegidos por lei regional. Totens devem permanecer no local onde são encontrados!
+Anthropologists believe the spots where totems are found were of special importance to an ancient people.
+Antropologistas acreditam que os locais onde totens são encontrados eram de importância especial para um povo antigo.
+<imp>Question for Kids</imp>: Why do you think these statuettes were made?
+<imp>Pergunta pras crianças</imp>: Por que vocês acham que estas estatuetas foram feitas?
+Among the books on history, a scrapbook stands out.
+Entre os livros de história, um livro de recortes se destaca.
+The title is "Memories of Hoenn."
+O título é "Memórias de Hoenn".
+A cute sticker of a Trapinch dominates the front cover.
+Um adesivo fofo de um Trapinch domina a capa.
+Sorry, am I in your way?
+Desculpa, eu tô no seu caminho?
+Wait, of course I am, I'm a trainer!
+Espera -- é claro que tô: eu sou uma treinadora!
+I've been reading about ancient Makyan hero- trainers.
+Tenho lido a respeito de heró... digo, treinadores antigos de Makya.
+You might be even stronger than them!
+Você pode ser até mais forte que eles!
+I've got to stay here and continue my studies.
+Tenho que ficar aqui e continuar meus estudos.
+An Eevee plushy.
+Uma pelúcia de Eevee.
+A tag around its neck identifies it as "Lark".
+Uma etiqueta em sua coleira exibe o nome "Lark".
+Beakers of chemicals line the shelves.
+Béqueres com produtos químicos ocupam as prateleiras.
+The majority appear to be weak acids.
+A maioria parece consistir de ácidos fracos.
+The inscription is worn and hard to parse.
+A inscrição está desgastada e difícil de ler.
 Two rusty iron longswords.
 Duas espadas enferrujadas.
 This is a ceramic statuette of a human!
@@ -19677,6 +19677,14 @@ They surround statues of the <imp>legendary golems</imp>: Regice, Regirock, Regi
 Elas cercam as estátuas dos <imp>golens lendários</imp>: Regice, Regirock, Registeel, Regidrago e Regieleki!
 <imp>Question for Kids</imp>: If you made a statue of a person or Pokemon, who would you pick?
 <imp>Pergunta pras crianças</imp>: Se vocês fossem fazer uma estátua de uma pessoa ou Pokémon, de quem seria?
+Allow me to show you my little collection of curiosities.
+Allow me to show you my little collection of curiosities.
+Let's see if you can appreciate them!
+Let's see if you can appreciate them!
+Some treasures are buried in the earth, others soar through the skies... I've gotta go and seek out more!
+Some treasures are buried in the earth, others soar through the skies... I've gotta go and seek out more!
+I'd love to show you my collection again some time.
+I'd love to show you my collection again some time.
 I have to protect these relics from ruffians like you!
 Tenho que proteger estas relíquias de canalhas como você!
 They belong in a museum!
@@ -19741,6 +19749,14 @@ Basic archeology techniques are listed.
 Técnicas básicas de arqueologia estão listadas.
 They're given in order of most to least destructive and dangerous.
 Estão ordenadas da mais para a menos destrutiva e perigosa.
+Pretty impressive place, isn't it? All these ancient relics and forgotten legends...
+Pretty impressive place, isn't it? All these ancient relics and forgotten legends...
+But I'm not here to admire the past. I'm here to make history of my own!
+But I'm not here to admire the past. I'm here to make history of my own!
+Guess I've still got a long way to go before I become a star. But I'll get there, just you watch!
+Guess I've still got a long way to go before I become a star. But I'll get there, just you watch!
+Losing fights and gathering experience is just another step towards becoming a star.
+Losing fights and gathering experience is just another step towards becoming a star.
 The bookshelf is full of books on science and history.
 A prateleira está cheia de livros de ciência e história.
 They seem targeted at a younger audience.
@@ -22027,7 +22043,7 @@ A não ser que você esteja se referindo à extração de Regidrago — nesse ca
 Humans have this infuriatingly self-destructive need to tell secrets. I’m better than that.
 Humanos tem essa necessidade irritantemente autodestrutiva de contar segredos. Sou melhor do que isso.
 Well, I see the dialogue’s broken down fast.
-Bom, vejo que o nível da conversa caiu bem rápido. 
+Bom, vejo que o nível da conversa caiu bem rápido.
 Fine. Suffer.
 Que seja. Sofra.
 But I didn’t come here to engage in small talk.
@@ -34892,6 +34908,8 @@ Earthsplitter
 Earthsplitter
 Extreme Effort
 Extreme Effort
+Fault Stress
+Fault Stress
 Grounding
 Grounding
 Leyline Burst
@@ -37475,6 +37493,8 @@ The user cracks the earth under the target with a massive strike. This lowers th
 The user cracks the earth under the target with a massive strike. This lowers the user's Attack by four steps.
 The user uses all its might to attack its opponent, forcing the user to use Rest on its next turn.
 The user uses all its might to attack its opponent, forcing the user to use Rest on its next turn.
+The user builds up tectonic energy until the ground beneath the target erupts. It will fail if the user is hit before it is used.
+The user builds up tectonic energy until the ground beneath the target erupts. It will fail if the user is hit before it is used.
 The user stabilizes its stance. This raises its Attack, Sp. Def, and Accuracy by two steps.
 The user stabilizes its stance. This raises its Attack, Sp. Def, and Accuracy by two steps.
 Energy is sent through a conduit, erupting under the target. This move is also Psychic-type.
@@ -37707,8 +37727,8 @@ The user opens its soul to unleash massive energy. This lowers the user's Sp. At
 The user opens its soul to unleash massive energy. This lowers the user's Sp. Atk and Sp. Def by two steps.
 The target begins transforming into gold. It loses 1/8th HP every turn, scattering ten times as many coins as health lost.
 The target begins transforming into gold. It loses 1/8th HP every turn, scattering ten times as many coins as health lost.
-The user makes the target hit itself by possessing its body. This move does 50% more damage if the target is asleep.
-The user makes the target hit itself by possessing its body. This move does 50% more damage if the target is asleep.
+The user makes the target hit itself by possessing its body. This move does double damage if the target is asleep.
+The user makes the target hit itself by possessing its body. This move does double damage if the target is asleep.
 The user summons apparitions that dance around hypnotically before they multi-hit two to five times.
 The user summons apparitions that dance around hypnotically before they multi-hit two to five times.
 The user practices its punches against ghostly illusions, raising its Attack, Speed, and Accuracy.
@@ -43374,8 +43394,8 @@ During eclipse, it restores its HP by half the damage it deals with attacks.
 During eclipse, it restores its HP by half the damage it deals with attacks.
 Attacks this Pokémon uses that don't share a type with it are boosted by 50%. It can't use attacks of its own types.
 Attacks this Pokémon uses that don't share a type with it are boosted by 50%. It can't use attacks of its own types.
-At the beginning of every 5th turn, this Pokémon forcibly switches into battle. It chooses which move it will use that turn.
-At the beginning of every 5th turn, this Pokémon forcibly switches into battle. It chooses which move it will use that turn.
+At the start of every 5th turn, this Pokémon forcibly switches into battle. When it does, raises its highest stat by 2 steps.
+At the start of every 5th turn, this Pokémon forcibly switches into battle. When it does, raises its highest stat by 2 steps.
 At the end of every turn, its stats shift position (Attack-> Defense -> Sp. Atk -> Sp. Def -> Speed -> Attack...)
 At the end of every turn, its stats shift position (Attack-> Defense -> Sp. Atk -> Sp. Def -> Speed -> Attack...)
 Healing on this Pokémon is reversed.
@@ -46302,6 +46322,10 @@ Lucia
 Lucia
 Rangsan
 Rangsan
+Penelope
+Penelope
+Cocci
+Cocci
 Samorn
 Samorn
 Bradley
@@ -64808,6 +64832,36 @@ Does more damage the heavier the target is. Range {1}-{2}
 <u>Lower every Stat</u>: Eon Dew
 Random Added Effect Chance
 Random Added Effect Chance
+Candies
+Candies
+If Attack and Sp. Atk are equal, it'll default to Physical.
+If Attack and Sp. Atk are equal, it'll default to Physical.
+Flex-type moves change type based on the user's first type.
+Flex-type moves change type based on the user's first type.
+So a Flex move used by a Fire/Ground Pokémon will become a Fire-type move.
+So a Flex move used by a Fire/Ground Pokémon will become a Fire-type move.
+Home Sweet Home
+Home Sweet Home
+Real Estate Agent
+Real Estate Agent
+Buy the investment house.
+Buy the investment house.
+Purchase basic renovations.
+Purchase basic renovations.
+Purchase house furniture.
+Purchase house furniture.
+Prizca East, The Tunes
+Prizca East, The Tunes
+A man in Prizca East is desperate to sell a vacant house: prime location, but bad condition. Do you have enough money to invest in this fixer-upper?
+A man in Prizca East is desperate to sell a vacant house: prime location, but bad condition. Do you have enough money to invest in this fixer-upper?
+{1} cannot use moves of its own types!
+{1} cannot use moves of its own types!
+{1} cannot use moves, that aren't of its own types!
+{1} cannot use moves, that aren't of its own types!
+{1} is building up stress!
+{1} is building up stress!
+{1}'s stress broke too early!
+{1}'s stress broke too early!
 [27]
 0
 Animated
@@ -66699,6 +66753,8 @@ Probe Weakness
 Probe Weakness
 Focus Punch
 Focus Punch
+Fault Stress
+Fault Stress
 Follow Me
 Follow Me
 Ability Suppressed
