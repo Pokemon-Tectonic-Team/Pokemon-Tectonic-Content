@@ -38945,7 +38945,7 @@ Choice Specs
 Choice Scarf
 Lenço Da Escolha
 Lumber Axe
-Lumber Axe
+Machado De Lenhador
 Heat Rock
 Rocha Quente
 Damp Rock
@@ -39850,7 +39850,7 @@ Choice Specs
 Choice Scarves
 Lenços Da Escolha
 Lumber Axes
-Lumber Axes
+Machados De Lenhador
 Heat Rocks
 Rochas Quentes
 Damp Rocks
@@ -40795,7 +40795,7 @@ Equipável. É consumida para livrar o usuário de uma variedade de efeitos de m
 A held item. It restores any lowered stat in battle.
 Equipável. É consumida para restaurar qualquer atributo diminuído em batalha.
 A held item. Lowered stats on the holder are also applied to foes.
-Equipável. Uma vez por batalha, aplica reduções de atributo do portador em adversários.
+Equipável. Uma vez por batalha, aplica reduções de atributo do portador a adversários.
 A held item. Doubles the Speed of the holder's move once per battle.
 Equipável. Uma vez por batalha, dobra a Velocidade do portador.
 A held item. Boosts the power of a special move by 15% and makes it physical, once per battle.
@@ -40805,7 +40805,7 @@ Equipável. Uma vez por batalha, aumenta o dano de um ataque físico em 15% e o 
 A held item. It allows the immediate use of a move that charges up first.
 Equipável. É consumida para permitir o uso imediato de um movimento que precisa ser carregado antes.
 A held item. It allows user to skip the recharging turn of an exhausting move.
-Equipável. É consumida para permitir o portador pular um turno de recarga de um movimento exaustivo.
+Equipável. É consumida para permitir ao portador pular um turno de recarga de um movimento exaustivo.
 A held item. When a foe raises their stats, the herb is consumed to copy the increase.
 Equipável. Quando um oponente aumenta atributos, é consumida para copiar o aumento.
 A held item. When a foe raises their stats, the herb is consumed to reset their stats.
@@ -40945,7 +40945,7 @@ Uma Jóia de essência natural.<<n>>Aumenta o dano de um ataque do tipo Grama em
 A gem with an essence of ice. Boosts the power of an Ice-type move by 50% once per battle.
 Uma Jóia de essência gelada.<<n>>Aumenta o dano de um ataque do tipo Gelo em 50% 1x por batalha.
 A gem with an essence of combat. Boosts the power of a Fighting-type move by 50% once per battle.
-Uma Jóia de essência heróica.<<n>>Aumenta o dano de um ataque do tipo Lutador em 50% 1x por batalha.
+Uma Jóia de essência nobre.<<n>>Aumenta o dano de um ataque do tipo Lutador em 50% 1x por batalha.
 A gem with an essence of poison. Boosts the power of a Poison-type move by 50% once per battle.
 Uma Jóia de essência pútrida.<<n>>Aumenta o dano de um ataque do tipo Venenoso em 50% 1x por batalha.
 A gem with an essence of land. Boosts the power of a Ground-type move by 50% once per battle.
@@ -40955,7 +40955,7 @@ Uma Jóia de essência aérea.<<n>>Aumenta o dano de um ataque do tipo Voador em
 A gem with an essence of the mind. Boosts the power of a Psychic-type move by 50% once per battle.
 Uma Jóia de essência mental.<<n>>Aumenta o dano de um ataque do tipo Psíquico em 50% 1x por batalha.
 A gem with an insect-like essence. Boosts the power of a Bug-type move by 50% once per battle.
-Uma Jóia de essência artrópode.<<n>>Aumenta o dano de um ataque do tipo Inseto em 50% 1x por batalha.
+Uma Jóia de essência rastejante.<<n>>Aumenta o dano de um ataque do tipo Inseto em 50% 1x por batalha.
 A gem with an essence of rock. Boosts the power of a Rock-type move by 50% once per battle.
 Uma Jóia de essência rígida.<<n>>Aumenta o dano de um ataque do tipo Pedra em 50% 1x por batalha.
 A gem with a spectral essence. Boosts the power of a Ghost-type move by 50% once per battle.
@@ -40971,9 +40971,9 @@ Uma Jóia de essência ordinária.<<n>>Aumenta o dano de um ataque do tipo Norma
 A gem with an essence of the fey. Boosts the power of a Fairy-type move by 50% once per battle.
 Uma Jóia de essência etérea.<<n>>Aumenta o dano de um ataque do tipo Fada em 50% 1x por batalha.
 A spray-type medicine for wounds. It restores the HP of one Pokémon, fainted or able, by 40 points.
-Um medicamento borrifável. Restaura os PV de um Pokémon, desmaiado ou não, em 40 pontos
+Um medicamento borrifável. Restaura os PV de um Pokémon, desmaiado ou não, em 40 pontos.
 A spray-type medicine for wounds. It restores the HP of one Pokémon, fainted or able, by 80 points.
-Um medicamento borrifável. Restaura os PV de um Pokémon, desmaiado ou não, em 80 pontos
+Um medicamento borrifável. Restaura os PV de um Pokémon, desmaiado ou não, em 80 pontos.
 A spray-type medicine for wounds. It restores the HP of one Pokémon, fainted or able, by 120 points.
 Um medicamento borrifável. Restaura os PV de um Pokémon, desmaiado ou não, em 120 pontos.
 A spray-type medicine for wounds. It completely restores the HP of a single Pokémon, fainted or able.
@@ -41159,7 +41159,7 @@ Um combinador em forma de cunha que funde Kyurem e um certo Pokémon. São ditos
 A glass that reveals the truth. It is a mysterious glass that returns a Pokémon back to its original shape.
 Um espelho que revela a verdade. Um artefato misterioso que retorna um Pokémon à sua forma original.
 A shiny charm which doubles the chance of finding a Shiny Pokémon.
-Um amuleto brilhante que dobra suas chances de encontrar Pokémon Shinies.
+Um amuleto brilhante que dobra suas chances de encontrar Pokémon Shiny.
 A charm in the shape of a tooth. It increases the EXP. gained from EXP Candy by 15%.
 Um amuleto com forma de dente. Aumenta o EXP. ganho de Doces De EXP. em 15%.
 A comforting charm which doubles the happiness your Pokémon gain from being close to you.
@@ -41211,7 +41211,7 @@ Usado por um herói para parar um terrível desastre. O portador leva 10% menos 
 Used by a hero to halt a terrible disaster. The wielder deals 10% more move damage.
 Usado por um herói para parar um terrível desastre. O portador dá 10% mais dano com ataques.
 Reins that people presented to the king. They enable Calyrex to connect with its beloved steed.
-Rédeas presenteadas ao rei pelo povo. Permitem a Calyrex conectar-se a seu querido corcel.
+Rédeas presenteadas ao rei pelo povo. Permitem a Calyrex conectar-se ao seu querido corcel.
 A charm that increases the EXP. Pokémon earn by 10%. A machine-like object is inside the charm.
 Um amuleto que aumenta a EXP. que seus Pokémon ganham em 10%. Há um objeto mecânico dentro do amuleto.
 A charm that doubles the chance of getting a critical catch.
@@ -41305,13 +41305,13 @@ Um dispositivo tecnológico que cria um Relatório De Batalha ao analisar o resu
 An upgraded, hi-tech recording device. It increases experience earned from battles by 10%.
 Um dispositivo tecnológico gravador melhorado. Aumenta a Experiência ganha em batalhas em 10%.
 A detailed report on how to improve as a trainer. If you decide to read it, your level cap will be raised by 5.
-Um relatório detalhado sobre como melhorar como treinador. Caso leia, seu limite de nível aumentará em 5.
+Um relatório detalhado sobre como treinar melhor seus Pokémon. Se ler, seu limite de nível aumentará em 5.
 It would be a delicious treat if you were a Pokémon.
 Seria um petisco delicioso se você fosse um Pokémon.
 A mysterious data storage device. Plug it into any PC to unlock The Omnitutor.
 Um misterioso dispositivo de armazenamento. Conecte a qualquer PC para desbloquear o OmniTutor.
 A vial of shimmering ocean water. It makes a certain Pokémon evolve.
-A vial of shimmering ocean water. It makes a certain Pokémon evolve.
+Um frasco de água brilhante do mar. Faz um certo Pokémon evoluir.
 It's a cup filled with warm coffee. You probably shouldn't be keeping this in your backpack.
 É um copo cheio de café quente. Você provavelmente não deveria estar carregando isso na sua mochila.
 A package containing an important shipment destined for LuxTech.
@@ -49093,7 +49093,7 @@ Itens
 Medicine
 Medicina
 Candy
-Doces
+Candy
 Evolution Items
 Evolução
 TMs
