@@ -23314,127 +23314,127 @@ Ou talvez eu deva dizer "descendo pro Lago Das Terras Altas".
 ...talvez eu tenha falado demais.
 [Map346]
 It's hard for me to fit in here.
-It's hard for me to fit in here.
+É difícil para mim socializar aqui.
 I was only invited as a reward for most lines of code written last quarter.
-I was only invited as a reward for most lines of code written last quarter.
+Só fui convidado como recompensa por ter sido o "programador que escreveu o maior número de linhas de código" do último trimestre.
 Is that even such a good metric of productivity? I dunno...
-Is that even such a good metric of productivity? I dunno...
+Isso sequer pode ser considerado uma boa métrica de produtividade? Sei não...
 Welcome to the party! Want a moon rock?
-Welcome to the party! Want a moon rock?
+Boas-vindas à festa! Quer uma <i>moon rock</i>?
 No, seriously. I was on the space shuttle launch in Alola last month - we brought all kinds of Pokémon back with us!
-No, seriously. I was on the space shuttle launch in Alola last month - we brought all kinds of Pokémon back with us!
+Não, é serio. Participei do lançamento do ônibus espacial em Alola, no mês passado. Trouxemos todo tipo de Pokémon de volta conosco!
 These ones didn't wind up being useful for research, so I've just been handing them out as party favors.
-These ones didn't wind up being useful for research, so I've just been handing them out as party favors.
+Esses aqui acabaram não sendo tão úteis para pesquisas, então estive distribuindo eles como lembrancinhas de festa.
 I've got Solrock and Lunatone. Which do you want?
-I've got Solrock and Lunatone. Which do you want?
+Tenho um Solrock e uma Lunatone. Qual você quer?
 You sure? These rocks're pretty far from home. Could use a good friend.
-You sure? These rocks're pretty far from home.  Could use a good friend.
+Tem certeza? Essas pedras estão bem longe de casa. Podem precisar de companhia.
 We could all use a good friend.
-We could all use a good friend.
+Todos precisamos de uma boa companhia.
 Well, let me know if you change your mind. Enjoy the party!
-Well, let me know if you change your mind. Enjoy the party!
+Bom, fale comigo se mudar de ideia. Aproveite a festa!
 Here you are! One Solrock, fresh from the far reaches of space.
-Here you are! One Solrock, fresh from the far reaches of space.
+Aqui está! Um Solrock fresquinho, vindo diretamente dos confins do espaço.
 Here you are! One Lunatone, straight from the lunar surface.
-Here you are! One Lunatone, straight from the lunar surface.
+Aqui está! Uma Lunatone fresquinha, vinda diretamente dos confins do espaço.
 Good memories on that mission, you know. Lots of new friends.
-Good memories on that mission, you know. Lots of new friends.
+Tenho boas memórias daquela missão, sabe? Fiz muitas amizades novas.
 Like Lainie. I wonder what she's up to now?
-Like Lainie. I wonder what she's up to now?
+Tipo a Lainie. O que será que ela tá fazendo agora?
 What? Where am I?
-What? Where am I?
+O quê? Onde estou?
 What- oh... oh god...
-What- oh... oh god...
+O qu- oh... meu deus...
 Space was so dark... so cold, and so very dark...
-Space was so dark... so cold, and so very dark...
+O espaço era tão escuro... tão frio e tão, tão escuro...
 I need to go. I need to see the sun.
-I need to go. I need to see the sun.
+Tenho que ir embora. Tenho que ver o sol.
 Isn't it a bit peculiar that this house is entirely symmetrical?
-Isn't it a bit peculiar that this house is entirely symmetrical?
+Não é um tanto peculiar que esta casa seja completamente simétrica?
 And the mix of Kalosian and Kantonian aesthetics...
-And the mix of Kalosian and Kantonian aesthetics...
+E essa mistura das estéticas de Kanto e de Kalos...
 Maybe you'd disagree, but it rings a mite tacky to me.
-Maybe you'd disagree, but it rings a mite tacky to me.
+Talvez você discorde, mas me parece um tanto cafona.
 The most important thing to learn in your life is how to be generous.
-The most important thing to learn in your life is how to be generous.
+A coisa mais importante a se aprender na vida é ter generosidade.
 I once gave $1,000,000 towards that Pokemon sanctuary west of Velenz.
-I once gave $1,000,000 towards that Pokemon sanctuary west of Velenz.
+Uma vez, dei $1.000.000 àquele santuário Pokémon a oeste de Velenze.
 Just talking about it has got me in a giving mood. Here, take this.
-Just talking about it has got me in a giving mood. Here, take this.
+Só de falar nisso, fiquei com vontade de presentear alguém. Aqui, tome isto.
 Now now, you wouldn't be asking me to give you another one, would you?
-Now now, you wouldn't be asking me to give you another one, would you?
+Ora, ora… você não vai me pedir para te dar outra, vai?
 The most important thing to learn in your life is how to be happy with what you have.
-The most important thing to learn in your life is how to be happy with what you have.
+A coisa mais importante a se aprender na vida é ser feliz com o que você tem.
 Welcome, \PN!
-Welcome, \PN!
+Boas-vindas, \PN!
 Oh, I can see the shock on your face.
-Oh, I can see the shock on your face.
+Ah, consigo ver a surpresa em seu rosto.
 I recognize you from pictures your mother showed me.
-I recognize you from pictures your mother showed me.
+Consigo te reconhecer por causa de fotos que sua mãe me mostrou.
 We meet often at LuxTech events. She's a real business leader, your mother!
-We meet often at LuxTech events. She's a real business leader, your mother!
+Nos encontrávamos frequentemente em eventos da LuxTech. Sua mãe é uma verdadeira líder de negócios!
 I think it's fair for me to say that she's an inspiration to all of us.
-I think it's fair for me to say that she's an inspiration to all of us.
+Acho que é justo dizer que ela é uma grande inspiração para todos nós.
 I hope you enjoy yourself at our little soiree.
-I hope you enjoy yourself at our little soiree.
+Espero que desfrute bem de nossa pequena confraternização.
 Trainers should just learn to surf with their Pokemon, like they used to.
-Trainers should just learn to surf with their Pokemon, like they used to.
+Treinadores deveriam simplesmente aprender a surfar com os seus Pokémon, do jeito que era antes.
 My Feraligatr and I were quite the pair...
-My Feraligatr and I were quite the pair...
+Meu Feraligatr e eu éramos uma dupla e tanto...
 Nasty business, that thing with the bridge. Good thing I have a boat...
-Nasty business, that thing with the bridge. Good thing I have a boat...
+Que desastrosa situação, aquela com a ponte. Ainda bem que tenho um barco...
 This piece was sculpted by Noel, the Gym Leader on the eastern half of Prizca.
-This piece was sculpted by Noel, the Gym Leader on the eastern half of Prizca.
+Esta estátua foi esculpida pelo Noel, líder do ginásio na parte oriental de Prizca.
 I can tell just by looking at it!
-I can tell just by looking at it!
+Consigo perceber isso só de olhar para ela!
 You know, I had a keen interest in Noel even before all that nonsense with Team Chasm.
-You know, I had a keen interest in Noel even before all that nonsense with Team Chasm.
+Sabe, eu tinha um grande interesse no Noel antes mesmo de toda essa confusão com a Equipe Chasm.
 I've really hit my stride at LuxTech.
-I've really hit my stride at LuxTech.
+Acho que realmente me encontrei na LuxTech.
 Moving smart and talking fast. Striking deals and meeting deadlines.
-Moving smart and talking fast. Striking deals and meeting deadlines.
+Tenho consegui fazer escolhas inteligentes e falar bem rápido. Fechar negócios e cumprir prazos.
 I could never show off my talents in Chasm.
-I could never show off my talents in Chasm.
+Eu jamais teria conseguido alcançar meu potencial na Chasm.
 The nerve they had to assign me to the docks, of all places.
-The nerve they had to assign me to the docks, of all places.
+A audácia que eles tiveram de me mandar logo pras docas...
 Here you are, a specialty of the Kalos Region, made fresh this morning!
-Here you are, a specialty of the Kalos Region, made fresh this morning!
+Aqui, tome: é uma especialidade da Região De Kalos. Foi preparada hoje de manhã!
 My deepest apologies, it seems we've run out of Galettes.
-My deepest apologies, it seems we've run out of Galettes.
+Minhas mais sinceras desculpas, parece que estamos sem Crepes.
 What in the world is wrong with this thing...
-What in the world is wrong with this thing...
+O que diabos há de errado com esse treco...
 You see the scientist struggle with a computer that is rapidly blinking and turns off.
-You see the scientist struggle with a computer that is rapidly blinking and turns off.
+Você vê a cientista tentando arrumar um computador que está piscando rapidamente e acaba desligando.
 There's something up with this computer. If only I had a Porygon to work it out...
-There's something up with this computer. If only I had a Porygon to work it out...
+Tem algo errado com esse computador. Se eu tivesse um Porygon para resolver isso...
 Actually hey, could you go and get me one please?
-Actually hey, could you go and get me one please?
+Pensando bem, ei, você poderia, por favor, me arrumar um?
 I've been needing one anyways, since I work with computers. So please do a trade with me for it, I'll figure out what to get you for it.
-I've been needing one anyways, since I work with computers. So please do a trade with me for it, I'll figure out what to get you for it.
+Tenho precisado de um, de qualquer forma, já que trabalho com computadores. Então, por favor, troque um Porygon comigo. Vou pensar no que eu posso te oferecer em troca.
 Well no rush, maybe it'll mysteriously start working again... and yes, I turned it off and on again.
-Well no rush, maybe it'll mysteriously start working again... and yes, I turned it off and on again.
+Bom, sem pressa. Talvez ele misteriosamente comece a funcionar de novo... e sim: já tentei desligar ele e ligar de novo.
 Ah, alright. Check again with me if you change your mind.
-Ah, alright. Check again with me if you change your mind.
+Ah, sem problemas. Fale comigo de novo se mudar de ideia.
 Thank you, let's get it traded.
-Thank you, let's get it traded.
+Obrigada, vamos trocar.
 You trade over the Porygon. It enters the computer, and a buzzing sound is heard as a Shedinja flies out.
-You trade over the Porygon. It enters the computer, and a buzzing sound is heard as a Shedinja flies out.
+Você entrega o Porygon. Ele entra no computador e, com um zumbido, um Shedinja voa para fora.
 You catch it to prevent it from causing any other trouble.
-You catch it to prevent it from causing any other trouble.
+Você o captura para evitar que cause mais problemas.
 What the- it was actually a bug in there? Well damn, okay. You can keep it I guess, the computer is working perfectly.
-What the- it was actually a bug in there? Well damn, okay. You can keep it I guess, the computer is working perfectly.
+Mas o quê - tinha mesmo um <i>bug</i> lá dentro? Eita, tá bom, né? Pode ficar com ele, eu acho. O computador está funcionando perfeitamente.
 Thank you for this!
-Thank you for this!
+Obrigada por isso!
 Maybe later.
-Maybe later.
+Talvez depois.
 I'll take a Solrock.
-I'll take a Solrock.
+Vou ficar com o Solrock.
 I'll take a Lunatone.
-I'll take a Lunatone.
+Vou ficar com a Lunatone.
 No
-No
+Não
 Yes
-Yes
+Sim
 [Map347]
 I used to do maintanence on the bridge that crosses the Eleig river to the west of here.
 I used to do maintanence on the bridge that crosses the Eleig river to the west of here.
@@ -62307,23 +62307,23 @@ Don't you know who I am? I can't keep risking my head every day!
 Tch, don't have one? They sell them in the castle courtyard. Diego's something or another.
 Tch, don't have one? They sell them in the castle courtyard. Diego's something or another.
 \wm<i>The mention of a certain someone manifests a ball of light...</i>
-\wm<i>The mention of a certain someone manifests a ball of light...</i>
+\wm<i>A menção a um certo alguém manifesta um orbe de luz...</i>
 \wm<i>You get the sense that you've collected enough light.</i>
-\wm<i>You get the sense that you've collected enough light.</i>
+\wm<i>Você tem a sensação de que coletou luz suficiente.</i>
 \wm<i>Your friend will be very pleased.</i>
-\wm<i>Your friend will be very pleased.</i>
+\wm<i>Sua amiga ficará muito contente.</i>
 \wm<i>You should visit her very nice house.</i>
-\wm<i>You should visit her very nice house.</i>
+\wm<i>Você deveria visitá-la em sua agradável casa.</i>
 \wm<i>She is waiting for you <imp>near Velenz</imp>...</i>
-\wm<i>She is waiting for you <imp>near Velenz</imp>...</i>
+\wm<i>Ela está esperando por você <imp>nos arredores de Velenze</imp>...</i>
 \wm<i>You get the sense that you've found about half the light you need.</i>
-\wm<i>You get the sense that you've found about half the light you need.</i>
+\wm<i>Você tem a sensação de que coletou cerca de metade da luz que precisa.</i>
 \wm<i>Your friend is waiting with anticipation.</i>
-\wm<i>Your friend is waiting with anticipation.</i>
+\wm<i>Sua amiga está aguardando ansiosamente.</i>
 \wm<i>Continue your collection.</i>
-\wm<i>Continue your collection.</i>
+\wm<i>Continue sua coleta.</i>
 \wm<i>A <imp>vision of golden light</imp> appears in your mind...</i>
-\wm<i>A <imp>vision of golden light</imp> appears in your mind...</i>
+\wm<i>Uma <imp>visão de luz dourada</imp> aparece na sua mente...</i>
 \wm\ss<i>{1}</i>
 \wm\ss<i>{1}</i>
 A tattered notebook sits on the table.
