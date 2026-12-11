@@ -57,20 +57,20 @@ DOCK_LOCATIONS = {
         :event_id => 19,
         :unlock_switch => 151,
     },
-}
+}.freeze
 
-def unlockBoatingSpot(dockID,ignoreAlreadyActive=false)
+def unlockBoatingSpot(dockID, ignoreAlreadyActive = false)
     dockInfo = DOCK_LOCATIONS[dockID]
-    raise _INTL("Dock ID {1} has no unlock_switch defined. Cannot unlock!",dockID) if dockInfo[:unlock_switch].nil?
+    raise _INTL("Dock ID {1} has no unlock_switch defined. Cannot unlock!", dockID) if dockInfo[:unlock_switch].nil?
     return if getGlobalSwitch(dockInfo[:unlock_switch]) && !ignoreAlreadyActive
     mapName = dockInfo[:map_name]
-    text = _INTL("You can now travel to <imp>{1}</imp> on your boat!",mapName)
+    text = _INTL("You can now travel to <imp>{1}</imp> on your boat!", mapName)
     pbMessage(_INTL("\\wm{1}\\me[Slots win]\\wtnp[80]\1", text))
     pbSetGlobalSwitch(dockInfo[:unlock_switch])
 end
 
 def unlockAllBoatingSpots
-    DOCK_LOCATIONS.each do |dockID, dockInfo|
+    DOCK_LOCATIONS.each_value do |dockInfo|
         next unless dockInfo[:unlock_switch]
         pbSetGlobalSwitch(dockInfo[:unlock_switch])
     end
@@ -95,7 +95,7 @@ def boatTravel(currentDock = nil)
 
     commands.push(_INTL("Cancel"))
 
-    choiceNumber = pbMessage(_INTL("Where would you like to go?"),commands,commands.length)
+    choiceNumber = pbMessage(_INTL("Where would you like to go?"), commands, commands.length)
 
     return if choiceNumber == commands.length - 1 # Cancel
 
@@ -116,5 +116,5 @@ end
 def warpToBoatWaypoint(dockID)
     dockInfo = DOCK_LOCATIONS[dockID]
     direction = dockInfo[:direction] || Up
-    transferPlayerToEvent(dockInfo[:event_id],direction,dockInfo[:map_id])
+    transferPlayerToEvent(dockInfo[:event_id], direction, dockInfo[:map_id])
 end
