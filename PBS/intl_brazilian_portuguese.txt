@@ -23285,33 +23285,33 @@ Não.
 [Map344]
 [Map345]
 Its full of bait to use in fishing.
-Its full of bait to use in fishing.
+Está cheia de iscas para pesca.
 You an angler? Nah, you don't much look the type.
-You an angler? Nah, you don't much look the type.
+Você pesca? Nem, você não tem o jeitão.
 More like the type to own a boat!
-More like the type to own a boat!
+Tem mais a cara de alguém que tem um barco!
 For a fee I can let ya park your boat on the dock out front.
-For a fee I can let ya park your boat on the dock out front.
+Por uma taxa, eu posso te deixar atracar seu barco no pier daqui da frente.
 Alright, just sign here... and, it's legally yours to use.
-Alright, just sign here... and, it's legally yours to use.
+Beleza, assina aqui... pronto, legalmente, você pode usar.
 Hope your trips on the Eleig are enjoyable!
-Hope your trips on the Eleig are enjoyable!
+Espero que seus passeios no Eleig estejam sendo agradáveis!
 You don't have the cash? My read on you musta been wrong.
-You don't have the cash? My read on you musta been wrong.
+Você não tem dinheiro? Minha impressão a seu respeito estava errada.
 Alright, fair's fair.
-Alright, fair's fair.
+Tudo bem. Justo, justo.
 That your boat? Whoooeeeeeh.
-That your boat? Whoooeeeeeh.
+Aquele barco é seu? Caraaaaamba.
 It's a real beauty.
-It's a real beauty.
+É uma belezura só.
 Got any good fishing spots?
-Got any good fishing spots?
+Você tem algum lugar bom pra pescar?
 Myself, I got a secret spot up on the Highland Lake.
-Myself, I got a secret spot up on the Highland Lake.
+Eu tenho um lugar secreto subindo pro Lago Das Terras Altas.
 Or maybe I should say "down" in the Highland Lake.
-Or maybe I should say "down" in the Highland Lake.
+Ou talvez eu deva dizer "descendo pro Lago Das Terras Altas".
 ...maybe I've said too much.
-...maybe I've said too much.
+...talvez eu tenha falado demais.
 [Map346]
 It's hard for me to fit in here.
 It's hard for me to fit in here.
@@ -59279,7 +59279,7 @@ Está segurando {1}!
 A money cost can't be negative!
 A money cost can't be negative!
 \PN hands over the ${1}.
-\PN hands over the ${1}.
+\PN entrega os ${1}.
 Bug Catcher Ed
 Bug Catcher Ed
 Bug Catcher Benny
@@ -62779,7 +62779,7 @@ It's a vending machine.
 Dock ID {1} has no unlock_switch defined. Cannot unlock!
 Dock ID {1} has no unlock_switch defined. Cannot unlock!
 You can now travel to <imp>{1}</imp> on your boat!
-You can now travel to <imp>{1}</imp> on your boat!
+Agora você pode viajar até <imp>{1}</imp> no seu barco!
 \wm{1}\me<<[>>Slots win<<]>>\wtnp<<[>>80<<]>><<1>>
 \wm{1}\me<<[>>Slots win<<]>>\wtnp<<[>>80<<]>><<1>>
 All boating spots were unlocked.
@@ -63629,7 +63629,7 @@ Happens a lot.
 Where?
 Where?
 Whaddya say to $10,000 for renter's rights?
-Whaddya say to $10,000 for renter's rights?
+O que você acha de $10.000 pelos direitos de locatário?
 Get lost kid.
 Get lost kid.
 I'll take a Solrock.
