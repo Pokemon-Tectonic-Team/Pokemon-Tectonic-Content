@@ -4266,12 +4266,8 @@ Everyone I know is going wild over the Pokemon you traded me.
 Todos están locos por el Pokémon que me intercambiaste.
 I've got a whole 83 likes on my latest post.
 Conseguí un total de 83 likes en mi último post.
-An atlas of Makya sits on top of brochures for river cruises in other regions.
-Puedes ver un atlas de Makya sobre una pila de panfletos para viajes en el río de otras regiones.
-Only registered guests can go beyond this point.
-Sólo huéspedes registrados pueden pasar de este punto.
-You'll either have to make a reservation, or have a current guest invite you in.
-Tendrás que hacer una reservación, o que un huésped actual te invite.
+Here I have to smile all the time and deal with stuck-up customers.
+Aquí tengo que sonreír todo el tiempo y lidiar con clientes molestos.
 During my illustrious sailing career, I conquered every sea of this wide world.
 Durante mi ilustre carrera como marinero, conquisté cada mar de este vasto mundo.
 With no challenges ahead of me, I began to grow bored.
@@ -6225,6 +6221,8 @@ No, I don’t have anything better to do than wait here for someone to get my sh
 No, no tengo nada mejor que hacer que esperar aquí a alguien que consiga mi cargamento de donde sea que esté en las cuevas.
 I mean, I have a phone. Ever heard of a video call?
 Osea, tengo un celular. ¿Has escuchado hablar sobre las videollamadas?
+"Sponsored by LuxTech."
+"Patrocinado por LuxTech."
 A brochure for the Makya region.
 Un folleto para la región de Makya.
 "Visit the cozy Svait Lodge! Climb Mt. Kilna! See the historic Prizca Castle!"
@@ -8995,6 +8993,8 @@ If said luck does begin to turn, though, I encourage you to read my guide.
 Pero si tal suerte empieza a invertirse, te recomiendo leer mi guía.
 It’s up on one of the computers.
 Está en una de las computadoras.
+There are dozens and dozens of items to pick from, so I’m sure you can find something to match your Pokémon!
+¡Hay docenas y docenas de objetos que elegir, así que asegúrate de elegir algo que vaya bien con tu Pokémon!
 Sure?
 ¿Seguro?
 No thanks.
@@ -9911,6 +9911,8 @@ I dare not leave her alone, claiming to be me, so off I go!
 No me atrevo a dejarla sola, clamando ser yo, ¡Así que ahí voy!
 Fare you well, traveler!
 ¡Adiós, viajero!
+Northeast: Scenic Trail
+Noreste: Valle Escénico
 We'll see.
 Ya veremos.
 ...
@@ -12286,8 +12288,8 @@ I can probably take a break, with Trainers like you walking around.
 Probablemente puedo tomar un descanso, con Entrenadores como tú caminando alrededor.
 See ya.
 Nos vemos.
-Well, they don't pay me to bring my Max Revives home...
-Bueno, no me pagan para traer mis Revivires Máximos a casa…
+Well, they don't pay me to bring my healing supplies home...
+Bueno, no me pagan para traer mis suministros de curación a casa…
 I'm tending to my Pokemon right now.
 Estoy atendiendo a mis Pokémon ahora mismo.
 A portent felt, a divination.
@@ -12628,6 +12630,8 @@ But before I focus too much on scansion...
 Pero antes de continuar con esta escansión...
 I'll state the reward, a kit expansion!
 ¡Te presento tu premio, para tu kit, una expansión!
+Used to look a little more pretty before the Bibarel cut down the trees, but I appreciate the company.
+Solía ser un poco más bonito antes de que los Bibarel cortaran los árboles, pero aprecio la compañía.
 Capisce.
 Capisce.
 You OK?
@@ -14902,6 +14906,8 @@ You think that I'm battling you with my full strength?
 ¿Crees que estoy combatiendo con toda mi fuerza?
 Foolish! Get real!
 ¡Ingenuo! ¡Despierta!
+I've paid for a lifetime supply of Full Restores.
+Pagué por un suministro de por vida de Revivires Máximos.
 The shipment of fruit from Frostflow got done without a hitch.
 El cargamento de fruta de Escarcha se hizo sin problemas.
 Or so I thought. This here Bounsweet tagged along, the rascal, and now I don't know what to do with it.
@@ -15880,6 +15886,8 @@ We got these conveyor belts installed a few years back, so the cliffside isn't a
 Instalamos estas cintas transportadoras hace unos años, así que el acantilado ya no es un problema.
 We still have to rely on teleportation to get in and out of the harbor, though.
 Eso sí, todavía dependemos de la teletransportación para entrar y salir del puerto.
+I heard some people saying that she uses a Sticky Web strategy.
+Escuché a algunas personas decir que usa una estrategia de red viscosa.
 Looks like the Trainer ahead is moving to block you from going any further.
 Parece que el Entrenador enfrente se está moviendo para bloquearte ir a ninguna otra parte.
 Do you want to approach them? It looks like a tough fight.
@@ -16278,146 +16286,14 @@ Lightkeeper's House
 Lightkeeper's House
 Artisan Orbs
 Orbes Artesanos
-Sweetrock Elementary School
-Escuela Elemental Sweetrock
-"In loving memory of Mrs. and Mr. Diakos."
-“En memoria de el Sr. y la Sra. Diakos.”
-I've been biking across the entire region over the past few months.
-He atravesado la región entera en bicicleta estos últimos meses.
-Crossing the Split Peaks was by far the hardest part.
-Cruzar los Picos Partidos fue por lejos la parte más difícil.
-The view from these cliffs, and the feeling that I've finally accomplished my goal, made it all worth it.
-La vista desde aquellos acantilados, y el sentimiendo de haber finalmente cumplido mi meta, hizo que todo valiera la pena.
-West: Split Peaks
-Oeste: Picos Partidos
-South: Sandstone Estuary
-Sur: Estuario Arenisca
-"Sweetrock Harbor, satisfying the world's sweettooth!"
-“¡Puerto Sweetrock, satisfaciendo la melosidad del mundo!”
-"A sister city of Canalave!"
-“¡La ciudad hermana de Canal!”
-I work at Sweetrock Candy factory, like many in town.
-Trabajo en la Fábrica de Dulces Sweetrock, como varios en el pueblo.
-That said, I rarely get to see Victoire, the manager and gym leader.
-Dicho esto, raramente llego a ver a Victoire, la directora y líder de gimnasio.
-I gotta rely on rumors to know what her team is like.
-Debo depender de rumores para saber cómo es su equipo.
-Some of them are a bit hard to believe.
-Algunas de ellas son algo difíciles de ceer.
-I heard some people saying that she uses a Sticky Web strategy.
-I heard some people saying that she uses a Sticky Web strategy.
-With Fairy and Steel-type Pokemon? How does she manage that?
-¿Con Pokémon de tipo Hada y Acero? ¿Cómo logra hacer eso?
-Huh, you really beat her, then?
-Eh, ¿Así que realmente la venciste?
-You gotta tell me what she's like as a trainer.
-Debes decirme cómo era como entrenadora.
-My curiosity's grown too big!
-¡Mi curiosidad es demasiado grande!
-Sweetrock Candy is sent all over the world, but more than 30% ends up in the Galar Region.
-Los caramelos de Sweetrock son enviados a todo el mundo, pero más del 30% terminan en la región de Galar.
-Those people love their candy.
-Esa gente ama sus caramelos.
-Shh... don't give away my hiding spot!
-Shh... ¡No reveles mi escondite!
-Is it... is it safe to come out now?
-¿Es... es seguro salir ahora?
-How goes your journey, young master?
-¿Cómo va su travesía, jóven maestro?
-I've purchased a Clefable teleportation license, and reserved this pier for our use.
-Compré una licencia de teletransportación Clefable, y reservé este embarcadero para nuestro uso.
-We can travel to and from any of our usual locations.
-Podemos viajar hacia y desde cualquiera de nuestras localizaciones habituales.
-Where will we be heading?
-¿A dónde nos iremos?
+Lightkeeper's House
+Casa del Farero
 "Emma's Empoloreum!"
-"Emma's Empoloreum!"
+"Almacén de Emma!"
 An Empoleon standee points you to the door.
-An Empoleon standee points you to the door.
-Have you slid down the conveyor belts?
-¿Te has deslizado por las cintsa transportadoras?
-Preeeetty sure we're not allowed to, but it's crazy fun.
-Seeeeeguramente no podemos hacer eso, pero es muy divertido.
-Maybe not as fun as beating the 7th gym will be with my snazzy new Pokemon!
-¡Quizás no tan divertido como vencer al séptimo gimnasio con mis vistosos nuevos Pokémon!
-Which ones? You'll just have to battle me to find out!
-¿Cuáles? ¡Tendrás que combatirme para descubrirlo!
-I cannot convey to you just how much I want to battle. Heh. So, you up to doing so?
-No puedo expresarte lo mucho que quiero combatir. Entonces, ¿Estás para ello?
-Understood.
-Entendido.
-I'll be here until you wish to battle.
-Estaré aquí hasta que desees combatir.
-Rock 'Em, Torterra!
-¡A por ellos, Torterra!
-Damn, even these 'mons couldn't leave a dent in you.
-Rayos, ni siquiera estos 'mons pudieron darte un rasguño.
-Think anyone in the lighthouse was watching our battle just now?
-¿Crees que alguien en el faro estuvo observando nuestro combate?
-No way around it, I'll need some healing before we square off again.
-No queda de otra, tengo que curarme un poco antes de combatir de nuevo.
-Got a good look at Victoire, I take it?
-¿Imagino que ya te encontraste con Victoire?
-She as quirky as they say? I don't know why I bother asking. I'll be finding out soon myself.
-¿Realmente es tan extravagante como dicen? No sé por qué me molesto en preguntar. Voy a descubrirlo pronto por mi cuenta.
-The 7th badge... oh so sweet will it taste!
-¡La séptima medalla... ya puedo sentir su dulzura!.
-Sweetrock Harbor Gym
-Gimnasio del Puerto Sweetrock
-Leader: Victoire
-Líder: Victoire
-The Candy Queen!
-¡La Reina Caramelo!
-Sweetrock Candy Outlet
-Canal de los Caramelos Sweetrock
-What was once a printed notice has been covered entirely by a poster advertising the EXP-EZ Dispenser.
-Lo que alguna vez fue un aviso impreso ha sido cubierto completamente por un cartel que anuncia el dispensador EXP-EZ.
-Sweetrock Lighthouse
-Faro Sweetrock
-Today's a good day for gaming.
-Hoy es un buen día para el gaming.
+El cartel de un Empoleon apunta a la puerta.
 A Piplup standee points you to the door.
-A Piplup standee points you to the door.
-Berry Greenhouse
-Invernadero de Bayas
-I love to slide down the conveyor belt. But, my dad doesn't let me.
-Me encanta deslizarme por la cinta transportadora. Pero mi papá no me deja.
-I have to stay by the school until he gets off work so I don't get into trouble.
-Tengo que quedarme en la escuela hasta que salga del trabajo así no me meto en problemas.
-I'm gaming over here!
-¡Gaming!
-No.
-No.
-Yes.
-Sí.
-I’ll listen.
-Escucharé.
-Don't need it.
-No lo necesito.
-No, I don't.
-No, no lo haré.
-That's tenuous.
-Eso es poco convincente.
-I'll think about it.
-Pensaré al respecto.
-I do.
-Lo haré.
-Fine, talk.
-Bien, habla.
-Not interested in talking.
-No me interesa hablar.
-I know who you are.
-Sé quien eres.
-Don't threaten me.
-No me amenaces.
-Clear.
-Claro.
-Wish that already.
-Ya lo deseo.
-I'm with you.
-Estoy contigo.
-Alright, fine.
-Muy bien.
+El cartel de un Piplup apunta a la puerta.
 Go away.
 Vete.
 That's insane.
@@ -16796,16 +16672,8 @@ Here, you'll never know when you'll need some plain old water.
 Toma, nunca sabes cuando necesitas sólo un poco de agua.
 Helping those a little less fortunate is the least I can do.
 Ayudar a aquellos un poco menos afortunados que yo es lo menos que puedo hacer.
-Opening the fridge, you find stocks of water bottles, bananas, and carrots.
-Al abrir la nevera, encuentras montones de botellas de agua, bananas y zanahorias.
-There's also a brown bag of fast-food leftovers with the name "Zoé" scribbled on the side in black marker.
-También hay una bolsa marrón con restos de comida rápida con el nombre "Zoé" escrito a un costado con marcador negro.
-You see that weird-ass clown near the black market?
-¿Ves ese payaso raro cerca del mercado negro?
-Why he gotta bother people?
-¿Por qué tiene que molestar a la gente?
-We're literally just vibing.
-Literalmente sólo estamos relajándonos.
+This specific Poliwag plushie is really popular on the internet.
+Este peluche de Poliwag es específicamente muy popular en internet.
 I don't have any right now.
 No tengo una ahora mismo.
 Yeah, I've got one for you.
@@ -40750,8 +40618,8 @@ A held item. When the holder summons moonglow, it lasts 50% longer.
 A held item. When the holder summons moonglow, it lasts 50% longer.
 An item to be held by a Pokémon. Protective screens will be effective for 3 more turns.
 Al ser equipado, las barreras protectoras serán prolongadas por tres turnos.
-An item to be held by a Pokémon. It doubles the duration of Rooms created by the holder.
-Un objeto equipable. Duplica la duraci~n de Zonas creadas por el usuario.
+An item to be held by a Pokémon. It makes Rooms created by the holder last 50% longer.
+Un objeto equipable. Extiende la duración de Zonas creadas por el usuario en un 50%.
 A held item that doubles the duration of binding moves and abilities.
 Duplica la duración de ataques multiturno si la lleva un Pokémon.
 A held item. It makes "two to five" multi-hit attacks consistently hit 4 or 5 times.
@@ -43374,8 +43242,8 @@ During eclipse, it restores its HP by half the damage it deals with attacks.
 Durante un eclipse, restaura la mitad de los PS que le quite al objetivo mediante ataques.
 Attacks this Pokémon uses that don't share a type with it are boosted by 50%. It can't use attacks of its own types.
 Potencia ataques que no sean de su propio tipo un 50%, sin embargo, no puede usar ataques de su propio tipo.
-At the beginning of every 5th turn, this Pokémon forcibly switches into battle. It chooses which move it will use that turn.
-Al inicio de cada quinto turno, el Pokémon entra al combate por la fuerza. Elige qué movimiento va a usar ese turno.
+At the start of every 5th turn, this Pokémon forcibly switches into battle. When it does, raises its highest stat by 2 steps.
+Al inicio de cada quinto turno, el Pokémon entra al combate por la fuerza. Al hacerlo, aumentará su stat más alta 2 grados.
 At the end of every turn, its stats shift position (Attack-> Defense -> Sp. Atk -> Sp. Def -> Speed -> Attack...)
 Al final de cada turno, sus estadísticas cambian de posición (Ataque-> Defensa -> Atq. Es. ->Def. Es. -> Velocidad -> Ataque...)
 Healing on this Pokémon is reversed.
