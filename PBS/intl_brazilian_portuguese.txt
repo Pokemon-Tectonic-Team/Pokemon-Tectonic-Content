@@ -2389,13 +2389,13 @@ Espero que não estejas esperando alguma sabedoria ou artefatos de minha parte.
 I fear I’m far too invested in my own quest for self- discovery to aid you in yours.
 Temo que esteja absorta demais em minha própria busca por autodescoberta para lhe ajudar com a tua.
 ...Oh, that isn’t true. I can’t maintain a charade of indifference half as well as my companion. I am rather invested in you and yours.
-...Ah, isso não é verdade. Não sou capaz de manter uma fachada de indiferença tanto quanto minha companheira. Estou bastante envolvida com você e os seus.
+...Ah, isso não é verdade. Não sou capaz de manter uma fachada de indiferença tanto quanto minha companheira. Estou bastante envolvida contigo e com os teus.
 Thank you.
 Obrigada.
 I could easily take the simple explanation afforded to all diviners: that I am interested in you because I have foretold some matter of interest in your future.
-Poderia simplesmente usar a explicação simples, comum a todos as adivinhas: que estou interessada em você porque previ algum acontecimento interessante em teu futuro.
+Poderia simplesmente usar a explicação simples, comum a todas as adivinhas: que estou interessada em ti porque previ algum acontecimento interessante em teu futuro.
 Unfortunately, I am insufferably honest, so I must confess that I simply enjoy your company.
-Infelizmente, sou insuportavelmente honesta, então devo confessar que simplesmente gosto de tua companhia.
+Infelizmente, sou insuportavelmente honesta, então devo confessar que simplesmente gosto da tua companhia.
 Indeed. You are plainly at the center of a whorl of causality here – it takes no arcana to determine that.
 Sim. É evidente que estás no centro de uma espiral de causalidade aqui – não é necessário nenhum conhecimento arcano para enxergar isso.
 I cannot ascertain the future with any degree of certainty, but I can plainly see which way the river cuts.
@@ -2413,9 +2413,9 @@ Considere isso uma 'curiosidade profissional', se isso alivia tuas preocupaçõe
 You are of note not merely for your personality and character –
 És notável não meramente por tua personalidade e caráter –
 though I confess some partiality to both – but for the briar-knot of fate you are embedded within.
-embora eu confesse alguma influência de ambos – mas por causa do emaranhado de destino no qual você se insere.
+embora eu confesse alguma influência de ambos – mas por causa do emaranhado de destino no qual te inseres.
 Many lives are wound around you. Around your fingers, or your throat, I wonder?
-Muitas vidas estão enroladas ao teu redor. Ao redor de teus dedos, ou de tua garganta, me pegunto?
+Muitas vidas estão enroladas ao teu redor. Ao redor de teus dedos — ou de tua garganta, me pegunto?
 Put plainly, you’re important, I’m curious, and I like our conversations.
 Em suma, és importante. Estou curiosa e gosto de nossas conversas.
 Even the ones I am not privy to I imagine are enlightening for my other half, and her revelations may lead to my own.
@@ -2603,7 +2603,7 @@ Como assim?
 What else?
 O que mais seria?
 ...Which one are you?
-...Qual das duas você é?
+...Qual delas você é?
 The feeling's mutual.
 O sentimento é mútuo.
 Oh?
@@ -10143,321 +10143,321 @@ A small feeding bowl, refilled as needed by the Estate Caretaker.
 Um pequeno pote de ração, preenchido quando necessário pelo Cuidador da Propriedade.
 [Map155]
 "Prizca, where the future is made concrete."
-"Prizca, where the future is made concrete."
+"Prizca, onde o futuro se concretiza."
 Gym Sector
-Gym Sector
+Setor Do Ginásio
 Aquatopia
 Aquatopia
 Pssst...
 Pssst...
 I know I just look like a jogger, but I'm really a detective working with the Makya Rangers.
-I know I just look like a jogger, but I'm really a detective working with the Makya Rangers.
+Sei que pareço uma mera corredora, mas, na verdade, sou uma detetive trabalhando para os Rangers Makienses.
 We received a tip that the folks over at Aegis Insurance were running protection rackets.
-We received a tip that the folks over at Aegis Insurance were running protection rackets.
+Recebemos uma pista de que o pessoal da Seguradora Aegis era, na verdade, uma quadrilha de proteção.
 I need someone who can bust in and grab the evidence I need.
-I need someone who can bust in and grab the evidence I need.
+Preciso de alguém que consiga entrar lá para pegar a evidência que preciso.
 I'd do it myself, but they know my face.
-I'd do it myself, but they know my face.
+Eu mesma o faria, mas eles me conhecem por lá.
 I left a forged ID card in the patch of grass near the eastern gatehouse. Just root around for a bit and you should find it.
-I left a forged ID card in the patch of grass near the eastern gatehouse. Just root around for a bit and you should find it.
+Deixei um cartão ID falso no meio da grama que fica perto da guarita a leste daqui. É só procurar um pouco por ali que você vai encontrá-lo.
 It'll let you get in. Be ready for a real tough fight, they probably got a team of minions ready to battle.
-It'll let you get in. Be ready for a real tough fight, they probably got a team of minions ready to battle.
+Ele vai te permitir entrar. Se prepare para uma batalha bem difícil: eles provavelmente têm uma equipe de capangas prontos para batalhar.
 If you get the evidence, I'll make sure you're rewarded.
-If you get the evidence, I'll make sure you're rewarded.
+Se você conseguir a evidência, vou me certificar de te recompensar.
 Any luck? Did you get the ID card in the grass? It's near the eastern gatehouse.
-Any luck? Did you get the ID card in the grass? It's near the eastern gatehouse.
+Teve sorte? Conseguiu encontrar o cartão ID na grama? Está perto da guarita a leste daqui.
 Once you've got it, you should be able to go upstairs in the Aegis Insurance building.
-Once you've got it, you should be able to go upstairs in the Aegis Insurance building.
+Com ele em mãos, você vai poder subir pro segundo andar do prédio da Seguradora Aegis.
 They'll probably have the good stuff up there, behind a group of minions no doubt.
-They'll probably have the good stuff up there, behind a group of minions no doubt.
+Provavelmente, a evidência está lá em cima, com um grupo de capangas protegendo-a, sem dúvida.
 Make sure you and your Pokemon are ready for a massive scrap.
-Make sure you and your Pokemon are ready for a massive scrap.
+Tenha certeza de que você e seus Pokémon estejam preparados para uma baita bagunça.
 This is it! This is exactly what I'm looking for.
-This is it! This is exactly what I'm looking for.
+É isso! Isso é exatamente o que estou procurando.
 You've done a great service. We'll make sure everyone is brought to justice.
-You've done a great service. We'll make sure everyone is brought to justice.
+Você fez um ótimo trabalho. Vamos garantir que todos eles sejam levados à justiça.
 Here, as a reward. A wonderful Pokemon for a wonderful Trainer.
-Here, as a reward. A wonderful Pokemon for a wonderful Trainer.
+Aqui: uma recompensa. Um Pokémon incrível para uma pessoa incrível.
 Farewell Trainer, the Rangers owe you one.
-Farewell Trainer, the Rangers owe you one.
+Até mais, Viajante. Os Rangers te devem uma.
 Any luck?
-Any luck?
+Teve sorte?
 ...
 ...
 Nothing? Nothing?!
-Nothing? Nothing?!
+Nada? Nada?!
 What did she do? How could there be nothing there?
-What did she do? How could there be nothing there?
+O que ela fez? Como é possível não ter nada por lá?
 Damn. Months of investigation down the drain.
-Damn. Months of investigation down the drain.
+Caramba. Meses de investigação jogados fora.
 Guess I have to report this. The case will probably be closed.
-Guess I have to report this. The case will probably be closed.
+Acho que vou ter que fazer um relatório sobre isso. Provavelmente, o caso vai ser fechado.
 Thanks anyways.
-Thanks anyways.
+Mesmo assim, obrigada.
 A Shiny Corviknight!
-A Shiny Corviknight!
+Um Shiny Corviknight!
 It's too busy watching the city to notice you.
-It's too busy watching the city to notice you.
+Está ocupado demais observando a cidade para te notar.
 Poké Ball Depot
-Poké Ball Depot
+Depósito De Pokébolas
 Prizca's West Gym
-Prizca's West Gym
+Ginásio Da Prizca Ocidental
 Leaders: Bence, Zoé
-Leaders: Bence, Zoé
+Líderes: Bence, Zoé
 Two birds for every stone.
-Two birds for every stone.
+Dois coelhos para todo tipo de cajadada.
 The door is boarded up.
-The door is boarded up.
+A porta está barricada.
 Bence's House
-Bence's House
+Casa do Bence
 Bogdan Cement Company
-Bogdan Cement Company
+Fabricante De Cimentos Bogdan
 Oh. \PN.
-Oh. \PN.
+Ah. \PN.
 Seeking truth, as ever.
-Seeking truth, as ever.
+Busco a verdade, como de costume.
 I cannot tolerate introspection, so extrospection will have to suffice.
-I cannot tolerate introspection, so extrospection will have to suffice.
+Não suporto introspecção, então extropecção terá que ser suficiente.
 The real one! The one that snaps at you if you say something so uncouth.
-The real one! The one that snaps at you if you say something so uncouth.
+A verdadeira! A que fica indignada contigo por teres dito algo tão grosseiro. 
 The fake Imogene tries to ingratiate herself through saccharine kindness. Such as that amulet.
-The fake Imogene tries to ingratiate herself through saccharine kindness. Such as that amulet.
+A Imogene falsa tenta cair na graça de outras pessoas utilizando sua gentileza de sacarita. Como, por exemplo, lhe presenteando aquele amuleto.
 Ah! Assist me – tolerate me – a while longer, would you?
-Ah! Assist me – tolerate me – a while longer, would you?
+Ah! Ajuda-me — tolera-me — por alguns instantes mais, sim?
 You’re already in my grasp, and I am not afraid to bribe you to keep you there. I come bearing gifts, you see.
-You’re already in my grasp, and I am not afraid to bribe you to keep you there. I come bearing gifts, you see.
+Já estás em meu domínio, e não tenho medo de usar de suborno para que fiques aqui. Sabe… trago comigo algumas regalias.
 But, to reach something resembling a point, I am here to reach a revelation.
-But, to reach something resembling a point, I am here to reach a revelation.
+Mas, para alcançar algo que lembre um objetivo, estou aqui em busca de uma revelação.
 Look at this city: a sprawling blight. How many habitats, nests, spawning grounds were all stamped out for this?
-Look at this city: a sprawling blight. How many habitats, nests, spawning grounds were all stamped out for this?
+Olha para esta cidade: uma praga que se alastra. Quantos habitats, ninhos e zonas de desova foram erradicados por causa dela?
 A concrete atrocity, paving over the world.
-A concrete atrocity, paving over the world.
+Uma atrocidade de concreto pavimentando-se sobre o mundo.
 …Perhaps. Pokémon have made their warrens here, too.
-…Perhaps. Pokémon have made their warrens here, too.
+…Talvez não. Pokémon tornaram este lugar seu lar, também.
 The old died out that the new might live. Not so much erasure, then, but rather…
-The old died out that the new might live. Not so much erasure, then, but rather…
+O que era velho desapareceu para que o que é novo pudesse viver. Não se trata muito de erradicação, então, mas sim de…
 Indeed they do. Life has not been extinguished like a match ground underfoot. It has simply undergone a…
-Indeed they do. Life has not been extinguished like a match ground underfoot. It has simply undergone a…
+De fato, vivem mesmo. A vida não foi extinta como um fósforo esmagado sob nossos pés, passou simplesmente por uma…
 I lived a great many years in a single-story nest of wood. It was comfortable enough.
-I lived a great many years in a single-story nest of wood. It was comfortable enough.
+Vivi muitos e muitos anos em um ninho de madeira com um único andar. Sempre foi suficientemente confortável.
 And yet everywhere I wander I find more wilderness gone. A creeping…
-And yet everywhere I wander I find more wilderness gone. A creeping…
+Mesmo assim, para onde quer que eu vá, vejo cada vez menos natureza. Uma aterradora…
 Agree with what?
-Agree with what?
+Concorda com o quê?
 With me? I am not so sure I agree with myself. After all, life thrives here, albeit in different forms.
-With me? I am not so sure I agree with myself. After all, life thrives here, albeit in different forms.
+Comigo? Não tenho tanta certeza se concordo comigo mesma. Afinal, a vida ainda prospera aqui, embora de formas diferentes…
 Evolution? Devolution? Certainly a…
-Evolution? Devolution? Certainly a…
+Evolução? Devolução? Certamente uma…
 Transformation.
-Transformation.
+Transformação.
 And so I find myself here. The wild and untamed has shapeshifted into humanity.
-And so I find myself here. The wild and untamed has shapeshifted into humanity.
+E, assim, eis-me aqui. O que era selvagem e indomável transformou-se em humanidade.
 That is what a city is, yes? The human biome?
-That is what a city is, yes? The human biome?
+É isso que uma cidade é, não? O bioma humano?
 So what can I learn from all this? Is this what I am? An expression of humanity? Or is this a fake, too? With the untamed merely putting on a charade?
-So what can I learn from all this? Is this what I am?  An expression of humanity? Or is this a fake, too?  With the untamed merely putting on a charade?
+Então, em meio a isto tudo, o que me resta para aprender? É isso que sou? Uma expressão de humanidade? Ou seria isso, também, uma farsa? Estaria a natureza meramente encenando uma peça de teatro?
 Do you believe I’m the real one?
-Do you believe I’m the real one?
+Acreditas que eu seja a verdadeira?
 Thank you. I merely wish to prove it to her.
-Thank you. I merely wish to prove it to her.
+Obrigada. Meramente quero provar isso a ela.
 It would be a mercy, really – she is living a lie, quite literally. She deserves to be true to herself.
-It would be a mercy, really – she is living a lie, quite literally. She deserves to be true to herself.
+Seria um grande ato de caridade, na verdade — ela vive uma mentira, literalmente. Merece ter a verdade para si mesma.
 Hmph.
 Hmph.
 I suppose I can’t blame you. My assumption that my counterpart is a Ditto is founded purely on it being the only explanation.
-I suppose I can’t blame you. My assumption that my counterpart is a Ditto is founded purely on it being the only explanation.
+Suponho que não posso te culpar. Minha suposição de que minha contraparte é uma Ditto é puramente baseada no fato de ser essa a única explicação.
 Hardly convincing, but I know I am real, and therefore she cannot be.
-Hardly convincing, but I know I am real, and therefore she cannot be.
+Pouco convincente, mas sei que sou real, e, portanto, não tem como ela ser.
 …Ah.
 …Ah.
 I suggest you simply make up your mind, one way or another. In indecision lies madness.
-I suggest you simply make up your mind, one way or another. In indecision lies madness.
+Sugiro que chegues logo a uma conclusão, de uma forma ou de outra. Na indecisão habita a loucura.
 In truth… sometimes I doubt myself.
-In truth… sometimes I doubt myself.
+Na verdade… às vezes duvido de mim mesma.
 I remember being a child. I remember living years under my old home.
-I remember being a child. I remember living years under my old home.
+Lembro-me de minha infância. Lembro-me de viver por anos em minha antiga casa.
 And yet, I cannot remember when she began following me. No more than I can remember being born.
-And yet, I cannot remember when she began following me. No more than I can remember being born.
+E, mesmo assim, não consigo me lembrar de quando ela começou a me seguir. Assim como não consigo me lembrar de quando nasci.
 Does that make me…
-Does that make me…
+Será que isso me torna…
 But nevermind that. I have a gift.
-But nevermind that. I have a gift.
+Mas esqueça isso. Tenho um presente.
 Something destroyed by its transformation. And yet, it has found strength in that.
-Something destroyed by its transformation. And yet, it has found strength in that.
+Algo que foi destruído por sua transformação. E que, mesmo assim, foi capaz de encontrar sua força nisso.
 I am unsure of what that may imply about my situation, and so I pass it on to you.
-I am unsure of what that may imply about my situation, and so I pass it on to you.
+Não estou certa a respeito das implicações disso sobre minha situação, por isso repasso a você.
 Imogene passes you a Poké Ball. Inside is a Galarian Corsola. It seems happy to see you… as much as it can seem happy.
-Imogene passes you a Poké Ball. Inside is a Galarian Corsola. It seems happy to see you… as much as it can seem happy.
+Imogene te passa uma Pokébola. Dentro dela, há um Corsola de Galar. Parece feliz em te ver… ou, pelo menos, tão "feliz" quanto é capaz de parecer.
 Another arrow in your quiver. Or perhaps another companion for the long road ahead.
-Another arrow in your quiver. Or perhaps another companion for the long road ahead.
+Outra flecha em tua aljava. Ou, quem sabe, outra companhia para a longa estrada à tua frente.
 In either case, may it prosper under your care.
-In either case, may it prosper under your care.
+De qualquer forma, que prospere sob os teus cuidados.
 So long, traveler. I will head south, to home. You’re a welcome guest if ever you should arrive.
-So long, traveler. I will head south, to home. You’re a welcome guest if ever you should arrive.
+Até mais, viajante. Seguirei para o sul, para casa. Tua visita é sempre bem-vinda.
 Oh? Very well.
-Oh? Very well.
+Ah? Muito bem.
 If you find it unsuitable or untenable to take it, I will find someone else. Perhaps the local Pokécenter will take it in the interim.
- If you find it unsuitable or untenable to take it, I will find someone else. Perhaps the local Pokécenter will take it in the interim.
+Se achas impróprio ou insustentável levá-lo consigo, encontrarei outra pessoa. Talvez o Centro Pokémon local fique com ele provisoriamente.
 In any case, I take my leave.
-In any case, I take my leave.
+De qualquer forma, estou me retirando.
 I will head south, to home. You’re a welcome guest if ever you should arrive. So long, traveler.
-I will head south, to home. You’re a welcome guest if ever you should arrive. So long, traveler.
+Seguirei para o sul, para casa. Tua visita é sempre bem-vinda. Até mais, viajante.
 Hey! \PN!
-Hey! \PN!
+Ei! \PN!
 Over here!
-Over here!
+Aqui, aqui!
 Candy grabs you and pulls you towards the bench.
-Candy grabs you and pulls you towards the bench.
+Candy te agarra e te leva em direção ao banco.
 \PN! I need some help, like, ASAP.
-\PN! I need some help, like, ASAP.
+\PN! Preciso de uma mãozinha, tipo, o quanto antes.
 I’ve – wow, I’m out of breath, give me a second.
-I’ve – wow, I’m out of breath, give me a second.
+Tá acontecendo — uau, eu tô sem fôlego, pera um pouquinho.
 Damn. OK, I’m good.
-Damn. OK, I’m good.
+Caramba. Tá, eu tô bem.
 I mean, I’m not good.
-I mean, I’m not good.
+Quer dizer, eu <i>não</i> tô bem.
 I’ve got, like, a total manhunt going on here.
-I’ve got, like, a total manhunt going on here.
+Tá acontecendo, tipo, uma baita caçada humana aqui.
 You’re, like, super-awesome at dueling, right? So – wait, total lightbulb moment. Genius plan incoming.
-You’re, like, super-awesome at dueling, right? So – wait, total lightbulb moment. Genius plan incoming.
+Você é, tipo, super incrível duelando, não é? Então — pera aí, uma lampadinha acendeu na minha cabeça. Eu tenho um plano genial.
 OK c’mon you really definitely gotta help me out like I’ll give you half the loot?
-OK c’mon you really definitely gotta help me out like I’ll give you half the loot?
+Ah, qual é, você 100% tem que me ajudar aqui, tipo, eu posso te dar metade dos ganhos. Pode ser?
 You wouldn’t leave me out here, right? By myself?
-You wouldn’t leave me out here, right? By myself?
+Você não me deixaria aqui, né? Sozinha?
 Nah, you’re cool. You’re a cool person. You’re gonna help me.
-Nah, you’re cool. You’re a cool person. You’re gonna help me.
+Nem, você é legal. Você é uma pessoa legal. Você vai me ajudar.
 I maybe sorta committed a robbery.
-I maybe sorta committed a robbery.
+Eu meio que talvez tenha cometido um roubo.
 And breaking and entering.
-And breaking and entering.
+E invasão de propriedade.
 And arson.
-And arson.
+E incêndio criminoso.
 But it was an accident!
-But it was an accident!
+Mas foi um acidente!
 OK, just the arson was accidental. But I swear I didn’t rob anyone that didn’t totally deserve it.
-OK, just the arson was accidental. But I swear I didn’t rob anyone that didn’t totally deserve it.
+Tá, só o incêndio foi acidental. Mas eu juro que eu não roubei ninguém que não merecesse 100%.
 So shut up and help me, OK?
-So shut up and help me, OK?
+Então cala a boca e me ajuda, tá bom?
 What I’m gonna need you to do is give me some cover.
-What I’m gonna need you to do is give me some cover.
+Tudo que eu vou precisar é que você me dê um pouco de cobertura.
 Duel me? Like, so they just see a fight and move on?
-Duel me? Like, so they just see a fight and move on?
+Batalha comigo? Porque, tipo, eles vão ver que tem uma batalha aleatória acontecendo e vão me procurar em outro lugar?
 Y’know, like in a movie when they kiss so the bad guys get all flustered?
-Y’know, like in a movie when they kiss so the bad guys get all flustered?
+Sabe, tipo naqueles filmes, quando eles se beijam e os caras maus ficam todos sem jeito?
 I figured you’d be more into, like, fighting me than kissing me. Especially if I, like, healed your team.
-I figured you’d be more into, like, fighting me than kissing me. Especially if I, like, healed your team.
+Eu imaginei que você preferiria mais, tipo, ter uma batalha contra mim do que me beijar. Especialmente se eu, tipo, curasse a sua equipe.
 Y’know. No offense!
-Y’know. No offense!
+Sabe como é. Sem ofensa!
 Yeah! I knew you’d come through for me!
-Yeah! I knew you’d come through for me!
+É isso aí! Eu sabia que você não ia me deixar na mão!
 Ready to see what a real hero fights like? Lead us off, Jeanne!
-Ready to see what a real hero fights like? Lead us off, Jeanne!
+Se prepara para ver como uma verdadeira heroína batalha! Vai na frente, Jeanne!
 Wow. I guess that worked.
-Wow. I guess that worked.
+Uau. Eu acho que funcionou.
 And you – you’re, like, yep. Totally A+. S+, if you want to be, y’know, kinda extra.
-And you – you’re, like, yep. Totally A+. S+, if you want to be, y’know, kinda extra.
+E você — você é, tipo, é. 100% nota 100. Ou até nota 200, se você quiser, você sabe, dar uma exagerada.
 Which I am. Kinda cringe…
-Which I am. Kinda cringe…
+Que é o meu caso. Meio <i>cringe</i>…
 Wait!
-Wait!
+Espera!
 Don’t just scurry off. I’ve got, like, WAY too many Potions, so lemme fix you up.
-Don’t just scurry off. I’ve got, like, WAY too many Potions, so lemme fix you up.
+Não mete o pé desse jeito. Eu tenho, tipo, poções ATÉ DEMAIS aqui, então me deixa te curar.
 Seriously, do you always just, like, bolt when you lose? You looked about ready to black out…
-Seriously, do you always just, like, bolt when you lose? You looked about ready to black out…
+Sério mesmo, quando você perde, você só, tipo, dá uma de "pernas, para que te quero" quando você perde? Você parecia prestes a desmaiar…
 So! Yeah! That worked!
-So! Yeah! That worked!
+De qualquer jeito! Ebaa! Funcionou!
 Honestly, like, totally better than I expected.
-Honestly, like, totally better than I expected.
+Sinceramente, tipo, funcionou bem melhor do que eu esperava.
 Here: I got you something.
-Here: I got you something.
+Aqui: eu tenho uma coisinha para você.
 I needed one to evolve Jeanne, 'cause she’s always been more of a Gallade kinda gal, y’know?
-I needed one to evolve Jeanne, 'cause she’s always been more of a Gallade kinda gal, y’know?
+Eu precisava de uma para evoluir a Jeanne, porque ela sempre foi mais uma garota do tipo Gallade, sabe?
 But it turns out they’ve got, like, industrial amounts of stones in town. So I liberated a few extras.
-But it turns out they’ve got, like, industrial amounts of stones in town. So I liberated a few extras.
+Mas acontece que eles têm, tipo, uma quantidade CAVALAR de pedras nessa cidade. Então eu confisquei umas pedrinhas a mais.
 And, uh, yeah, you helped, so you get a share. Thanks!
-And, uh, yeah, you helped, so you get a share.  Thanks!
+E, hã, é, você me ajudou, então você ganha uma. Valeu mesmo!
 I gotta skedaddle, but if you wanna meet up, I'll be in <imp>Whitebloom Town</imp>.
-I gotta skedaddle, but if you wanna meet up, I'll be in <imp>Whitebloom Town</imp>.
+Eu tenho que vazar, mas, se você quiser me encontrar de novo, eu vou estar no <imp>Vilarejo Relvabranca</imp>.
 You draw Candy in for a kiss.
-You draw Candy in for a kiss.
+Você puxa a Candy para um beijo.
 The people chasing her pass by you, paying no mind.
-The people chasing her pass by you, paying no mind.
+As pessoas que estavam perseguindo ela passam por vocês, sem prestar nenhuma atenção.
 Uh… huh.
-Uh… huh.
+Hã… caramba.
 Welp, that worked!
-Welp, that worked!
+Parece que deu certo!
 I’m gonna take that win and not think about this further, because, uh… yeah. Moving kinda fast, heh.
-I’m gonna take that win and not think about this further, because, uh… yeah. Moving kinda fast, heh.
+Eu vou tomar isso como uma vitória e não vou pensar muito mais a respeito, porque, hã… é. As coisas tão acontecendo um pouco rápido demais, hehe.
 …You’re a bastard. You’re just gonna leave me hanging like that?
-…You’re a bastard. You’re just gonna leave me hanging like that?
+…Canalha. Você vai só me deixar na mão desse jeito?
 I’m literally being hunted! I’ve committed felonies!
-I’m literally being hunted! I’ve committed felonies!
+Eu tô literalmente sendo caçada! Eu cometi crimes!
 Fine – I, like, don’t have all day here, y’know! I’m out!
-Fine – I, like, don’t have all day here, y’know! I’m out!
+Que seja — eu, tipo, não tenho o dia todo, sabe? Fui!
 You’re so inconsiderate.
-You’re so inconsiderate.
+Você é tão rude.
 You’re in town, and you didn’t even let me know?
-You’re in town, and you didn’t even let me know?
+Tá aqui na cidade e nem me contou?
 Because I saw you.
-Because I saw you.
+Porque eu te vi.
 Oh, don’t make that face.
-Oh, don’t make that face.
+Ah, não faz essa carinha.
 You talk a big game for someone in dueling distance.
-You talk a big game for someone in dueling distance.
+Você fala bastante para alguém que tá no alcance de um duelo.
 Surprise! I’m here, in the city I said I would be in.
-Surprise! I’m here, in the city I said I would be in.
+Surpresa! Eu tô aqui, na cidade que eu disse que ia estar.
 Let’s cut to the chase.
-Let’s cut to the chase.
+Vamos direto para o que interessa.
 I don’t know how you’ve gotten here so quickly, but I’m going to find out.
-I don’t know how you’ve gotten here so quickly, but I’m going to find out.
+Eu não sei como você chegou aqui tão rápido, mas é isso que eu vou descobrir.
 Fight me.
-Fight me.
+Batalha comigo.
 Wow, so rude.
-Wow, so rude.
+Uau, que rude.
 I can’t believe you wouldn’t want to talk to your own flesh and blood.
-I can’t believe you wouldn’t want to talk to your own flesh and blood.
+Não acredito que você não quer conversar com o sangue do seu sangue.
 Right here, right now.
-Right here, right now.
+Aqui, agora.
 Oh, sure. Take all the time you need.
-Oh, sure. Take all the time you need.
+Ah, tá bom. Pode levar o tempo que precisar.
 But you’re not getting any farther until you show me what dirty tricks you’re using.
-But you’re not getting any farther until you show me what dirty tricks you’re using.
+Mas você não vai passar daqui até que me mostre quais truquezinhos sujos você tá usando.
 Oh good. I’ve been looking forward to curbstomping your team since you picked a starter.
-Oh good. I’ve been looking forward to curbstomping your team since you picked a starter.
+Ah, ótimo. Tô ansioso pra chutar a sua bunda desde o momento que você escolheu um inicial.
 Ready to learn some humility?
-Ready to learn some humility?
+Se preparou para aprender um pouco de humildade?
 Alright. OK. Sure, of course.
-Alright. OK. Sure, of course.
+Tá bom. OK. Claro, claro.
 Why wouldn’t you annihilate a team without a scratch on yours? How could I not expect this?
-Why wouldn’t you annihilate a team without a scratch on yours? How could I not expect this?
+Por que é que você NÃO aniquilaria a minha equipe sem ter um arranhão na sua?  Como eu pude esperar outra coisa?
 Why would I think my work would count for ANYTHING? Ugh. You’re infuriating.
-Why would I think my work would count for ANYTHING? Ugh. You’re infuriating.
+Por que diabos eu pensaria que o meu trabalho duro valeria de ALGUMA COISA? Ugh. Você é tão irritante.
 ...I can’t believe it.
-...I can’t believe it.
+...Inacreditável.
 I spend MONTHS out here, grinding my ass off to get this far, and you traipse in like it’s nothing.
-I spend MONTHS out here, grinding my ass off to get this far, and you traipse in like it’s nothing.
+Eu passo MESES aqui, me matando de trabalhar para chegar até onde cheguei, e você simplesmente vem saltitando pra cá como se não fosse nada.
 Why are you better? Why are you always better?
-Why are you better? Why are you always better?
+Por que que você é melhor? Por que que você é sempre melhor?
 Fine! I guess I’ll see you in the championship.
-Fine! I guess I’ll see you in the championship.
+Que seja! Te vejo no campeonato, eu acho.
 Watch your back out there, though.
-Watch your back out there, though.
+Mas toma cuidado lá fora.
 I will get better, and then I’m going to find you.
-I will get better, and then I’m going to find you.
+Eu vou melhorar, e aí eu vou te encontrar.
 Zain ever so graciously spared supplies from his Aid Kit...
-Zain ever so graciously spared supplies from his Aid Kit...
+Zain, com muita cortesia, te dá alguns suprimentos de seu Kit Médico...
 That was… real close.
-That was… real close.
+Essa foi… bem perto.
 Such a good try.
-Such a good try.
+Foi uma boa tentativa.
 But since I won, I guess that makes you a pretty good place to train.
-But since I won, I guess that makes you a pretty good place to train.
+Mas, já que eu ganhei, acho que essa é uma boa oportunidade para você treinar.
 C’mon. One more bout.
-C’mon. One more bout.
+Vamo lá. Mais uma.
 You’re joking.
-You’re joking.
+Tá de brincadeira.
 You’re not even going to try?
-You’re not even going to try?
+Você não vai nem tentar?
 I can’t believe you’d even consider it.
 I can’t believe you’d even consider it.
 You -- I can’t believe it.
@@ -10679,65 +10679,65 @@ They almost look like fingers, reaching through the ground.
 It doesn't look like this has moved in a while.
 It doesn't look like this has moved in a while.
 What are you doing here?
-What are you doing here?
+O que faz aqui?
 Which one are you?
-Which one are you?
+Qual delas você é?
 Oh no. Not this again.
-Oh no. Not this again.
+Ah, não. De novo não.
 It's not so bad.
-It's not so bad.
+Não é tão ruim assim.
 Pokémon live here too.
-Pokémon live here too.
+Pokémon também vivem aqui.
 Humans need nests too.
-Humans need nests too.
+Humanos precisam de ninhos.
 I agree.
-I agree.
+Concordo.
 Yes.
-Yes.
+Sim.
 No.
-No.
+Não.
 I don't know.
-I don't know.
+Não sei.
 Accept the Corsola.
-Accept the Corsola.
+Aceitar Corsola
 Refuse the Corsola.
-Refuse the Corsola.
+Recusar Corsola.
 What can I do?
-What can I do?
+E eu com isso?
 I'm not getting involved.
-I'm not getting involved.
+Não vou me envolver.
 ...Why?
-...Why?
+...Por quê?
 Duel her.
-Duel her.
+Batalhar contra ela.
 Kiss her.
-Kiss her.
+Beijar ela.
 Refuse to duel or kiss her.
-Refuse to duel or kiss her.
+Nem batalhar, nem beijar.
 How did you know?
-How did you know?
+Como você sabia?
 Sorry.
-Sorry.
+Foi mal.
 No, I didn't.
-No, I didn't.
+Não, não contei mesmo.
 Give me a minute.
-Give me a minute.
+Me dá um minuto.
 Alright. Let's go.
-Alright. Let's go.
+Certo. Vamos.
 Just give me a minute.
-Just give me a minute.
+Só me dá um minuto.
 Fine.
-Fine.
+Tá bom.
 No. I don't care.
-No. I don't care.
+Não. Eu não ligo.
 Maybe later.
-Maybe later.
+Talvez depois.
 Sure, let's go.
-Sure, let's go.
+Claro, vamos.
 One moment.
-One moment.
+Um minuto.
 Yeah. Let's go.
-Yeah. Let's go.
+Sim. Vamos.
 Not interested.
 Not interested.
 Sure.
@@ -21996,7 +21996,7 @@ Agora, não lhe resta nada além de tempo.
 Are you alright?
 Tá tudo bem?
 Which one are you?
-Qual delas é você?
+Qual delas você é?
 What did you see?
 O que você viu?
 Where's the other one?
@@ -63779,7 +63779,7 @@ Let's do this.
 What are you doing here?
 What are you doing here?
 Which one are you?
-Which one are you?
+Qual delas você é?
 Oh no. Not this again.
 Oh no. Not this again.
 It's not so bad.
@@ -63847,7 +63847,7 @@ What do you mean?
 What else?
 What else?
 ...Which one are you?
-...Which one are you?
+...Qual delas você é?
 The feeling's mutual.
 The feeling's mutual.
 In... what way?
