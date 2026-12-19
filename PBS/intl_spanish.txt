@@ -37557,8 +37557,8 @@ The user calls up spikes of diamond. Can random critical hit.
 El usuario invoca unos diamantes filosos. Puede dar un golpe crítico.
 The user weakens the target's bones, making it fracture. It deals 33% less damage.
 El usuario debilita los huesos del objetivo, fracturándolo. Hace que lidien un 33% menos de daño.
-Attacks by blasting rocks and debris at the target. This move always goes first in sandstorm.
-Attacks by blasting rocks and debris at the target. This move always goes first in sandstorm.
+Attacks by blasting rocks and debris at the target. In sandstorm, this attack strikes before most other moves.
+Attacks by blasting rocks and debris at the target. In sandstorm, this attack strikes before most other moves.
 The user bites down on the target’s held item, destroying it. Destroyed Berries and Herbs are consumed.
 The user bites down on the target’s held item, destroying it. Destroyed Berries and Herbs are consumed.
 The user rushes into the target with its stony body. The user also takes 25% recoil.
@@ -38387,8 +38387,8 @@ The user whips up a tornado to tear at the target. This has a 40% chance to flin
 The user whips up a tornado to tear at the target. This has a 40% chance to flinch the target.
 The user lets out a thunderous noise while sleeping. This move can only be used while asleep.
 El usuario ronca estruendosamente. Este movimiento solo puede ser usado estando dormido.
-The user shoots a ray of mythical, faster-than-light particles. This attack always goes before any other move.
-The user shoots a ray of mythical, faster-than-light particles. This attack always goes before any other move.
+The user shoots a ray of mythical, faster-than-light particles. This attack strikes before most other moves.
+The user shoots a ray of mythical, faster-than-light particles. This attack strikes before most other moves.
 The user charges up insane amounts of energy the first turn, then transforms on the second turn.
 El usuario canaliza una cantidad enorme de energía en el primer turno, luego se transforma en el segundo.
 The user strikes with a simultaneous three-beam attack. This has a 20% chance each to numb, burn, or frostbite.
@@ -42861,8 +42861,6 @@ Strikes Twice
 Doble Choque
 Stubborn
 Testarudo
-Stupefying
-Atontar
 Stygian Night
 Noche de Estigio
 Stylish
@@ -43414,8 +43412,8 @@ This Pokémon deals more damage to targets the faster it is than them. Up to a 5
 Este Pokémon causa más daño a objetivos más lentos. Puede llegar a un 50% más de potencia si su Velocidad es el doble.
 Your Poké Balls are 50% more effective.
 Tus Poké Balls son un 50% más efectivas.
-During sandstorm, deal and take 50% more damage.
-During sandstorm, deal and take 50% more damage.
+During sandstorm, this Pokémon deals and takes 50% more damage.
+During sandstorm, this Pokémon deals and takes 50% more damage.
 Sets a Reflect for four turns upon entry.
 Pone un Reflejo por cuatro turnos al entrar al campo.
 Raises this Pokémon's Defense and Sp. Def by three steps if an attack lowers its HP below half. Only works once per switch-in.
@@ -43988,8 +43986,8 @@ When this Pokémon attacks during moonglow, uses the target's Attack and Sp. Atk
 Al atacar bajo brillo lunar, este Pokémon usa las stats ofensivas del objetivo en vez de las propias.
 Boosts the power of this Pokémon's pulse moves by 50%, and makes them physical when that would be more effective.
 Potencia los movimientos de pulso de este Pokémon un 50% y los hace físicos en caso de ser más efectivo.
-Boosts Sp. Atk after using a sound move. Heals for 1/5th max HP after using a dance move.
-Boosts Sp. Atk after using a sound move. Heals for 1/5th max HP after using a dance move.
+Boosts this Pokémon's Sp. Atk after using a sound move. Heals for 1/5th max HP after using a dance move.
+Boosts this Pokémon's Sp. Atk after using a sound move. Heals for 1/5th max HP after using a dance move.
 This Pokémon's physical moves have a 30% chance to waterlog targets.
 Los movimientos Físicos de este Pokémon tienen un 30% de probabilidad de embeber a su objetivo.
 This Pokémon repeats another Pokémon's punch and kick moves immediately at 50% power.
@@ -44130,8 +44128,8 @@ Attacks against this Pokémon deal 50% more damage, but the attacker takes 100% 
 Ataques contra el Pokémon son un 50% más fuertes, pero el atacante recibe 100% de daño de retroceso.
 During eclipse, this Pokémon is immune to non-volatile status conditions and stat reductions.
 Durante un eclipse, este Pokémon es inmune a todo problema de estado no-volátil y sus stats no pueden ser reducidas por el rival.
-At the first chance, copies the legal Abilities of the Pokémon it is facing.
-At the first chance, copies the legal Abilities of the Pokémon it is facing.
+At the first chance, this Pokémon copies the legal Abilities of the Pokémon it is facing.
+At the first chance, this Pokémon copies the legal Abilities of the Pokémon it is facing.
 This Pokémon is immune to Poison-type moves and restores 25% of max HP instead.
 Este Pokémon es inmune a movimientos tipo Veneno y recupera el 25% de sus PS máximos en su lugar.
 Boosts Sp. Def by 20%. When this Pokémon takes its second special hit from the same attacker, they become poisoned.
@@ -44252,12 +44250,12 @@ This Pokémon is also Steel-type, but it takes 15% more damage from moves.
 El Pokémon tiene el tipo Acero como tercer tipo, pero todos los ataques lo dañan un 15% más.
 Doubles this Pokémon's Defense in rainstorm.
 Doubles this Pokémon's Defense in rainstorm.
-During sandstorm, its attacks can't miss and restore HP equal to 25% of the damage dealt.
-During sandstorm, its attacks can't miss and restore HP equal to 25% of the damage dealt.
+During sandstorm, this Pokémon's attacks can't miss and restore HP equal to 25% of the damage dealt.
+During sandstorm, this Pokémon's attacks can't miss and restore HP equal to 25% of the damage dealt.
 Summons a sandstorm for four turns when hit by an attack.
 Invoca una tormenta de arena durante cuatro turnos al ser atacado.
-Prevents 75% of the self-damage from recoil and self-destructing during sandstorm.
-Prevents 75% of the self-damage from recoil and self-destructing during sandstorm.
+Prevents 75% of the self-damage from recoil and self-destructing on this Pokémon during sandstorm.
+Prevents 75% of the self-damage from recoil and self-destructing on this Pokémon during sandstorm.
 This Pokémon takes 30% less damage in a sandstorm.
 Este Pokémon recibe 30% menos de daño en tormenta de arena.
 When this Pokémon attacks from underground in sandstorm, it'll transform into Reaper form.
@@ -44470,8 +44468,8 @@ This Pokémon heals 1/16th HP every turn. Takes half damage from Fire- and Ice-t
 Este Pokémon recupera 1/16 de sus PS totales cada turno. Movimientos tipo Fuego y Hielo lo dañan por la mitad.
 By sacrificing a held item this Pokémon didn't start with, it can negate one attack against it.
 Sacrificando un objeto equipable con el que el Pokémon no empezó, puede negar un ataque en su contra.
-When another party member uses Fling, they swap out for Pyukumuku.
-When another party member uses Fling, they swap out for Pyukumuku.
+When another party member uses Fling, they swap out for this Pokémon.
+When another party member uses Fling, they swap out for this Pokémon.
 This Pokémon becomes energized when hit by an attack, doubling the power of its next Electric-type attack.
 Al ser alcanzado por un ataque, este Pokémon es energizado, lo que duplica la potencia de su siguiente ataque Eléctrico.
 This Pokémon's attacks have +1 priority, deal 25% less damage and become special.
@@ -44540,8 +44538,8 @@ Whenever a foe's poison worsens, this Pokémon heals for 25% max HP.
 Cada vez que el veneno de un oponente empeore, recupera un 25% de sus PS máximos.
 Powers up Grass-type moves of itself and its allies by 50%.
 Potencia sus movimientos tipo Planta y los de sus aliados un 50%.
-Gains the opposite side's last used move as a 5th move.
-Gains the opposite side's last used move as a 5th move.
+This Pokémon gains the opposite side's last used move as a 5th move.
+This Pokémon gains the opposite side's last used move as a 5th move.
 This Pokémon's Dragon-type attacks become spread and drain 33% HP.
 Los ataques de tipo Dragón del Pokémon atacan a todo el lado contrario y drenan un 33% de PS.
 This Pokémon heals non-volatile status conditions and resets stat changes after knocking out any Pokémon.
@@ -65308,6 +65306,10 @@ It doesn't affect {1} since it's {2} {3}-type...
 It doesn't affect {1} since it's {2} {3}-type...
 But it failed, since {1} & {2} share the exact same types!
 But it failed, since {1} & {2} share the exact same types!
+But it failed, since there are no valid choices in {1}!
+But it failed, since there are no valid choices in {1}!
+{1} stretched out its arms to guard {2}!
+{1} stretched out its arms to guard {2}!
 [27]
 0
 Animated
