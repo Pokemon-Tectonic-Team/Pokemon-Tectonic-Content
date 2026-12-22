@@ -3636,7 +3636,7 @@ Uma derrota é uma derrota. Acho que eu tô te devendo um segundo MT agora.
 I'll head back to town now. That was a fun game. I'm pretty worked up, hehe.
 Eu vou voltar pra cidade agora. Foi bem divertido. Eu tô bem cansado, hihi.
 I developed a multi-hit attack during Lambert's self-defense course.
-Eu desenvolvi um movimento de acertos múltiplos durante o curso de autodefesa do Lambert.
+Eu desenvolvi um movimento de multiacertos durante o curso de autodefesa do Lambert.
 I don't get much chance to battle, though.
 Entretanto, eu não tenho muitas oportunidades para batalhar.
 Would you allow me the chance to teach my Multi Strike attack to your Pokemon?
@@ -33340,11 +33340,11 @@ Luar
 Eclipse
 Eclipse
 Attack
-Attack
+Ataque
 Defense
-Defense
+Defesa
 Speed
-Speed
+Velocidade
 Sand Cloak
 Sand Cloak
 Trash Cloak
@@ -34069,7 +34069,7 @@ Moongeist Beam
 Ominous Wind
 Ominous Wind
 Pain Split
-Pain Split
+Divisão De Dor
 Perish Song
 Perish Song
 Scary Face
@@ -34327,7 +34327,7 @@ Electroweb
 Magnet Rise
 Magnet Rise
 Nuzzle
-Nuzzle
+Chamego
 Parabolic Charge
 Parabolic Charge
 Plasma Fists
@@ -34395,7 +34395,7 @@ Magic Coat
 Mirror Coat
 Mirror Coat
 Power Split
-Power Split
+Divisão Poderosa
 Psybeam
 Psybeam
 Psychic Fang
@@ -34413,7 +34413,7 @@ Psyshield Bash
 Reflect
 Reflect
 Rest
-Rest
+Descansar
 Role Play
 Role Play
 Skill Swap
@@ -34459,7 +34459,7 @@ Dragon Breath
 Dragon Claw
 Dragon Claw
 Dragon Dance
-Dragon Dance
+Dança Do Dragão
 Dragon Energy
 Dragon Energy
 Dragon Hammer
@@ -34509,7 +34509,7 @@ Feint Attack
 Fiery Wrath
 Fiery Wrath
 Fling
-Fling
+Lança-Item
 Foul Play
 Foul Play
 Hone Claws
@@ -34531,7 +34531,7 @@ Night Slash
 Obstruct
 Obstruct
 Parting Shot
-Parting Shot
+Última Ameaça
 Payback
 Payback
 Photon Geyser
@@ -35041,7 +35041,7 @@ Burrow Blitz
 Carapace Crush
 Prensa Testácea
 Clackaclack
-Pá, Pei, Kapow
+Crrcrrcrrcrr
 Creep Out
 Creep Out
 Decompose
@@ -35545,7 +35545,7 @@ Jolt
 Laser Beam
 Laser Beam
 Lightning Dance
-Lightning Dance
+Dança Do Trovão
 Lightning Slam
 Lightning Slam
 Live Wire
@@ -35835,7 +35835,7 @@ Névoa Abissal
 Backhand
 Sarcasmo
 Bad Blood
-Rancor
+Ressentimento
 Black Hole
 Buraco Negro
 Blackout
@@ -36366,7 +36366,7 @@ The user stockpiles power, reducing move damage taken by 30%. This can be stacke
 Used only if the user has no PP. It also hurts the user.
 Used only if the user has no PP. It also hurts the user.
 The user eats its held Berry, then raises Defense and Sp. Def by one step each.
-O usuário come sua fruta equipada, então aumenta sua Defesa e Def. Esp. em um nível cada.
+O usuário come sua fruta equipada, então aumenta sua Defesa e Def Esp. em um nível cada.
 The user spends 25% HP to create a doll to protect it from move damage, additional effects, and status moves.
 The user spends 25% HP to create a doll to protect it from move damage, additional effects, and status moves.
 The user chomps hard on the target with its sharp front fangs. It cuts the target's HP to half.
@@ -36390,7 +36390,7 @@ The user fires a beam of light at its target. The type changes depending on the 
 The user performs a wobbly dance that dizzies the Pokémon around it.
 The user performs a wobbly dance that dizzies the Pokémon around it.
 The user rampages and attacks for two turns.
-O usuário entra em alvoroço, atacando por dois turnos.
+O usuário entra em fúria, atacando por dois turnos.
 The user tickles the target into laughing, lowering its Attack and Defense by two steps.
 The user tickles the target into laughing, lowering its Attack and Defense by two steps.
 The user transforms into a copy of the target right down to having the same move set.
@@ -36406,7 +36406,7 @@ One turn after this move is used, the target's HP is restored by half the user's
 The user is roused, raising its Attack and Sp. Atk by two steps.
 The user is roused, raising its Attack and Sp. Atk by two steps.
 The user yawns, making the target drowsy. It'll fall asleep at the end of the next turn.
-O usuário boceja, fazendo com que o alvo fique com sono. O alvo irá dormir no final do turno seguinte.
+O usuário boceja, fazendo com que o alvo fique sonolento. O alvo irá dormir no final do turno seguinte.
 The user looses a flurry of open-palmed arm thrusts that multi-hit two to five times.
 The user looses a flurry of open-palmed arm thrusts that multi-hit two to five times.
 The user looses a blast of aura from deep within its body. Can't miss and skips protections.
@@ -36452,7 +36452,7 @@ Attacks wildly with swords or fists. The user is exhausted on the next turn.
 The user traps itself into the battle and raises all of its stats by two steps.
 The user traps itself into the battle and raises all of its stats by two steps.
 Locks the target in and traps it. Lowers target's Defense and Sp. Def by two steps every turn.
-Envolve o alvo, prendendo-o. Diminui a Defesa e Def. Esp. do alvo em dois níveis por turno.
+Envolve o alvo, prendendo-o. Diminui a Defesa e Def Esp. do alvo em dois níveis por turno.
 Striking opponents repeatedly makes the user's fists harder, raising the user's Attack by two steps.
 Striking opponents repeatedly makes the user's fists harder, raising the user's Attack by two steps.
 The user protects itself and its allies from priority moves. It always fails if it is used in succession.
@@ -36508,9 +36508,9 @@ The user heals itself by half of its max HP. The user loses Flying-type this tur
 The user whips up a turbulent whirlwind that doubles the Speed of all party Pokémon for four turns.
 The user whips up a turbulent whirlwind that doubles the Speed of all party Pokémon for four turns.
 The foe is attacked with a spray of harsh acid. This has a 20% chance to lower Sp. Def.
-O oponente é atacado com um spray de um ácido forte. Tem 20% de chance de diminuir Def. Esp.
+O oponente é atacado com um spray de um ácido forte. Tem 20% de chance de diminuir Def Esp.
 The user spits fluid that works to melt the target. This lowers the target's Sp. Def by four steps.
-O usuário cospe um fluido que derrete o alvo. Isso diminui a Def. Esp. do alvo em quatro níveis.
+O usuário cospe um fluido que derrete o alvo. Isso diminui a Def Esp. do alvo em quatro níveis.
 The user lets out a damaging belch at the target. Deals double damage if the user has eaten a berry this battle.
 O usuário solta um arroto repugnante contra o alvo. Dá o dobro de dano se o usuário tiver comido uma fruta nesta batalha.
 The user attacks with a cloud of white smoke. This resets the target's positive stat changes.
@@ -36548,7 +36548,7 @@ The user drenches the foe in a special poisonous liquid. Its power doubles if th
 The user throws the bone it holds. The bone loops to hit the target twice, coming and going.
 O usuário atira o osso que segura. O osso dá meia-volta e atinge o alvo duas vezes: ao ir e ao voltar.
 The user strikes everything around it by stomping on the ground. This lowers hit Pokémon's Speed.
-O usuário atinge tudo ao seu redor ao pisotear o chão. Isso diminui, em um nível, a Velocidade de todos os Pokémon atingidos.
+O usuário atinge tudo ao seu redor ao pisotear o chão. Isso diminui a Velocid. de todos os Pokémon atingidos.
 The user burrows, charging and becoming hidden, then attacks on the second turn.
 The user burrows, charging and becoming hidden, then attacks on the second turn.
 The user crashes into its target while rotating its body like a drill. Can random critical hit.
@@ -36580,7 +36580,7 @@ The user attacks with a wave that crawls along the ground. Those it hits are tra
 The user smashes into the target at high speed. This attack strikes before most other moves.
 O usuário esmaga o alvo em alta velocidade. Ataca antes da maioria dos outros movimentos.
 The user attacks with a prehistoric power. This has a 20% chance to raise all stats.
-O usuário ataca com um poder pré-histórico. Tem 20% de chance de aumentar todos os seus atributos.
+O usuário ataca com um poder pré-histórico. Tem 20% de chance de aumentar todos os seus atrib.
 The user whips up a storm of diamonds to damage foes, raising its Defense and Sp. Def.
 The user whips up a storm of diamonds to damage foes, raising its Defense and Sp. Def.
 Charges with space power and boosts its Sp. Atk by two steps on one turn, then attacks on the second turn.
@@ -36614,7 +36614,7 @@ The user and its allies are protected from spread moves for a turn. Always fails
 The user bites the target. If the target is holding a Berry, the user eats it and gains its effect.
 O usuário pica o alvo. Se o alvo tiver uma Fruta equipada, o usuário a come e ganha seus efeitos.
 The user vibrates its wings to make a damaging sound wave. This has a 20% chance to lower Sp. Def.
-O usuário vibra suas asas para criar uma parede nociva de som. Tem 20% de chance de diminuir a Def. Esp. do alvo em um nível.
+O usuário vibra suas asas para criar uma parede nociva de som. Tem 20% de chance de diminuir a Def Esp. do alvo em um nível.
 The user calls its underlings to shield it, raising its Defense and Sp. Def by two steps. This move goes before most other moves.
 The user calls its underlings to shield it, raising its Defense and Sp. Def by two steps. This move goes before most other moves.
 When the user knocks out a target with this move, this raises the user's Attack by five steps.
@@ -36700,7 +36700,7 @@ The user takes the target trick-or-treating. This adds Ghost type to the target'
 The user shoots a sinister, bluish-white flame at the target to inflict a burn.
 The user shoots a sinister, bluish-white flame at the target to inflict a burn.
 The user sheds part of its body to make itself lighter and raise its Speed by four steps.
-O usuário perde parte de seu corpo, tornando-se mais leve e aumentando sua Velocidade em quatro níveis.
+O usuário perde parte de seu corpo, tornando-se mais leve e aumentando sua Velocid. em quatro níveis.
 The user becomes a gigantic shield and slams into the target.
 O usuário se torna um enorme escudo e colide contra o alvo.
 The user becomes a gigantic sword and cuts the target.
@@ -36746,7 +36746,7 @@ The user slams into the target with the force of a meteor. Can't be stopped by t
 A frenetic dance to uplift the fighting spirit. It raises the user's Attack by four steps.
 A frenetic dance to uplift the fighting spirit. It raises the user's Attack by four steps.
 The target is razed by a fiery explosion. The user is exhausted on the next turn.
-O alvo é arrasado por uma explosão ardente. O usuário deve descansar no turno seguinte.
+O alvo é arrasado por uma explosão ardente. O usuário fica exausto no turno seguinte.
 The user launches a fiery kick. This has a 10% chance to burn.
 O usuário dá um chute flamejante. Tem 10% de chance de causar queimadura.
 Attacks with energy from jealousy. All opposing Pokémon with stat boosts get burned.
@@ -36804,9 +36804,9 @@ With a fiery forehead, the user hurls itself at the foe. This lowers the user's 
 If the target's HP is half or less, this attack will hit with double the power.
 Se os PV do alvo forem 50% ou menos, este ataque terá seu dano dobrado.
 A spray of bubbles is jetted at the target. This has a 20% chance to lower its Speed.
-Uma rajada de bolhas é lançada contra o alvo. Tem 20% de chance de diminuir a Velocidade do alvo em um nível.
+Uma rajada de bolhas é lançada contra o alvo. Tem 20% de chance de diminuir a Velocid. do alvo em um nível.
 A spray of bubbles is forcefully ejected at the target. It also lowers the foe's Speed.
-Uma rajada de bolhas é fortemente lançada contra o alvo. Diminui a Velocidade do alvo em um nível.
+Uma rajada de bolhas é fortemente lançada contra o alvo. Diminui a Velocid. do alvo em um nível.
 The user clamps onto the target, trapping and binding it for three turns.
 O usuário agarra o alvo com força, prendendo-o e constringindo-o por três turnos.
 Diving on the first turn, charging and becoming hidden, the user hits from below water on the second turn.
@@ -36854,7 +36854,7 @@ Um ataque que drena nutrientes. Os PV do usuário são recuperados em 50% do dan
 The user releases a soothing scent that heals all non-volatile status conditions affecting the user's party.
 O usuário solta um aroma tranquilizante que cura todas as condições de status não voláteis afetando sua equipe.
 The user forcefully shoots seeds at the target. It multi-hits two to five times.
-O usuário rapidamente atira sementes contra o alvo. Resulta em acertos múltiplos, de duas a cinco vezes.
+O usuário rapidamente atira sementes contra o alvo. Multiacerta com dois a cinco acertos.
 The user launches its amassed chlorophyll to inflict damage on the target. The user loses half its current HP.
 O usuário atira sua clorofila acumulada para causar dano no alvo. O usuário perde metade de seus PV atuais.
 The user protects itself by wrapping its body in soft cotton, raising its Defense by five steps.
@@ -36910,9 +36910,9 @@ The user slams its rugged body into the target to attack. The user also takes 33
 Attacks with an electrified beak. Deals 50% more damage unless the target has moved this turn.
 O usuário ataca com um bico eletrizado. Dá 50% a mais de dano se o alvo ainda não se moveu neste turno.
 The user becomes energized, doubling the power of its next Electric-type attack. Also raises the user's Defense and Sp. Def.
-O usuário fica energizado, dobrando o dano de seu próximo ataque do tipo Elétrico. Também aumenta sua Defesa e Def. Esp em um nível.
+O usuário fica energizado, dobrando o dano de seu próximo ataque do tipo Elétrico. Também aumenta sua Defesa e Def Esp. em um nível.
 The user fires a concentrated bundle of electricity, raising the user's Sp. Atk by two steps.
-O usuário dispara um feixe concentrado de eletricidade, aumentando seu Atk. Esp. em dois níveis.
+O usuário dispara um feixe concentrado de eletricidade, aumentando seu Atq Esp. em dois níveis.
 The user's body generates an eerie impulse. Lowers the target's Sp. Atk by four steps.
 The user's body generates an eerie impulse. Lowers the target's Sp. Atk by four steps.
 The user hurls an electric orb at the foe. It does more damage the faster the user is.
@@ -36954,11 +36954,11 @@ The user fires an electric blast like a cannon to inflict damage and cause numbi
 A strong electric blast crashes down on the target. This has a 60% chance to flinch the target.
 A strong electric blast crashes down on the target. This has a 60% chance to flinch the target.
 The user relaxes and lightens its body to move faster, raising its Speed by four steps.
-O usuário relaxa e torna seu corpo mais leve para se mover mais rápido, aumentando sua Velocidade em quatro níveis.
+O usuário relaxa e torna seu corpo mais leve para se mover mais rápido, aumentando sua Velocid. em quatro níveis.
 The user temporarily empties its mind to forget its concerns. It raises the user's Sp. Def by four steps.
-O usuário temporariamente esvazia sua mente para esquecer suas preocupações. Aumenta a Def. Esp. do usuário em quatro níveis.
+O usuário temporariamente esvazia sua mente para esquecer suas preocupações. Aumenta a Def Esp. do usuário em quatro níveis.
 The user quietly focuses its mind to raise its Sp. Atk and Sp. Def by two steps.
-O usuário quietamente foca sua mente para aumentar seu Atk. Esp. e Def. Esp. em dois níveis.
+O usuário quietamente foca sua mente para aumentar seu Atq Esp. e Def Esp. em dois níveis.
 The user casts a horrible spell on the opponent. This removes 4 PP from its last used move.
 The user casts a horrible spell on the opponent. This removes 4 PP from its last used move.
 The user shoots its psychic power from its eyes to attack. This has a 20% chance to frostbite.
@@ -37038,9 +37038,9 @@ The user attacks with a gust of chilled air. It also lowers the targets' Speed b
 The user attacks with a chilling gust of powdery snow. This has a 10% chance to frostbite.
 The user attacks with a chilling gust of powdery snow. This has a 10% chance to frostbite.
 The user swings its tail wildly at opposing Pokémon. This lowers each target's Attack or Sp. Atk (whichever is higher) by two steps.
-O usuário ferozmente balança sua cauda contra Pokémon oponentes, diminuindo o Ataque ou Atk. Esp. (o que for maior) deles em dois níveis.
+O usuário ferozmente balança sua cauda contra Pokémon oponentes, diminuindo o Ataque ou Atq Esp. (o que for maior) deles em dois níveis.
 The user raises all its stats by two steps, at the cost of 33% of its max HP.
-O usuário aumenta todos os seus atributos em dois níveis, ao custo de 33% de seus PV máximos.
+O usuário aumenta todos os seus atrib. em dois níveis, ao custo de 33% de seus PV máximos.
 The user sends out a telluric shockwave, damaging and dizzying all foes.
 The user sends out a telluric shockwave, damaging and dizzying all foes.
 Comets are summoned down from the sky. This lowers the user's Sp. Atk by four steps.
@@ -37080,7 +37080,7 @@ O alvo é mordido com presas extremamente afiadas. Tem 20% de chance de diminuir
 The user swings its body around violently to inflict damage on everything in its vicinity.
 O usuário balança seu corpo violentamente para causar danos a tudo em sua volta.
 The user slashes its shell blade, leaving a hazard layer of Spikes under the target if none have already been placed.
-O usuário corta usando sua concha-lâmina e co-<<n>>loca uma armadilha de camada de espinhos sob o alvo, se nenhuma camada já tiver sido colocada.
+O usuário corta usando sua concha-lâmina e coloca uma camada de armadilha de espinhos sob o alvo, se nenhuma camada já existir.
 The user tells the target a secret, lowering its Sp. Atk by three steps. This move goes before most other moves.
 The user tells the target a secret, lowering its Sp. Atk by three steps. This move goes before most other moves.
 The user crunches up the target with sharp fangs. This has a 20% chance to lower Defense.
@@ -37150,7 +37150,7 @@ The user torments and enrages the foe, making it incapable of using the same mov
 The user strikes with a fierce blow of Dark Mastery. It always results in a critical hit.
 The user strikes with a fierce blow of Dark Mastery. It always results in a critical hit.
 The user raises the Defense and Sp. Def of an ally Pokémon by two steps using a mysterious aroma.
-Usando um aroma misterioso, o usuário aumenta a Defesa e Def. Esp. de um Pokémon aliado em dois níveis.
+Usando um aroma misterioso, o usuário aumenta a Defesa e Def Esp. de um Pokémon aliado em dois níveis.
 The user stares with its baby-doll eyes, which lowers the target's Attack by three steps. This move goes before most other moves.
 O usuário encara com seus olhos ternos, reduzindo o Ataque do alvo em três níveis. É usado antes da maioria dos outros movimentos.
 The user gazes charmingly at the target. The target's Attack is lowered by four steps.
@@ -37194,11 +37194,11 @@ O usuário estabiliza seus olhos, mente e corpo para maximizar sua Precisão.
 The user exposes its teeth in a menacing way, lowering the target's Defense by four steps.
 O usuário expõe seus dentes de uma forma ameaçadora, diminuindo a Defesa do alvo em quatro níveis.
 The user and the target both fall asleep, fully restoring their HP and healing any non-volatile status conditions.
-Tanto o alvo quanto o usuário caem no sono, recuperando totalmente seus PV e curando quaisquer condições de status não voláteis.
+O usuário e o alvo vão dormir, recuperando totalmente seus PV e curando quaisquer condições de status não voláteis.
 The user engages the target in a head-to-head fight. The damage is based on the target's Attack rather than its Defense.
 O usuário confronta o alvo em uma disputa cabeça-a-cabeça. O dano é baseado no Ataque do alvo em vez de sua Defesa.
 The user concentrates to stabilize its mood. It raises the user's Sp. Def by three steps.
-O usuário se concentra para estabilizar seu humor. Aumenta a Def. Esp. do usuário em três níveis.
+O usuário se concentra para estabilizar seu humor. Aumenta a Def Esp. do usuário em três níveis.
 The user attacks with the full force of The Market. Scatters coins.
 O usuário ataca com todo o poder do Mercado. Espalha moedas.
 The user thrashes while infused with elements. This has a 15% chance each to poison, waterlog or leech.
@@ -37302,11 +37302,11 @@ Alters the reality of the area to damage a foe. Puzzle Room is created for five 
 The user conjures up the past, transforming the target into its previous evolutionary form.
 The user conjures up the past, transforming the target into its previous evolutionary form.
 The user forms its excitement into a lash with a 20% chance of raising the user's Sp. Atk.
-O usuário manifesta seu entusiasmo em um chicote que possui 20% de chance de aumentar seu Atk. Esp.
+O usuário manifesta seu entusiasmo em um chicote que possui 20% de chance de aumentar seu Atq Esp.
 Enables random critical hits for the user, doubles its critical hit chance, and raises its Attack and Defense by two steps.
-Habilita acertos críticos aleatórios para o usuário, dobra suas chances de acerto crítico e aumenta seu Atk. e Def. em dois níveis.
+Habilita acertos críticos aleatórios para o usuário, dobra suas chances de acerto crítico e aumenta seu Ataque e Defesa em dois níveis.
 The user contorts the target's chi with an energy pulse, damaging it and lowering its Sp. Def.
-O usuário contorce o chi do alvo com um pulso de energia, causando dano e diminuindo a Def. Esp. do alvo em um estágio.
+O usuário contorce o chi do alvo com um pulso de energia, causando dano e diminuindo a Def Esp. do alvo em um estágio.
 Aura deep within the user's body is spurred to pulse outward. Can't miss and skips protections.
 Aura profunda no corpo do usuário é canalizada em um pulso exterior. Não pode errar e ignora proteções.
 This Pokémon charges up for a turn, then releases a powerful beam of aura. This does more damage the less HP the user has.
@@ -37324,7 +37324,7 @@ O usuário e seus aliados levam 50% menos dano neste turno. Sempre falha se usad
 The user risks an explosive arcing full bodied punch against the target.
 O usuário arrisca um soco explosivo, arqueado e de corpo inteiro contra o alvo.
 Combining dance and martial art, the user strikes the target and raises its Speed by two steps.
-Combinando dança e arte marcial, o usuário atinge o alvo e aumenta sua própria Velocidade em dois níveis.
+Combinando dança e arte marcial, o usuário atinge o alvo e aumenta sua própria Velocid. em dois níveis.
 Pins the target with building materials. The target becomes barred.
 Cerca o alvo com materiais de construção. O alvo é inibido.
 The user fires a small shockwave. This has a 30% chance to numb the target.
@@ -37368,9 +37368,9 @@ Uma investida aérea perigosa vinda dos céus. O usuário também leva 25% de da
 The user compresses air around the target to impossible density. If the move is super- or hyper-effective, damage is increased by 30%.
 O usuário comprime, a densidades impossíveis, o ar ao redor ao alvo. Se o movimento é super ou hiperefetivo, o dano é aumentado em 30%.
 The user takes an aerial look at the field. This raises its Sp. Atk, Defense, and Accuracy by two steps.
-O usuário observa o campo de batalha de cima. Isso aumenta Atk. Esp., Defesa e Precisão em dois níveis.
+O usuário observa o campo de batalha de cima. Isso aumenta Atq Esp., Defesa e Precisão em dois níveis.
 The user fires a stormy gust at the target. This also raises the user's Sp. Atk by two steps.
-O usuário solta uma rajada de vento contra o alvo. Isso também aumenta o Atk. Esp. do usuário em dois níveis.
+O usuário solta uma rajada de vento contra o alvo. Isso também aumenta o Atq Esp. do usuário em dois níveis.
 The user whips up a cold north wind to attack the target. This has a 30% chance to frostbite.
 O usuário sopra um frio vento do norte para atacar o alvo. Tem 30% de chance de causar frio.
 An apple falls from high up to strike the foe. This attack strikes before most other moves. Deals double damage in intense Gravity.
@@ -37424,7 +37424,7 @@ Wind rapidly spins the target in place to multi-hit two to five times.
 The target is struck with large, imposing wings. The user also takes 20% recoil.
 The target is struck with large, imposing wings. The user also takes 20% recoil.
 The user lobs harsh acid at the target. This has a 20% chance to lower Sp. Def.
-O usuário arremessa um ácido forte no alvo. Tem 20% de chance de diminuir Def. Esp.
+O usuário arremessa um ácido forte no alvo. Tem 20% de chance de diminuir Def Esp.
 The user and target bathe in acid. The user loses half its current HP.
 O usuário e o alvo são banhados em ácido. O usuário perde metade de seus PV atuais.
 The user lashes the target with its corroded tail. This hits Steel-types for neutral damage and lowers Defense.
@@ -37618,7 +37618,7 @@ The user emits a wave of green light to strike near foes. Deals double damage to
 The user injects the target with an extremely painful bio-chemical. This has a 10% chance to poison.
 O usuário injeta um bioquímico extremamente doloroso no alvo. Tem 10% de chance de envenenar.
 The user makes the target have an allergic reaction. This lowers its Speed by three steps.
-O usuário causa uma reação alérgica no alvo. Isso diminui a Velocidade do alvo em três níveis.
+O usuário causa uma reação alérgica no alvo. Isso diminui a Velocid. do alvo em três níveis.
 The user shoots out a quick flash of bioluminescence to damage the target. This attack strikes before most other moves.
 O usuário cria um rápido flash de bioluminescência para atacar o alvo. Ataca antes da maioria dos outros movimentos.
 An army of insects, working as one, strike at the target from below. Super effective versus Ground-types.
@@ -37626,7 +37626,7 @@ Um exército de insetos, agindo como um, ataca o alvo por baixo. Superefetivo co
 The user crushes the target with a hardened carapace. This has a 30% chance to lower Defense.
 O usuário esmaga o alvo com uma dura carapaça. Tem 30% de chance de diminuir a Defesa do alvo.
 The user attacks with a horrible clattering noise. This has a 20% chance to lower Sp. Def.
-O usuário ataca com um horrível barulho de coisas batendo. Tem 20% de chance de diminuir a Def. Esp. do alvo em um nível.
+O usuário ataca com um horrível chiado. Tem 20% de chance de diminuir a Def Esp. do alvo.
 The user preys on the target's fear of insects, giving it a weakness to the Bug type.
 The user preys on the target's fear of insects, giving it a weakness to the Bug type.
 A swarm of insects is sent to gnaw at the target. It also breaks any screens protecting the target's side.
@@ -37692,7 +37692,7 @@ O usuário visita outro plano de realidade para deslocar a alma do alvo. Causa 3
 Disables the target's last used move for four turns, then lowers a relevant stat on it by four steps.
 Anula o último movimento usado pelo alvo por quatro turnos, então diminui um atributo relevante dele em quatro níveis.
 The user attacks with bitter emotion. This lowers the target's Attack and Sp. Atk by two steps if in hail.
-O usuário ataca tratando o alvo mal. Isso diminui o Ataque e o Atk. Esp. do alvo em dois níveis se usado durante Granizo.
+O usuário ataca tratando o alvo mal. Isso diminui o Ataque e o Atq Esp. do alvo em dois níveis se usado durante Granizo.
 The user causes a glitch in reality. This attack always results in a critical hit.
 The user causes a glitch in reality. This attack always results in a critical hit.
 The user loses 25% of its max HP to curse the target, losing 25% of its max HP each turn.
@@ -37766,7 +37766,7 @@ The user channels the anger of wronged spirits, going on a rampage for two turns
 The user slashes with gusto, inspiring its allies to follow up by using Slash on the target.
 O usuário corta com entusiasmo, inspirando seus aliados a acompanharem usando Talho no alvo.
 The user uses gunpowder to rocket at its foe. This has a 30% chance to raise its Speed.
-O usuário usa pólvora para se disparar contra seu oponente. Tem 30% de chance de aumentar a Velocidade do usuário em um nível.
+O usuário usa pólvora para se disparar contra seu oponente. Tem 30% de chance de aumentar a Velocid. do usuário em um nível.
 A reckless maneuver that forces the user to switch out if it misses. This attack strikes before most other moves.
 Uma manobra perigosa que força o usuário a sair de campo se errar. Ataca antes da maioria dos outros movimentos.
 Inflicts physical or special damage, whichever deals more. Then, raises Attack or Sp. Atk, whichever wasn't used.
@@ -37928,11 +37928,11 @@ O usuário atira água purificada, também curando as condições de status não
 The user jumps out of the water to attack. Has a 20% chance to lower Defense.
 O usuário pula pra fora da água para atacar. Tem 20% de chance de diminuir a Defesa do alvo em um nível.
 The user creates numerous bubbles to explode against the target. Multi-hits two to five times.
-O usuário cria inúmeras bolhas para explodirem contra o alvo. Resulta em acertos múltiplos, de duas a cinco vezes.
+O usuário cria inúmeras bolhas para explodirem contra o alvo. Multiacerta com dois a cinco acertos.
 The user creates a bubble to shield its ally. The next time it's hit, 50% of the move damage is instead dealt back as recoil.
 O usuário cria uma bolha que envolve seu aliado. Na próxima vez que ele for atacado, 50% do dano é refletido como dano colateral ao atacante.
 A blast of bubbles is shot at the target. This has a 20% chance to lower Speed.
-Uma parede de bolhas é arremessada contra o alvo. Tem 20% de chance de diminuir a Velocidade do alvo em um nível.
+Uma parede de bolhas é arremessada contra o alvo. Tem 20% de chance de diminuir a Velocid. do alvo em um nível.
 A water vacuum is induced and rapidly collapsed, generating an intense pulsing water blast. The user loses 1/8th of its max HP.
 Um vácuo aquático é induzido e rapidamente colapsado, gerando um intenso e explosivo pulso de água. O usuário perde 1/8 de seus PV máximos.
 The user pulls the target under the waves with crushing force. This has a 10% chance to waterlog.
@@ -38010,11 +38010,11 @@ The user rides a wave, then crashes into the target. This has a 40% chance to fl
 The user applies anesthetic substances, numbing the target.
 O usuário aplica substâncias anestésicas, imobilizando o alvo.
 The user uses wind to blast its leaves at the target. This lowers the user's Defense and Sp. Def by two steps.
-O usuário usa vento para lançar suas folhas contra o alvo. Isso diminui a Defesa e Def. Esp. do usuário em dois níveis.
+O usuário usa vento para lançar suas folhas contra o alvo. Isso diminui a Defesa e Def Esp. do usuário em dois níveis.
 The user gracefully slashes the target three times. The next time this move is used, it will hit one extra time.
 O usuário graciosamente corta o alvo três vezes. Na próxima vez que este movimento for utilizado, ele cortará uma vez a mais.
 Flowers bloom with intensity, damaging the target and raising the user's Sp. Atk by two steps.
-Flores desabrocham intensamente, causando dano ao alvo e aumentando o Atk. Esp. do usuário em dois níveis.
+Flores desabrocham intensamente, causando dano ao alvo e aumentando o Atq Esp. do usuário em dois níveis.
 Revives a fainted Grass-type party member to full HP. Only one use per battle.
 Revive e completamente recupera os PV de um aliado do tipo Grama desmaiado. Apenas um uso por batalha.
 The user fades into the foliage, charging and becoming hidden, then strikes from stealth on the second turn.
@@ -38078,7 +38078,7 @@ The user wraps the target in its vines, trapping and binding it for three turns.
 The user whips its legs into the target like a plant. This has a 10% chance of leeching.
 The user whips its legs into the target like a plant. This has a 10% chance of leeching.
 Guaranteed to critical hit if the target has no stat step changes. The target is surged forward, raising all its stats.
-Garante um acerto crítico se o alvo não possui mudanças de atributo. O alvo é disparado para frente, aumentando todos os seus atributos.
+Garante um acerto crítico se o alvo não possui mudanças de atributo. O alvo é disparado para frente, aumentando todos os seus atrib.
 The user assists an ally's next move, boosting its power by 50% and letting it move right after the user.
 O usuário dá assistência ao próximo movimento de um aliado, aumentando sua força em 50% e o permitindo se mover logo após o usuário.
 A flare of electricity creates a bright light, damaging all nearby battlers.
@@ -38086,7 +38086,7 @@ Um clarão de eletricidade é usado para criar uma luz forte que atinge todos os
 For the rest of the round, the target's healing is reversed. This attack strikes before most other moves.
 Pelo resto do turno, a cura do alvo é invertida. Ataca antes da maioria dos outros movimentos.
 The user and the target pit their energy against one another. The damage is based on the target's Sp. Atk rather than its Sp. Def.
-O usuário e o alvo entram em uma disputa de poderes. O dano é baseado no Atk. Esp. do alvo ao invés de em sua Def. Esp.
+O usuário e o alvo entram em uma disputa de poderes. O dano é baseado no Atq Esp. do alvo ao invés de em sua Def Esp.
 The user surges with electricity. If it deals less than 50% of the target's max health, the user takes the difference as recoil.
 O usuário se sobrecarrega com eletricidade. Se der menos de 50% dos PV máximos do alvo, o usuário recebe a diferença como dano colateral.
 The user wraps its body in electricity and crashes into the target. The user also takes 20% recoil.
@@ -38164,9 +38164,9 @@ Launches many homing bolts. Deals 50% more damage unless it's the first turn the
 The user rocks out by using each Sound-based move it knows. Only one use per battle.
 The user rocks out by using each Sound-based move it knows. Only one use per battle.
 The user fires a dimensional mote, lowering the target's Sp. Def.
-O usuário atira uma partícula dimensional, diminuindo a Def. Esp. do alvo.
+O usuário atira uma partícula dimensional, diminuindo a Def Esp. do alvo.
 The user meditates, raising both its Attack and Sp. Atk by four steps.
-O usuário medita, aumentando tanto seu Ataque quanto seu Atk. Esp. em quatro níveis.
+O usuário medita, aumentando tanto seu Ataque quanto seu Atq Esp. em quatro níveis.
 The user skillfully attacks around the enemy's guard. Can't miss and skips protections.
 O usuário habilidosamente ataca um ponto fraco da guarda do oponente. Não pode errar e ignora proteções.
 The user slows the target's mind with a psychically infused blow. This has a 30% chance to frostbite.
@@ -38258,7 +38258,7 @@ The user creates a bizarre area in which slower Pokémon get to move first for f
 The user imparts knowledge on its ally Pokémon, raising its Sp. Atk and Sp. Def by two steps.
 The user imparts knowledge on its ally Pokémon, raising its Sp. Atk and Sp. Def by two steps.
 The user chills all near foes so severely that their Speed becomes zero.
-O usuário congela tão severamente oponentes próximos que suas velocidades tornam-se zero.
+O usuário congela oponentes próximos tão severamente que suas Velocid. tornam-se zero.
 An aurora borealis flashes brightly at the target, lowering its Attack. This attack strikes before most other moves.
 Uma aurora boreal reluz intensamente sobre o alvo, diminuindo seu Ataque. Ataca antes da maioria dos outros movimentos.
 The user lowers the target's body temperature, afflicting it with frostbite.
@@ -38266,7 +38266,7 @@ O usuário diminui a temperatura corporal do alvo, causando frio.
 The user grabs the target in a chilly embrace. This has a 10% chance to frostbite.
 O usuário envolve o alvo em um abraço gelado. Tem 10% de chance de causar frio.
 The user readies an attack with memories of ancient cold before attacking. If hit by a foe's special move, frostbite the attacker.
-O usuário prepara um ataque com memórias de um frio ancestral antes de atacar. Se atingido por um movimento especial, causa frio no atacante.
+O usuário prepara um ataque com memórias de um frio ancestral antes de atacar. Se atingido por um movimento especial, causa frio ao atacante.
 The target is put to sleep via a deep freeze. The user is exhausted on the next turn.
 The target is put to sleep via a deep freeze. The user is exhausted on the next turn.
 The user covers the field with an fog of ice crystals, summoning hail and creating Grey Mist for five turns.
@@ -38342,13 +38342,13 @@ O usuário ataca movido pela ira. Dá o dobro de dano se resultar em um acerto c
 The user spits digestive juices at the target, destroying its held item.
 O usuário cospe suco gástrico no alvo, destruindo seu item equipável.
 The user slashes the foe with disastrous power. During eclipse, the target becomes burned or frostbitten, depending on its stats.
-O usuário corta o alvo com força desastrosa. Durante o eclipse, o alvo fica queimado ou com frio, dependendo de seus atributos.
+Com uma força desastrosa, o usuário corta o alvo . Durante o eclipse, o alvo fica queimado ou com frio, dependendo de seus atributos.
 The user rips and tears its way across the battlefield, damaging all near Pokémon and taking 50% recoil.
 O usuário rasga e dilacera tudo ao seu redor, causando dano a todos os Pokémon próximos e levando 50% de dano colateral.
 The user bites to drain the target's energy. The user's HP is restored by 50% of the damage dealt.
 O usuário morde e drena a energia do alvo. Os PV do usuário são restaurados em 50% do dano causado.
 The user harnesses primal instincts to strike at the target. This has a 20% chance to lower the higher of the target's Attack or Sp. Atk.
-O usuário acorda instintos primitivos para atin-<<n>>gir o alvo. Isso tem 20% de chance de diminuir o Ataque ou o Atk. Esp. do alvo (o que for maior).
+O usuário acorda instintos primitivos para atin-<<n>>gir o alvo. Isso tem 20% de chance de diminuir o Ataque ou o Atq Esp. do alvo (o que for maior).
 The user crushes the target with evil intent. This deals double damage if the target has a non-volatile status condition.
 The user crushes the target with evil intent. This deals double damage if the target has a non-volatile status condition.
 Eyes pulsing with rainbow energy damage the target and force it to hand over its held item. Items stolen from wild Pokémon are stored.
@@ -38402,9 +38402,9 @@ The user roots itself, then strikes at the target with serpentine strength. This
 Darkness rolls over the field, damaging all other Pokémon and setting Grey Mist for five turns.
 Escuridão consome o campo de batalha, causando dano a todos os outros Pokémon e iniciando Névoa Cinzenta por cinco turnos.
 The user insults the target using a compliment. This raises its Attack and Sp. Atk by three steps, but it hurts itself in confusion.
-O usuário insulta o alvo usando um elogio. Isso aumenta o Ataque e Atk. Esp. do alvo em três níveis, mas ele se machuca em confusão.
+O usuário insulta o alvo usando um elogio. Isso aumenta o Ataque e Atq Esp. do alvo em três níveis, mas ele se machuca em confusão.
 The user maximizes its Sp. Atk in exchange for 33% of its max HP.
-O usuário maximiza seu Atk. Esp. em troca de 33% de seus PV máximos.
+O usuário maximiza seu Atq Esp. em troca de 33% de seus PV máximos.
 Bites a hole in reality, creating a black hole to damage all near foes. Gravity is intensified for five turns.
 Morde uma fenda na realidade, criando um buraco negro que ataca todos os oponentes próximos. Intensifica Gravidade por cinco turnos.
 The user removes the energy and light around the target. Super effective versus Electric-types.
@@ -38412,9 +38412,9 @@ O usuário remove a energia e a luz que cercam o alvo. Superefetivo contra o tip
 This attack deals 50% more damage if the target has any raised or lowered stat steps.
 Este ataque dá 50% mais dano se o alvo possui mudanças de atributo, sejam elas positivas ou negativas.
 The user sacrifices its ally to cover all near foes in total darkness, making them drowsy. Fails if the user has no ally.
-O usuário sacrifica seu aliado e cobre todos os oponentes próximos em escuridão, deixando-os com sono. Falha se o usuário não tiver aliados.
+O usuário sacrifica seu aliado e cobre todos os oponentes próximos em escuridão, deixando-os sonolentos. Falha se o usuário não tiver aliados.
 Deftly sets a hazard layer of damaging Spikes around the foe, then switches out.
-Habilmente armadilha uma camada de espinhos ao redor do oponente, então sai de campo.
+Habilmente armadilha uma camada de Espinhos ao redor do oponente, então sai de campo.
 If the target is the last able member of its party, this attack's power is doubled.
 Se o alvo é o último membro saudável de sua equipe, o poder deste ataque é dobrado.
 The user tries to pick off a weak target. After damage, if the target is below 25% HP, it instantly faints.
@@ -38496,7 +38496,7 @@ The user submerges the target in water, then bludgeons it repeatedly. This has a
 The user sings with reckless abandon, annoying the target. This has a 10% chance to dizzy.
 O usuário canta de forma irritante e indiferente, irritando o alvo. Tem 10% de chance de atordoar o alvo.
 The user smacks the target and steals its item while it is stunned. Items stolen from wild Pokémon are stored.
-O usuário golpeia o alvo e rouba seu item enquanto ele está atordoado. Itens roubados de Pokémon selvagens são guardados.
+O usuário golpeia o alvo e rouba seu item enquanto ele está desnorteado. Itens roubados de Pokémon selvagens são guardados.
 The target is lulled to sleep. Can only be used during a Full Moon.
 O alvo é induzido ao sono. Só pode ser usado durante a Lua Cheia.
 The target is pranked with a huge bucket of water. This has a 30% chance to waterlog it.
@@ -40725,11 +40725,11 @@ Equipável. Em batalha, define o Ataque Especial base do portador como 120.
 A very light stone. It halves the weight of a Pokémon when held.
 Uma pedra muito leve. Reduz o peso do portador pela metade.
 A held item. It raises Sp. Def by 50% but prevents the use of status moves.
-Equipável. Aumenta Def. Esp. em 50% mas previne o uso de movimentos de status.
+Equipável. Aumenta Def Esp. em 50% mas previne o uso de movimentos de status.
 A held item. It raises Defense by 50% but prevents the use of status moves.
 Equipável. Aumenta Defesa em 50% mas previne o uso de movimentos de status.
 A held item. Its Attack and Sp. Atk raise by four steps if hit by a move it's weak to.
-Equipável. Aumenta o Ataque e Atk. Esp. do portador em quatro níveis se atingido super ou hiperefetivamente.
+Equipável. Aumenta o Ataque e Atq Esp. do portador em quatro níveis se atingido super ou hiperefetivamente.
 When held, it boosts Speed by two steps when intimidated, fascinated, or frustrated once per battle.
 Equipável. Consumido para aumentar Vel. em dois níveis quando o portador é intimidado, fascinado ou frustrado.
 Damages attackers for 1/8th of their HP when they hit the holder with physical attacks.
@@ -40753,11 +40753,11 @@ Equipável. Previne batalhas selvagens se o portador for o primeiro Pokémon na 
 Held item which boosts Attack by 40%, but allows the use of only one move.
 Equipável que aumenta Ataque em 40%, mas permite o uso de apenas um movimento.
 Held item which boosts Sp. Atk by 40%, but allows the use of only one move.
-Equipável que aumenta Atk. Esp. em 40%, mas permite o uso de apenas um movimento.
+Equipável que aumenta Atq Esp. em 40%, mas permite o uso de apenas um movimento.
 Held item which boosts Speed by 40%, but allows the use of only one move.
-Equipável que aumenta Velocidade em 40%, mas permite o uso de apenas um movimento.
+Equipável que aumenta Velocid. em 40%, mas permite o uso de apenas um movimento.
 Held item which boosts move damage by 25%, but lowers the user's Speed by 15%.
-Equipável. Aumenta o dano de ataques em 25%, mas diminui a Velocidade do portador em 15%.
+Equipável. Aumenta o dano de ataques em 25%, mas diminui a Velocid. do portador em 15%.
 A held item. When the holder summons sunshine, it lasts 50% longer.
 Equipável. Luzes Solares invocadas pelo portador durarão 50% mais.
 A held item. When the holder summons rainstorm, it lasts 50% longer.
@@ -40777,7 +40777,7 @@ Equipável. Salas criadas pelo portador durarão 50% mais.
 A held item that doubles the duration of binding moves and abilities.
 Um equipável que dobra a duração de movimentos e habilidades que causam aprisionamento.
 A held item. It makes "two to five" multi-hit attacks consistently hit 4 or 5 times.
-Equipável. Faz ataques multi-acerto que acertam "duas a cinco vezes" sempre acertarem 4 ou 5 vezes.
+Equipável. Faz ataques multiarcerto com "dois a cinco acertos" sempre acertarem 4 ou 5 vezes.
 A held item. The user gets both of its legal abilities, but its stats are cut by 10%.
 Equipável. O portador ganha suas duas habilidades lícitas, mas seus atributos são cortados em 10%.
 A held item. Signature attacks made by the holder are boosted by 40%.
@@ -40793,13 +40793,13 @@ Equipável. O portador recupera seus PV em 1/5 do dano que ele causa com ataques
 A held item. At half health, the holder breaks the balloon and gains an Aqua Ring, healing 10% HP per turn.
 Equipável. Com metade da vida, o balão é estourado e invoca um Anel D'Água, curando 10% PV por turno.
 A held item. It snaps the holder out of a variety of mental warping effects.
-Equipável. É consumida para livrar o usuário de uma variedade de efeitos de manipulação mental.
+Equipável. É consumida para livrar o usuário de uma variedade de efeitos de manipulações mentais.
 A held item. It restores any lowered stat in battle.
 Equipável. É consumida para restaurar qualquer atributo diminuído em batalha.
 A held item. Lowered stats on the holder are also applied to foes.
 Equipável. Uma vez por batalha, aplica reduções de atributo do portador a adversários.
 A held item. Doubles the Speed of the holder's move once per battle.
-Equipável. Uma vez por batalha, dobra a Velocidade do portador.
+Equipável. Uma vez por batalha, dobra a Velocid. do portador.
 A held item. Boosts the power of a special move by 15% and makes it physical, once per battle.
 Equipável. Uma vez por batalha, aumenta o dano de um ataque especial em 15% e o torna físico.
 A held item. Boosts the power of a physical move by 15% and makes it special, once per battle.
@@ -40825,9 +40825,9 @@ Equipável. Usos em sequência de um ataque aumentam seu dano em 20%. Volta a 0 
 A held item. It is a headband that boosts Attack by 15%.
 Equipável. É uma bandana que aumenta o Ataque do portador em 15%.
 A held item. It is a thick pair of glasses that boosts Special Attack by 15%.
-Equipável. É um par de óculos espesso que aumenta o Atk. Esp. do portador em 15%.
+Equipável. É um par de óculos espesso que aumenta o Atq Esp. do portador em 15%.
 A held item. They are boots that boost Speed by 10%.
-Equipável. São botas que aumentam Velocidade em 10%.
+Equipável. São botas que aumentam Velocid. em 10%.
 A held item. Doubles the holder's critical-hit chance.
 Equipável. Dobra as chances de acerto crítico do portador.
 A held item. It is a magnifying lens that boosts the Accuracy of moves by 35%.
@@ -40849,9 +40849,9 @@ Equipável. Quando os atributos do portador forem diminuídos, ele sairá de cam
 These boots prevent the effects of hazards set on the battlefield.
 Essas botas previnem os efeitos de armadilhas de campo no campo de batalha.
 Raises Sp. Atk by two steps when the Pokémon uses a sound move the first time each battle.
-Aumenta Atk. Esp. em dois níveis quando o portador usa um movimento de som pela primeira vez em batalha.
+Aumenta Atq Esp. em dois níveis quando o portador usa um movimento de som pela primeira vez em batalha.
 Raises Attack by two steps when the Pokémon uses a slice move the first time each battle.
-Aumenta Atk. em dois níveis quando o portador usa um movimento cortante pela primeira vez em batalha.
+Aumenta Atk. em dois níveis quando o portador usa um movimento de corte pela primeira vez em batalha.
 Raises Speed by two steps when the Pokémon uses a wind move the first time each battle.
 Aumenta Vel. em dois níveis quando o portador usa um movimento de vento pela primeira vez em batalha.
 Raises Speed by two steps when the Pokémon uses a kicking move the first time each battle.
@@ -41045,7 +41045,7 @@ Uma bola um tanto diferente que tem 3.5x eficácia contra Pokémon de espécies 
 A Poké Ball whose strength varies with the Pokémon's weight.
 Uma bola cuja eficácia varia de acordo com o peso do Pokémon alvo.
 A Poké Ball with 4x strength against Pokémon species with 100 or more base Speed.
-Uma bola com 4x eficácia contra espécies com um atributo de Velocidade base de 100 ou mais.
+Uma bola com 4x eficácia contra espécies com um atributo de Velocid. base de 100 ou mais.
 A somewhat different Poké Ball that makes it easier to catch wild Pokémon while they're asleep.
 Uma bola um tanto diferente que torna mais fácil capturar um Pokémon enquanto ele dorme.
 A special Poké Ball with 5x strength against Ultra Beasts.
@@ -41127,11 +41127,11 @@ Se equipada em um Pokémon, aumenta seu Ataque em dois níveis em uma emergênci
 If held by a Pokémon, it raises its Defense by three steps in a pinch.
 Se equipada em um Pokémon, aumenta sua Defesa em dois níveis em uma emergência (PV <= 25%).
 If held by a Pokémon, it raises its Speed by two steps in a pinch.
-Se equipada em um Pokémon, aumenta sua Velocidade em dois níveis em uma emergência (PV <= 25%).
+Se equipada em um Pokémon, aumenta sua Velocid. em dois níveis em uma emergência (PV <= 25%).
 If held by a Pokémon, it raises its Sp. Atk by two steps in a pinch.
-Se equipada em um Pokémon, aumenta seu Atk. Esp. em dois níveis em uma emergência (PV <= 25%).
+Se equipada em um Pokémon, aumenta seu Atq Esp. em dois níveis em uma emergência (PV <= 25%).
 If held by a Pokémon, it raises its Sp. Def by three steps in a pinch.
-Se equipada em um Pokémon, aumenta sua Def. Esp. em dois níveis em uma emergência (PV <= 25%).
+Se equipada em um Pokémon, aumenta sua Def Esp. em dois níveis em uma emergência (PV <= 25%).
 If held by a Pokémon, it raises its critical-hit ratio in a pinch.
 Se equipada em um Pokémon, aumenta sua taxa de acertos críticos em uma emergência (PV <= 25%).
 If held by a Pokémon, it raises one of its stats by three steps in a pinch.
@@ -48879,45 +48879,45 @@ Guess what happened the other day.  I missed catching \TE again.\mMaybe I'm not 
 zero
 zero
 one
-one
+um
 two
-two
+dois
 three
-three
+três
 four
-four
+quatro
 five
-five
+cinco
 six
-six
+seis
 seven
-seven
+sete
 eight
-eight
+oito
 nine
-nine
+nove
 ten
-ten
+dez
 eleven
-eleven
+onze
 twelve
-twelve
+doze
 thirteen
-thirteen
+treze
 fourteen
-fourteen
+quatorze
 fifteen
-fifteen
+quinze
 sixteen
-sixteen
+dezesseis
 seventeen
-seventeen
+dezessete
 eighteen
-eighteen
+dezoito
 nineteen
-nineteen
+dezenove
 twenty
-twenty
+vinte
 Expected a section at the beginning of the file (line {1})
 Expected a section at the beginning of the file (line {1})
 Can't find {1}
@@ -49721,13 +49721,13 @@ Def
 Special Attack
 Ataque Especial
 SpAtk
-AtkEsp
+Atq Esp
 Special Defense
 Defesa Especial
 SpDef
-DefEsp
+Def Esp
 Speed
-Velocid.
+Velocid
 Spd
 Vel
 Accuracy
@@ -50249,9 +50249,9 @@ Had a fateful encounter at Lv. {1}.
 <c3=404040,B0B0B0>Egg hatched.
 <c3=404040,B0B0B0>Egg hatched.<<n>>
 Sp. Atk
-Atk. Esp.
+Atq Esp
 Sp. Def
-Def. Esp.
+Def Esp
 Mark {1}
 Marcar {1}
 OK
@@ -50525,7 +50525,7 @@ Movimentos físicos são marcados com o símbolo de um impacto. O dano deles é 
 Special Moves
 Movimentos Especiais
 Special moves are notated by the symbol of a splash. Their damage is based on the Special Attack (Sp. Atk) of the attacker and the Special Defense (Sp. Def) of the target.
-Movimentos especiais são marcados com o símbolo de um redemoinho. O dano deles é calculado com base no atributo de Ataque Especial (Atk Esp.) do atacante e no atributo de Defesa Especial (Def. Esp.) do alvo.
+Movimentos especiais são marcados com o símbolo de um redemoinho. O dano deles é calculado com base no atributo de Ataque Especial (Atq Esp.) do atacante e no atributo de Defesa Especial (Def Esp.) do alvo.
 Adaptive Moves
 Movimentos Mistos
 Adaptive moves are notated by the symbol split between physical and special. Their damage is based on whichever Attacking stat is higher of the attacker. If both are the same, the default is Attack.
@@ -50767,11 +50767,11 @@ Um Pokémon com frio tem seu ataque especial reduzido em 33%, além de perder 1/
 When poisoned, a Pokémon loses 1/12th HP every turn. This doubles every 2 turns. Poison- and Bug-types do the most poisoning. Poison is immune.
 Um Pokémon envenenado perde 1/12 de sua vida máxima por turno. A vida perdida dobra a cada 2 turnos. Os tipos Venenoso e Inseto são os que mais envenenam. Venenoso é imune.
 When numbed, a Pokémon's Speed is halved, and it deals 25% less damage. Electric- and Fighting-types do the most numbing. Electric is immune.
-Um Pokémon imobilizado tem sua velocidade cortada pela metade e seu dano reduzido em 25%. Os tipos Elétrico e Lutador são os que mais imobilizam. Elétrico é imune.
+Um Pokémon imobilizado tem sua Velocidade cortada pela metade e seu dano reduzido em 25%. Os tipos Elétrico e Lutador são os que mais imobilizam. Elétrico é imune.
 Waterlog
 Ensopamento
 When waterlogged, a Pokémon's Speed is halved, and it takes 25% more attack damage. Water- and Dark-types do the most waterlogging. Water is immune.
-Um Pokémon ensopado tem sua velocidade cortada pela metade e recebe 25% a mais de dano ao ser atacado. Os tipos Água e Sombrio são os que mais ensopam. Água é imune.
+Um Pokémon ensopado tem sua Velocidade cortada pela metade e recebe 25% a mais de dano ao ser atacado. Os tipos Água e Sombrio são os que mais ensopam. Água é imune.
 When dizzied, a Pokémon takes 25% more attack damage, and its ability doesn't function. Psychic- and Fairy-types do the most dizzying.
 Um Pokémon atordoado leva 25% a mais de dano ao ser atacado e sua habilidade é anulada. Os tipos Psíquico e Fada são os que mais atordoam.
 When leeched, a Pokémon loses 1/12th HP every turn, and its opponent(s) split that health. Grass- and Dark-types do the most leeching. Grass is immune.
@@ -50865,7 +50865,7 @@ Um Pokémon em Encolhimento tem seu maior atributo reduzido em 2 níveis para ca
 Sugar Rush
 Ímpeto Açucarado
 The affected Pokémon's speed is doubled, but they also take double damage from attacks.
-Um Pokémon em um Ímpeto Açucarado tem sua velocidade dobrada, mas também leva o dobro de dano ao ser atacado.
+Um Pokémon em um Ímpeto Açucarado tem sua Velocidade dobrada, mas também leva o dobro de dano ao ser atacado.
 Overhealing
 Sobrecura
 Certain abilities, moves or items can cause overhealing. A Pokémon can get up to double of its max HP via overhealing.
@@ -51187,15 +51187,15 @@ Mordida -> Chute: Sua Velocidade aumenta em 2 níveis.<<n>>Chute -> Soco: Oponen
 Articuno: Glacial Wings
 Articuno: Asas Glaciais
 Severe Frostbite: The same as Frostbite, but its end-of-turn chip deals double damage if the afflicted Pokémon is below half health.
-Frio Extremo: O mesmo que Frio, mas o dano aplicado no fim do turno é dobrado caso o Pokémon afetado tenha metade da vida ou menos.
+Frio Severo: O mesmo que Frio, mas o dano aplicado no fim do turno é dobrado caso o Pokémon afetado tenha metade da vida ou menos.
 Moltres: Searing Wings
 Moltres: Asas Ardentes
 Severe Burn: The same as Burn, but the afflicted Pokémon also takes 33% recoil from their attacks.
-Queimadura Extrema: O mesmo que Queimadura, mas o Pokémon afetado também leva 33% de dano colateral ao atacar.
+Queimadura Severa: O mesmo que Queimadura, mas o Pokémon afetado também leva 33% de dano colateral ao atacar.
 Zapdos: Galvanic Wings
 Zapdos: Asas Galvânicas
 Severe Numb: The same as Numb, but the afflicted Pokémon's highest stat is reduced at the end of each turn.
-Imobilização Extrema: O mesmo que Imobilização, mas o Pokémon afetado tem seu maior atributo reduzido ao final de cada turno.
+Imobilização Severa: O mesmo que Imobilização, mas o Pokémon afetado tem seu maior atributo reduzido ao final de cada turno.
 Kyogre: Primordial Sea
 Kyogre: Mar Primordial
 Boosts the damage of Electric- and Water-type attacks by 50%. Lowers attack damage of non-immune types or moves by 15%. Pokémon not immune to Rain can't cause moves' random added effects.
@@ -57027,7 +57027,7 @@ Pokémon começam com 10 Pontos De Estilo em cada um de seus atributos.
 To add Style Points to a stat, you have to remove them from another.
 Para adicionar Pontos De Estilo a um atributo, você deve removê-los de outro.
 Investing into Attack and Sp. Atk is extra efficient: they go up at the same time!
-Investir em Ataque e Atk. Esp. é extra-eficiente: eles são aumentados ao mesmo tempo!
+Investir em Ataque e Atq Esp. é extra-eficiente: eles são aumentados ao mesmo tempo!
 Each stat's Style Points value can go as low as 0, and can go as high as 20.
 Os Pontos De Estilo de cada atributo podem ser no mínimo 0 e no máximo 20.
 A Pokemon's Style Point total never changes, but Style Points give bigger stat bonuses at higher levels.
@@ -59396,8 +59396,8 @@ The Bag is full. The Pokémon's item could not be removed.
 A Mochila está cheia. O item do Pokémon não pôde ser removido.
 {1} is now holding the {2}.
 {1} agora está segurando {2}.
-You put the {1} away\nin the <icon=bagPocket{2}>\c<<[>>1<<]>>{3} Pocket\c<<[>>0<<]>>.
-Você coloca {1} no \n<icon=bagPocket{2}>\c<<[>>1<<]>>Bolso de {3}\c<<[>>0<<]>>.
+You put the {1} away\<<n>>in the <icon=bagPocket{2}>\c<<[>>1<<]>>{3} Pocket\c<<[>>0<<]>>.
+You put the {1} away\<<n>>in the <icon=bagPocket{2}>\c<<[>>1<<]>>{3} Pocket\c<<[>>0<<]>>.
 {1} is already holding some {2}.
 {1} já está segurando {2}.
 {1} is already holding an {2}.
@@ -62066,8 +62066,8 @@ Eita! {1} de repente abraçou {2}.
 \me[{1}]{3} encontrou \c[1]{2}\c[0]!\wtnp[30]
 \me[{1}]{3} found a \c[1]{2}\c[0]!\wtnp[30]
 \me[{1}]{3} encontrou \c[1]{2}\c[0]!\wtnp[30]
-{4} put the {1} away\nin the <icon=bagPocket{2}>\c<<[>>1<<]>>{3} Pocket\c<<[>>0<<]>>.
-{4} coloca {1} no <icon=bagPocket{2}>\c<<[>>1<<]>>Bolso de {3}\c<<[>>0<<]>>.
+{4} put the {1} away\<<n>>in the <icon=bagPocket{2}>\c<<[>>1<<]>>{3} Pocket\c<<[>>0<<]>>.
+{4} put the {1} away\<<n>>in the <icon=bagPocket{2}>\c<<[>>1<<]>>{3} Pocket\c<<[>>0<<]>>.
 {2} found some \c[1]{1}\c[0]!\wtnp[30]
 {2} encontrou algumas \c[1]{1}\c[0]!\wtnp[30]
 {3} found \c[1]{1} {2}\c[0]!\wtnp[30]
@@ -64855,437 +64855,437 @@ A man in Prizca East is desperate to sell a vacant house: prime location, but ba
 {1}'s stress broke too early!
 {1}'s stress broke too early!
 rainstorm
-rainstorm
+temporal
 sunshine
-sunshine
+luz solar
 sandstorm
-sandstorm
+tempestade de areia
 hail
-hail
+granizo
 total Ring Eclipse
-total Ring Eclipse
+eclipse anular total
 total eclipse
-total eclipse
+eclipse total
 eclipse
 eclipse
 full moon
-full moon
+lua cheia
 moonglow
-moonglow
+luar
 Harsh Sunlight
-Harsh Sunlight
+luz solar intensa
 burning spikes
-burning spikes
+espinhos flamejantes
 severely burning
-severely burning
+queimando severamente
 severely burned
-severely burned
+severamente queimado
 severely burns
-severely burns
+queima severamente
 severe burn
-severe burn
+queimadura severa
 burning
-burning
+queimando
 burned
-burned
+queimado
 Light That Burns the Sky
 Light That Burns the Sky
 burns
-burns
+queima
 burn
-burn
+queimadura
 frozen spikes
-frozen spikes
+espinhos congelados
 severely frostbiting
-severely frostbiting
+severamente resfriando
 severely frostbitten
-severely frostbitten
+severamente com frio
 severely frostbites
-severely frostbites
+resfria severamente
 severe frostbite
-severe frostbite
+frio severo
 frostbiting
-frostbiting
+com frio
 frostbitten
-frostbitten
+com frio
 frostbites
-frostbites
+com frio
 frostbite
-frostbite
+frio
 severely numbing
-severely numbing
+severamente imobilizando
 severely numbed
-severely numbed
+severamente imobilizado
 severely numbs
-severely numbs
+imobiliza severamente
 severe numb
-severe numb
+imobilização severa
 numbing
-numbing
+imobilizando
 numbed
-numbed
+imobilizado
 numbs
-numbs
+imobiliza
 numb
-numb
+imobilização
 poison spikes
-poison spikes
+espinhos venenosos
 poisoning
-poisoning
+envenenando
 poisoned
-poisoned
+envenenar
 poisons
-poisons
+envenena
 leeching
-leeching
+parasitando
 leeched
-leeched
+parasitado
 leeches
-leeches
+parasita
 leech
-leech
+parasitismo
 dizzying
-dizzying
+atordoando
 dizzied
-dizzied
+atordoado
 dizzies
-dizzies
+atordoa
 dizzy
-dizzy
+atordoamento
 waterlogging
-waterlogging
+ensopando
 waterlogged
-waterlogged
+ensopado
 waterlogs
-waterlogs
+ensopa
 waterlog
-waterlog
+ensopamento
 asleep
-asleep
+dormir
 sleep
-sleep
+sono
 drowsy
-drowsy
+sonolento
 cursing
-cursing
+amaldiçoando
 cursed
-cursed
+amaldiçoado
 curse
-curse
+amaldiçoar
 blind
-blind
+cegado
 blinds
-blinds
+cega
 blindness
-blindness
+cegueira
 fracturing
-fracturing
+fraturando
 fractured
-fractured
+fraturado
 fracture
-fracture
+fratura
 jinxing
-jinxing
+mau presságio
 jinxed
-jinxed
+mau presságio
 jinx
-jinx
+mau presságio
 disabled
-disabled
+anulado
 disables
-disables
+anula
 disable
-disable
+anulação
 tormented
-tormented
+atormentado
 torment
-torment
+tormento
 maximizes
-maximizes
+maximiza
 maximize
-maximize
+maximizar
 minimized
-minimized
+minimizado
 minimizes
-minimizes
+minimiza
 minimize
-minimize
+minimizar
 minimizing
-minimizing
+minimizando
 aqua ring
-aqua ring
+anel d'água
 recoil
-recoil
+colateral
 flinching
-flinching
+hesitar
 flinched
-flinched
+hesitou
 flinch
-flinch
+hesitação
 random added effects
-random added effects
+efeitos adicionais aleatórios
 random added effect
-random added effect
+efeito adicional aleatório
 trapping
-trapping
+prendendo
 trapped
-trapped
+preso
 traps
-traps
+prende
 trap
-trap
+prendem
 gravity
-gravity
+gravidade
 puzzle room
-puzzle room
+sala críptica
 odd room
-odd room
+sala anômala
 polarized room
-polarized room
+sala polarizada
 insight room
-insight room
+sala epifânica
 emotion room
-emotion room
+sala emotiva
 willful room
-willful room
+sala resoluta
 rooms
-rooms
+salas
 room
-room
+sala
 tailwind
-tailwind
+vento de cauda
 weather
-weather
+clima
 random critical hits
-random critical hits
+acertos críticos aleatórios
 random critical hit
-random critical hit
+chance de acerto crítico
 critical hit chance
-critical hit chance
+chances de acerto crítico
 critical hits
-critical hits
+acertos críticos
 critical hit
-critical hit
+acerto crítico
 redirected
-redirected
+redirecionados
 light screen
-light screen
+tela de luz
 screens
-screens
+telas
 screen
-screen
+tela
 reflect
-reflect
+refletir
 sanctuary
-sanctuary
+santuário
 invulnerable
-invulnerable
+invulnerável
 clothing
-clothing
+vestimentas
 stockpiles
-stockpiles
+estoca
 stockpile
-stockpile
+estocagem
 hazards
-hazards
+armadilhas
 hazard
-hazard
+armadilha
 offensive
-offensive
+ofensivos
 defensive
-defensive
+defensivos
 coins
-coins
+moedas
 spread
-spread
+em área
 multi-hits
-multi-hits
+multiacerta
 multi-hit
-multi-hit
+multiacerto
 rampaging
-rampaging
+furioso
 rampages
-rampages
+em fúria
 rampage
-rampage
+fúria
 charging
-charging
+carregando
 charges
-charges
+carrega
 charge
-charge
+carregar
 exhausted
-exhausted
+exausto
 exhausting
-exhausting
+exaustivo
 energized
-energized
+energizado
 energize
-energize
+energizar
 substitutes
-substitutes
+substitutos
 substitute
-substitute
+substituto
 binding
-binding
+constringindo
 binds
-binds
+constringe
 bind
-bind
+constringem
 hidden
-hidden
+oculto
 foretelling
-foretelling
+predição
 foretells
-foretells
+prediz
 foretell
-foretell
+predizem
 foretold
-foretold
+predito
 barred
-barred
+inibido
 bar
-bar
+inibição
 mental
-mental
+mentais
 shrinks
-shrinks
+encolhedor
 shrinking
-shrinking
+encolhendo
 sugar rush
-sugar rush
+ímpeto açucarado
 self-destructing
-self-destructing
+autodestruir
 revives
-revives
+revive
 judgment
-judgment
+julgamento
 mega punch
-mega punch
+mega soco
 breach
-breach
+emergir
 nuzzle
-nuzzle
+chamego
 parting shot
-parting shot
+última ameaça
 covet
-covet
+cobiça
 wish
-wish
+desejo
 power split
-power split
+divisão poderosa
 pain split
-pain split
+divisão de dor
 dragon dance
-dragon dance
+dança do dragão
 lightning dance
-lightning dance
+dança do trovão
 rapid spin
-rapid spin
+giro rápido
 aromatherapy
-aromatherapy
+aromaterapia
 fling
-fling
+lança-item
 Frost Spikes
-Frost Spikes
+Espinhos Congelados
 Flame Spikes
-Flame Spikes
+Espinhos Flamejantes
 poison
-poison
+envenenamento
 Poison Spikes
-Poison Spikes
+Espinhos Venenosos
 Spikes
-Spikes
+Espinhos
 Rest
-Rest
+Descansar
 Gust
-Gust
+Ventania
 Snore
-Snore
+Ronco
 twice
-twice
+duas vezes
 doubles
-doubles
+dobra
 double
-double
+dobro
 doubled
-doubled
+dobrado
 doubling
-doubling
+dobrando
 tripled
-tripled
+triplicando
 three times
-three times
+três vezes
 four times
-four times
+quatro vezes
 five times
-five times
+cinco vezes
 half
-half
+metade
 one third
-one third
+um terço
 two thirds
-two thirds
+dois terços
 one quarter
-one quarter
+um quarto
 three quarters
-three quarters
+três quartos
 one fifth
-one fifth
+um quinto
 1/4th
-1/4th
+1/4
 1/5th
-1/5th
+1/5
 1/6th
-1/6th
+1/6
 1/8th
-1/8th
+1/8
 1/10th
-1/10th
+1/10
 1/12th
-1/12th
+1/12
 1/16th
-1/16th
+1/16
 1/20th
-1/20th
+1/20
 all stats
-all stats
+todos os atrib
 all its stats
-all its stats
+todos os seus atrib
 biting
-biting
+mordida
 bite
-bite
+mordida
 punching
-punching
+soco
 punch
-punch
+soco
 kicking
-kicking
+chute
 kick
-kick
+chute
 slice
-slice
+corte
 dancing
-dancing
+dançando
 dance
-dance
+dança
 sound-based
-sound-based
+de som
 sound
-sound
+som
 wind-based
-wind-based
+de vento
 wind
-wind
+vento
 light-based
-light-based
+de luz
 light
-light
+luz
 pulse
-pulse
+pulso
 Eleig Boating Dock
-Eleig Boating Dock
+Pier Eleig
 Eventide Isle
 Eventide Isle
 No starting position was set in the map editor.
@@ -65312,6 +65312,10 @@ But it failed, since there are no valid choices in {1}!
 {1} stretched out its arms to guard {2}!
 Trade for Origin Ore
 Trade for Origin Ore
+But it failed, since {1} can't be numbed!
+But it failed, since {1} can't be numbed!
+But it failed, since {1} can't be leeched!
+But it failed, since {1} can't be leeched!
 [27]
 0
 Animated
@@ -65427,7 +65431,7 @@ Your team members take 15% less move damage if they're using a status move this 
 Os membros da sua equipe levam 15% menos dano de ataques se eles estiverem usando um Movimento de Status nesse turno.
 13
 Your team has 30% increased Sp. Def. Foes can't lower your team's Sp. Def.
-Sua equipe tem 30% a mais de Def. Esp. Inimigos não podem diminuir a Def. Esp. da sua equipe.
+Sua equipe tem 30% a mais de Def Esp. Inimigos não podem diminuir a Def Esp. da sua equipe.
 14
 Your team members' berries heal them for 50% more (multiplicative) and their gem-boosted attacks deal 25% more damage (multiplicative).
 Os membros da sua equipe se curam 50% a mais com Frutas e seus ataques reforçados por Jóias dão 25% a mais de dano (multiplicativo).
@@ -67642,7 +67646,7 @@ Odd Room
 Polarized Room
 Polarized Room
 Insight Room
-Insight Room
+Sala Epifânica
 Emotion Room
 Emotion Room
 Willful Room
@@ -67746,11 +67750,11 @@ Spikes
 Spikes Removed
 Spikes Removed
 Poison Spikes
-Poison Spikes
+Espinhos Venenosos
 Flame Spikes
-Flame Spikes
+Espinhos Flamejantes
 Frost Spikes
-Frost Spikes
+Espinhos Congelados
 Stealth Rock
 Stealth Rock
 Feather Ward
