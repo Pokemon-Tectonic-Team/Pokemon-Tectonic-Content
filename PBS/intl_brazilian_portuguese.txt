@@ -33956,8 +33956,6 @@ Gravity
 Gravity
 Mud Shot
 Mud Shot
-Precipice Blades
-Precipice Blades
 Sandsear Storm
 Sandsear Storm
 Scorching Sands
@@ -34222,8 +34220,6 @@ Life Dew
 Life Dew
 Liquidation
 Liquidation
-Origin Pulse
-Origin Pulse
 Razor Shell
 Razor Shell
 Scald
@@ -34496,8 +34492,6 @@ Confide
 Confide
 Crunch
 Crunch
-Darkest Lariat
-Darkest Lariat
 Dark Pulse
 Dark Pulse
 Fake Tears
@@ -35428,6 +35422,8 @@ Tide Pull
 Tide Pull
 Torrent Scythe
 Torrent Scythe
+Tsunami
+Tsunami
 Wakeful Tide
 Wakeful Tide
 Waterlog
@@ -35896,6 +35892,8 @@ Lunatic Pulse
 Lunatic Pulse
 Lurk
 Lurk
+Malicious Moonsault
+Malicious Moonsault
 Mass Destruction
 Mass Destruction
 Midnight Hunt
@@ -36577,8 +36575,6 @@ Gravity is intensified for five turns, grounding all Pokémon, doubling weight, 
 Gravity is intensified for five turns, grounding all Pokémon, doubling weight, and doubling all move Accuracy.
 The user attacks by shooting a beam of mud at the target. It also lowers the target's Speed by two steps.
 The user attacks by shooting a beam of mud at the target. It also lowers the target's Speed by two steps.
-The user attacks its foes by manifesting the power of the land in fearsome blades of stone.
-The user attacks its foes by manifesting the power of the land in fearsome blades of stone.
 The user wraps foes in fierce winds and searingly hot sand. This has a 30% chance to burn.
 The user wraps foes in fierce winds and searingly hot sand. This has a 30% chance to burn.
 Throws scorching sand at the target to attack. This has a 10% chance to burn.
@@ -36837,8 +36833,6 @@ The user scatters mysterious water around and heals itself and allies by 25% of 
 The user scatters mysterious water around and heals itself and allies by 25% of their max HP.
 Slams into the target using an aquatic blast with a 20% chance to lower Defense.
 Slams into the target using an aquatic blast with a 20% chance to lower Defense.
-The user attacks opposing Pokémon with a pulse of water which glows a deep and brilliant blue.
-The user attacks opposing Pokémon with a pulse of water which glows a deep and brilliant blue.
 The user cuts the foe with sharp shells. This has a 50% chance to lower Defense.
 The user cuts the foe with sharp shells. This has a 50% chance to lower Defense.
 The user shoots boiling hot water at its target. This has a 30% chance to burn.
@@ -37101,8 +37095,6 @@ The user tells the target a secret, lowering its Sp. Atk by three steps. This mo
 The user tells the target a secret, lowering its Sp. Atk by three steps. This move goes before most other moves.
 The user crunches up the target with sharp fangs. This has a 20% chance to lower Defense.
 The user crunches up the target with sharp fangs. This has a 20% chance to lower Defense.
-The user swings both arms and hits the target. Ignores the target's stat step changes.
-The user swings both arms and hits the target. Ignores the target's stat step changes.
 The user releases an aura imbued with dark thoughts. This has a 40% chance to flinch the target.
 The user releases an aura imbued with dark thoughts. This has a 40% chance to flinch the target.
 The user feigns crying to worry the target, lowering its Sp. Def by four steps.
@@ -38023,6 +38015,8 @@ The user wields tidal power to grab at the target. This has a 10% chance to wate
 The user wields tidal power to grab at the target. This has a 10% chance to waterlog.
 The user uses a jet of water like a sword and attacks by slashing. Can random critical hit.
 The user uses a jet of water like a sword and attacks by slashing. Can random critical hit.
+The user foretells a devastating flood. Two turns later, a towering tsunami crashes down on all near opponents.
+The user foretells a devastating flood. Two turns later, a towering tsunami crashes down on all near opponents.
 The user wakes to unleash devastating tides. Can only be used while asleep, and wakes the user up.
 The user wakes to unleash devastating tides. Can only be used while asleep, and wakes the user up.
 The target is doused with water in order to waterlog it.
@@ -38481,6 +38475,8 @@ The target is struck by a pulse of insane thoughts. During moonglow, the target 
 The target is struck by a pulse of insane thoughts. During moonglow, the target also hits itself in confusion.
 The user hides stealthily, charging and becoming hidden, then strikes on the second turn.
 The user hides stealthily, charging and becoming hidden, then strikes on the second turn.
+The user strengthens its body and crashes into the target with full force. Can't miss and skips protections. Only one use per battle.
+The user strengthens its body and crashes into the target with full force. Can't miss and skips protections. Only one use per battle.
 The user emits a wave of anxious feelings which overwhelms all nearby Pokémon, taking 50% recoil.
 The user emits a wave of anxious feelings which overwhelms all nearby Pokémon, taking 50% recoil.
 Summons moonglow for eight turns and raises the user's Attack by two steps.
@@ -41831,6 +41827,8 @@ Afrotection
 Afrotection
 Afterimage
 Afterimage
+Aftershock
+Aftershock
 Aggravate
 Aggravate
 All-Consuming
@@ -42059,8 +42057,6 @@ Dominating
 Dominating
 Domineering
 Domineering
-Double Check
-Double Check
 Dragon's Blood
 Dragon's Blood
 Dragon Slayer
@@ -42701,6 +42697,8 @@ Resolute
 Resolute
 Resonant
 Resonant
+Ring Work
+Ring Work
 Roaring Flame
 Roaring Flame
 Roast
@@ -43041,6 +43039,8 @@ Warping Effect
 Warping Effect
 Waterfall Conditioning
 Waterfall Conditioning
+Wave Bringer
+Wave Bringer
 Weathered
 Weathered
 Well Rounded
@@ -43388,6 +43388,8 @@ Protects this Pokémon from recoil damage. This Pokémon doesn't trigger items, 
 Protects this Pokémon from recoil damage. This Pokémon doesn't trigger items, abilities, or effects of targets it hits.
 This Pokémon slips past all types of Spikes hazards. Deals 50% more damage to targets that switched in this turn.
 This Pokémon slips past all types of Spikes hazards. Deals 50% more damage to targets that switched in this turn.
+This Pokemon's Ground-type attacks are repeated at the end of the turn at half power.
+This Pokemon's Ground-type attacks are repeated at the end of the turn at half power.
 HP-fraction-based damage effects deal 35% more damage to opponents.
 HP-fraction-based damage effects deal 35% more damage to opponents.
 When another Pokémon faints, this Pokémon consumes their item, ability, and stat steps.
@@ -43616,8 +43618,6 @@ Raises this Pokémon's Attack and Defense after knocking out any Pokémon.
 Raises this Pokémon's Attack and Defense after knocking out any Pokémon.
 This Pokémon takes 50% less move damage when HP is full. Can't be dizzied.
 This Pokémon takes 50% less move damage when HP is full. Can't be dizzied.
-This Pokémon deals 50% more damage to targets who have already taken damage this turn.
-This Pokémon deals 50% more damage to targets who have already taken damage this turn.
 Reduces the damage of each hit against this Pokémon by an amount equal to its level.
 Reduces the damage of each hit against this Pokémon by an amount equal to its level.
 This Pokémon is immune to Dragon-type moves. Deals double damage to Dragon-types.
@@ -43776,8 +43776,8 @@ This Pokémon is immune to Fire-type and Ice-type moves.
 This Pokémon is immune to Fire-type and Ice-type moves.
 Doubles this Pokémon's Attack during the turn of a Full Moon.
 Doubles this Pokémon's Attack during the turn of a Full Moon.
-This Pokémon's random added effects of wind-based moves are +50% more likely to occur.
-This Pokémon's random added effects of wind-based moves are +50% more likely to occur.
+This Pokémon's random added effects of wind-based attacks are +50% more likely to occur.
+This Pokémon's random added effects of wind-based attacks are +50% more likely to occur.
 Boosts the power of this Pokémon's wind-based moves by 50%.
 Boosts the power of this Pokémon's wind-based moves by 50%.
 After this Pokémon knocks out any Pokémon, summons rainstorm for four turns.
@@ -43792,8 +43792,8 @@ Foes that become frostbitten are severely so. This Pokémon's Flying-type moves 
 Foes that become frostbitten are severely so. This Pokémon's Flying-type moves have a 30% chance to severely frostbite.
 This Pokémon is immune to Fire-type moves and raises Defense and Sp. Def instead.
 This Pokémon is immune to Fire-type moves and raises Defense and Sp. Def instead.
-This Pokémon's random added effects of bite attacks are +50% more likely to occur.
-This Pokémon's random added effects of bite attacks are +50% more likely to occur.
+This Pokémon's random added effects of biting attacks are +50% more likely to occur.
+This Pokémon's random added effects of biting attacks are +50% more likely to occur.
 This Pokémon's draining moves deal 30% more damage. Can overheal when draining.
 This Pokémon's draining moves deal 30% more damage. Can overheal when draining.
 This Pokémon's Speed is doubled while using wind-based moves.
@@ -44254,6 +44254,8 @@ This Pokémon is immune to Dark-type and Bug-type moves.
 This Pokémon is immune to Dark-type and Bug-type moves.
 This Pokémon's spread moves hitting multiple targets deal 50% more damage.
 This Pokémon's spread moves hitting multiple targets deal 50% more damage.
+In Rooms, each of this Pokémon's hits is followed by an extra hit at 25% power.
+In Rooms, each of this Pokémon's hits is followed by an extra hit at 25% power.
 This Pokémon's special moves have a 30% chance to burn targets.
 This Pokémon's special moves have a 30% chance to burn targets.
 When this Pokémon eats a Berry, it raises its Attack and Sp. Atk by two steps.
@@ -44592,6 +44594,8 @@ Double this Pokémon's Sp. Def in eclipse.
 Double this Pokémon's Sp. Def in eclipse.
 Boosts this Pokémon's Speed by 50% in rainstorm. Can't miss during rainstorm.
 Boosts this Pokémon's Speed by 50% in rainstorm. Can't miss during rainstorm.
+Upon entry, this Pokémon uses Tsunami.
+Upon entry, this Pokémon uses Tsunami.
 This Pokémon is immune to weather downsides, and takes 20% less damage from attacks during weather.
 This Pokémon is immune to weather downsides, and takes 20% less damage from attacks during weather.
 Boosts the power of all tagged moves of this Pokémon by 20%.
@@ -65348,6 +65352,12 @@ But it failed, since {1} can't be numbed!
 But it failed, since {1} can't be numbed!
 But it failed, since {1} can't be leeched!
 But it failed, since {1} can't be leeched!
+Tsunami
+Tsunami
+{1} senses a great wave approaching!
+{1} senses a great wave approaching!
+Devastating waves are forming around {1}!
+Devastating waves are forming around {1}!
 [27]
 0
 Animated
@@ -67201,6 +67211,12 @@ FrigidReflection
 FrigidReflection
 GutPunch
 GutPunch
+Aftershock Move ID
+Aftershock Move ID
+Aftershock Used
+Aftershock Used
+Aftershock Target
+Aftershock Target
 Spray and Pray
 Spray and Pray
 Curled Up
