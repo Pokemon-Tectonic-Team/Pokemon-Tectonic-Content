@@ -1231,7 +1231,7 @@ class PokeBattle_PartyMemberEffectMove < PokeBattle_Move
         @battle.pbParty(user.index).each do |pkmn|
             return false if legalChoice(pkmn)
         end
-        @battle.pbDisplay(_INTL("But it failed, since there are no valid choices in your party!")) if show_message
+        @battle.pbDisplay(_INTL("But it failed, since there are no valid choices in {1}!", user.pbTeam(true))) if show_message
         return true
     end
 
@@ -1454,6 +1454,8 @@ class PokeBattle_ForetoldMove < PokeBattle_Move
             @battle.pbDisplay(_INTL("{1} knows when {2}'s time will run out!", user.pbThis, target.pbThis(true)))
         when :LOOMINGWINTER
             @battle.pbDisplay(_INTL("{1} feels a chill on the air... winter is coming!", user.pbThis))
+        when :TSUNAMI
+            @battle.pbDisplay(_INTL("{1} senses a great wave approaching!", user.pbThis))
         else # Default, for Future Sight
             @battle.pbDisplay(_INTL("{1} foresaw an attack!", user.pbThis))
         end
@@ -1571,6 +1573,14 @@ class PokeBattle_TypeSuperMove < PokeBattle_Move
         return effectiveness if Effectiveness.ineffective?(effectiveness)
         return Effectiveness::SUPER_EFFECTIVE if defType == @typeHated
         return effectiveness
+    end
+end
+
+# Each subclass must have an initialization method that defines the @typeHated variable
+class PokeBattle_50PercentBonusDamageAgainstTypeMove < PokeBattle_Move
+    def pbBaseDamage(baseDmg, _user, target)
+        baseDmg *= 1.5 if target.pbHasType?(@typeHated)
+        return baseDmg
     end
 end
 

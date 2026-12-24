@@ -134,6 +134,7 @@ Pokemon = TRAPINCH,13
 #-------------------------------
 [BATTLEGIRL,Eliza]
 Pokemon = MAKUHITA,15
+    Moves = FAKEOUT,SCUFFLE,BREACH,TACKLE
     AbilityIndex = 0 # Thick Fat
 Pokemon = SCRAGGY,15
     Moves = SMASH,SCHEME,QUICKATTACK,PILFER
@@ -4516,7 +4517,7 @@ Pokemon = MEGANIUM,44
     AbilityIndex = 0 # Scale Veil
     Item = CADOBERRY
 Pokemon = INCINEROAR,45
-    Moves = FAKEOUT,BLAZEKICK,DARKESTLARIAT,FLAMESPIKES
+    Moves = FAKEOUT,BLAZEKICK,THROATCHOP,FLAMESPIKES
     AbilityIndex = 0 # Intimidate
     Item = SITRUSBERRY
 Pokemon = WORNET,45
@@ -5047,8 +5048,8 @@ Pokemon = MACHAMP,55
     AbilityIndex = 0 # Feel the Burn
     Item = RAWSTBERRY
 Pokemon = STUNFISK,55
-    Moves = MUDSLIDE,CALMMIND,RECOVER,RAPIDHERTZ
-    AbilityIndex = 0 # Double Check
+    Moves = MUDSLIDE,CALMMIND,RECOVER,THUNDERCAGE
+    AbilityIndex = 0 # Pure Energy
 Pokemon = TEAMUJIN,55
     Moves = BODYSLAM,CRUNCH,POWERUPPUNCH,INFERNOIMPACT
     AbilityIndex = 0 # Parental Bond
@@ -6689,7 +6690,7 @@ Pokemon = AEGISLASH,70
 [LEADER_Eko,Eko,2]
 Flags = NoPerfect
 Pokemon = INCINEROAR,70
-    Moves = DARKESTLARIAT,FLAMESPIKES,PARTINGSHOT,FLAREBLITZ
+    Moves = KNOCKOFF,FLAMESPIKES,PARTINGSHOT,FLAREBLITZ
     AbilityIndex = 0 # Intimidate
     Item = SITRUSBERRY
     # HP, Attack, Defense, Speed, Sp. Atk, Sp. Def
@@ -6877,7 +6878,7 @@ Pokemon = DURANT,70
     # HP, Attack, Defense, Speed, Sp. Atk, Sp. Def
     EV = 10,20,0,20,20,0
 Pokemon = CLAYDOL,70
-    Moves = LEYLINEBURST,CALMMIND,DEADEND,REST
+    Moves = LEYLINEBURST,CALMMIND,SHADOWBALL,REST
     AbilityIndex = 1 # Warding
     # HP, Attack, Defense, Speed, Sp. Atk, Sp. Def
     EV = 20,20,0,0,20,10
@@ -6912,7 +6913,7 @@ Pokemon = HOUNDOMINUS,70
     # HP, Attack, Defense, Speed, Sp. Atk, Sp. Def
     EV = 0,20,0,20,20,10
 Pokemon = PHIONE,70
-    Moves = RECOVER,UTURN,MOONBLAST,LIQUIDATION
+    Moves = RECOVER,UTURN,MOONBLAST,BUBBLEBLASTER
     AbilityIndex = 1 # Overflowing Heart
     Item = LEFTOVERS
     # HP, Attack, Defense, Speed, Sp. Atk, Sp. Def
@@ -9321,7 +9322,7 @@ Pokemon = BASCULEGION,70
 [WILDPARTY_KOKO,of Conflict]
 Flags = NoPerfect
 Pokemon = INCINEROAR,70
-    Moves = DARKESTLARIAT,FLAREBLITZ,FAKEOUT,PARTINGSHOT
+    Moves = KNOCKOFF,FLAREBLITZ,FAKEOUT,PARTINGSHOT
     AbilityIndex = 0 # Intimidate
     Item = SITRUSBERRY
 Pokemon = AGOLEM,70
@@ -10798,8 +10799,8 @@ Pokemon = YVELTAL,70
     # HP, Attack, Defense, Speed, Sp. Atk, Sp. Def
     EV = 10,20,0,0,20,20
 Pokemon = GROUDON,70
-    Moves = PRECIPICEBLADES,FIREBLAST,STONEEDGE,SOLARBEAM
-    AbilityIndex = 0 # Desolate Land
+    Moves = EARTHQUAKE,HEATCRASH,STONEEDGE,FLUXFIST
+    AbilityIndex = 1 # Aftershock
     Item = REDORB
     # HP, Attack, Defense, Speed, Sp. Atk, Sp. Def
     EV = 10,20,20,0,20,0

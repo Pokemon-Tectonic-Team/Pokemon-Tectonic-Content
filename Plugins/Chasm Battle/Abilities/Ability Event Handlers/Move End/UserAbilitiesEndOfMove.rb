@@ -421,6 +421,17 @@ BattleHandlers::UserAbilityEndOfMove.add(:HORDETACTICS,
   }
 )
 
+BattleHandlers::UserAbilityEndOfMove.add(:AFTERSHOCK,
+  proc { |_ability, user, targets, move, _battle, _switchedBattlers, _aiCheck|
+      next if user.dummy
+      next if user.effectActive?(:AftershockUsedFlag)
+      next unless move.damagingMove?
+      next unless move.calcTypes.include?(:GROUND)
+      user.effects[:AftershockMoveId] = move.id
+      user.effects[:AftershockTarget] = targets[0].index
+  }
+)
+
 BattleHandlers::UserAbilityEndOfMove.add(:COREPROVENANCE,
   proc { |ability, user, _targets, move, battle, _switchedBattlers|
       next if move.damagingMove?
@@ -597,17 +608,6 @@ BattleHandlers::UserAbilityEndOfMove.add(:VANDAL,
       end
       targets.each do |b|
           move.knockOffItems(user, b, ability: ability, validItemProc: clothingItemProc)
-      end
-  }
-)
-
-BattleHandlers::UserAbilityEndOfMove.add(:STUPEFYING,
-  proc { |_ability, user, targets, move, _battle, _switchedBattlers|
-      next if user.dummy
-      next unless move.damagingMove?
-      targets.each do |target|
-          next unless target.knockedBelowHalf?
-          target.applyDizzy(user) if target.canDizzy?(user, true)
       end
   }
 )
@@ -1053,5 +1053,16 @@ BattleHandlers::UserAbilityEndOfMove.add(:ETERNALWINTER,
       battle.pbShowAbilitySplash(user, ability)
       battle.extendWeather(numFainted * 2)
       battle.pbHideAbilitySplash(user)
+  }
+)
+
+BattleHandlers::UserAbilityEndOfMove.add(:STUPEFYING,
+  proc { |_ability, user, targets, move, _battle, _switchedBattlers|
+      next if user.dummy
+      next unless move.damagingMove?
+      targets.each do |target|
+          next unless target.knockedBelowHalf?
+          target.applyDizzy(user) if target.canDizzy?(user, true)
+      end
   }
 )
