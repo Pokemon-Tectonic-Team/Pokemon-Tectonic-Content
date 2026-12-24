@@ -34728,8 +34728,12 @@ Aura Storm
 Tempestade De Aura
 Bar
 Inibir
+Battle Bellow
+Battle Bellow
 Bear Hug
 Abraço De Urso
+Berserker Scream
+Berserker Scream
 Breakdance
 Breakdance
 Built Different
@@ -34758,6 +34762,12 @@ Front Kick
 Front Kick
 Nerve Block
 Nerve Block
+Overawe
+Overawe
+Rapid Ki Combo
+Rapid Ki Combo
+Ray of Rage
+Ray of Rage
 Righteous Kick
 Righteous Kick
 Scuffle
@@ -34768,12 +34778,18 @@ Sleepwalk Strike
 Sleepwalk Strike
 Smash
 Smash
+Smiting Light
+Smiting Light
 Stand Together
 Stand Together
 Threefold Volley
 Threefold Volley
 Valor Bolt
 Valor Bolt
+War Cry
+War Cry
+Warrior Dance
+Warrior Dance
 Whip Trance
 Whip Trance
 Whirlwind Kick
@@ -37313,8 +37329,12 @@ This Pokémon charges up for a turn, then releases a powerful beam of aura. This
 Este Pokémon carrega no primeiro turno, e então libera um poderoso feixe de aura. Dá mais dano quanto menos PV o usuário possuir.
 The target is barred by rules which prevent it from using off-type moves for three more turns.
 Por mais três turnos, o alvo é inibido por regras que o previnem de usar movimentos que não sejam de seu próprio tipo.
+Anticipating battle, the user lets out an ear-piercing scream. This deals 50% more damage on the user's first turn out.
+Anticipating battle, the user lets out an ear-piercing scream. This deals 50% more damage on the user's first turn out.
 The user hugs the target intensely, trapping and binding it for three turns.
 O usuário abraça o alvo intensamente, prendendo-o e constringindo-o por três turnos.
+Overcome with lust for battle, the user splits the air with a strong roar. This deals double damage on the user's first turn out.
+Overcome with lust for battle, the user splits the air with a strong roar. This deals double damage on the user's first turn out.
 The user improvises a dance, raising its two weakest stats by three steps.
 O usuário improvisa uma dança, aumentando seus dois atributos mais fracos em três níveis.
 The user flexes its rocky skin, raising its Attack and Defense by two steps and gaining the Rock-type.
@@ -37343,6 +37363,12 @@ The user strikes the target with a basic frontal kicking technique.
 The user strikes the target with a basic frontal kicking technique.
 The user strikes the target's pressure points with precise punches, numbing it.
 The user strikes the target's pressure points with precise punches, numbing it.
+Attacks the target and overwhelms its confidence. Lowers the target's Attack by two steps.
+Attacks the target and overwhelms its confidence. Lowers the target's Attack by two steps.
+The user looses a barrage of energy blasts that multi-hit two to five times.
+The user looses a barrage of energy blasts that multi-hit two to five times.
+The user unleashes its anger in a beam of crimson light. It becomes taunted for the next three turns, and loses 10% of its total HP.
+The user unleashes its anger in a beam of crimson light. It becomes taunted for the next three turns, and loses 10% of its total HP.
 A kick that can also eliminate trapping and hazards afflicting your side. Also raises user's Speed.
 A kick that can also eliminate trapping and hazards afflicting your side. Also raises user's Speed.
 The user grabs the target, slamming both of them into the ground. The user takes 20% recoil.
@@ -37353,12 +37379,18 @@ The user mimics Kung Fu techniques while sleeping. This move can only be used wh
 The user mimics Kung Fu techniques while sleeping. This move can only be used while asleep.
 The user attacks with a strong punch. This has a 20% chance to lower Defense.
 The user attacks with a strong punch. This has a 20% chance to lower Defense.
+The user shoots a ray of light to bring justice to evil. Deals 50% more damage versus Dark-types.
+The user shoots a ray of light to bring justice to evil. Deals 50% more damage versus Dark-types.
 The user holds fast with its teammates, raise its Defense by three steps, and its allies' by one.
 The user holds fast with its teammates, raise its Defense by three steps, and its allies' by one.
 The user shoots three arrows made of Aura with extreme precision. Can random critical hit.
 The user shoots three arrows made of Aura with extreme precision. Can random critical hit.
 The user manifests a bolt of pure courage. This has a 20% chance of raising the user's Sp. Atk.
 The user manifests a bolt of pure courage. This has a 20% chance of raising the user's Sp. Atk.
+The user lets out a shrill war cry, causing pain to the target.
+The user lets out a shrill war cry, causing pain to the target.
+The user shocks the opposing side with an intense war dance. This lowers their Attack and Sp. Atk.
+The user shocks the opposing side with an intense war dance. This lowers their Attack and Sp. Atk.
 The user relentlessly rampages with its whip-like hands for two turns. Each hit will always be a critical hit.
 The user relentlessly rampages with its whip-like hands for two turns. Each hit will always be a critical hit.
 The user kicks while rotating at high speed, dashing across the battlefield to deal damage to all nearby battlers.
@@ -43074,8 +43106,8 @@ Possesses two Abilities: Unnerve and Grim Neigh.
 Possesses two Abilities: Unnerve and Grim Neigh.
 Possesses two Abilities: Unnerve and Chilling Neigh.
 Possesses two Abilities: Unnerve and Chilling Neigh.
-Reduces a sleeping foe's HP by 1/8th at the end of a round.
-Reduces a sleeping foe's HP by 1/8th at the end of a round.
+Reduces a sleeping foe's HP by 1/8th at the end of each turn.
+Reduces a sleeping foe's HP by 1/8th at the end of each turn.
 Powers up ally Pokémon's special moves by 30%.
 Powers up ally Pokémon's special moves by 30%.
 Raises this Pokémon's Attack and Sp. Atk by two steps if an attack lowers its HP below half.
@@ -43394,8 +43426,8 @@ Attacks this Pokémon uses that don't share a type with it are boosted by 50%. I
 Attacks this Pokémon uses that don't share a type with it are boosted by 50%. It can't use attacks of its own types.
 At the start of every 5th turn, it forcibly switches into battle. When it does, raises its highest stat by two steps.
 At the start of every 5th turn, it forcibly switches into battle. When it does, raises its highest stat by two steps.
-At the end of every turn, this Pokémon's stats shift position (Attack-> Defense -> Sp. Atk -> Sp. Def -> Speed -> Attack...)
-At the end of every turn, this Pokémon's stats shift position (Attack-> Defense -> Sp. Atk -> Sp. Def -> Speed -> Attack...)
+At the end of each turn, this Pokémon's stats shift position (Attack-> Defense -> Sp. Atk -> Sp. Def -> Speed -> Attack...)
+At the end of each turn, this Pokémon's stats shift position (Attack-> Defense -> Sp. Atk -> Sp. Def -> Speed -> Attack...)
 Healing on this Pokémon is reversed.
 Healing on this Pokémon is reversed.
 Boosts Sp. Def by 20%. When this Pokémon takes its second special hit from the same attacker, they become waterlogged.
@@ -43688,8 +43720,8 @@ This Pokémon heals 1/16th HP every turn. Protected from being numbed or waterlo
 This Pokémon heals 1/16th HP every turn. Protected from being numbed or waterlogged.
 Heals 1/8th HP in sunshine, 1/4th when hit by Fire-type moves. Loses 1/8th in rainstorm, Water-type moves do 25% more.
 Heals 1/8th HP in sunshine, 1/4th when hit by Fire-type moves. Loses 1/8th in rainstorm, Water-type moves do 25% more.
-At the end of every turn, each Pokémon takes 1/8th HP damage. This is treated as Fire-type.
-At the end of every turn, each Pokémon takes 1/8th HP damage. This is treated as Fire-type.
+At the end of each turn, each Pokémon takes 1/8th HP damage. This is treated as Fire-type.
+At the end of each turn, each Pokémon takes 1/8th HP damage. This is treated as Fire-type.
 This Pokémon is immune to Fire-type moves and raises Attack and Sp. Atk instead.
 This Pokémon is immune to Fire-type moves and raises Attack and Sp. Atk instead.
 Boosts the power of this Pokémon's priority moves by 30%.
@@ -43706,8 +43738,8 @@ Doubles this Pokémon's Attack, but becomes dizzy after attacking.
 Doubles this Pokémon's Attack, but becomes dizzy after attacking.
 Upon entry, summons a Cruel Cocoon on this Pokémon's side for six turns.
 Upon entry, summons a Cruel Cocoon on this Pokémon's side for six turns.
-This Pokémon hits an opponent with Gust when switched out.
-This Pokémon hits an opponent with Gust when switched out.
+This Pokémon hits the closest opponent with Gust when switched out.
+This Pokémon hits the closest opponent with Gust when switched out.
 This Pokémon is immune to Bug-type moves and raises Attack and Sp. Atk instead.
 This Pokémon is immune to Bug-type moves and raises Attack and Sp. Atk instead.
 Upon entry, summons a Misdirecting Fog on this Pokémon's side for six turns.
@@ -43886,8 +43918,8 @@ Summons sunshine for four turns when hit by an attack.
 Summons sunshine for four turns when hit by an attack.
 This Pokémon deals 30% more move damage, but is continually Tormented.
 This Pokémon deals 30% more move damage, but is continually Tormented.
-This Pokémon hits an opponent with Covet when switched out.
-This Pokémon hits an opponent with Covet when switched out.
+This Pokémon hits the closest opponent with Covet when switched out.
+This Pokémon hits the closest opponent with Covet when switched out.
 Upon entry, creates an Insight Room for four turns, giving everyone a fifth move.
 Upon entry, creates an Insight Room for four turns, giving everyone a fifth move.
 This Pokémon's special moves have a 30% chance to poison targets.
@@ -43926,8 +43958,8 @@ After this Pokémon is hit with a super- or hyper-effective move, the attacker t
 After this Pokémon is hit with a super- or hyper-effective move, the attacker takes 33% of the damage dealt as recoil.
 Boosts the power of this Pokémon's punching moves by 50%.
 Boosts the power of this Pokémon's punching moves by 50%.
-At end of turn, this Pokémon regenerates its previously-used berry.
-At end of turn, this Pokémon regenerates its previously-used berry.
+At the end of each turn, this Pokémon regenerates its previously-used berry.
+At the end of each turn, this Pokémon regenerates its previously-used berry.
 This Pokémon cannot take damage or be switched out. Hears Perish Song upon entry, ensuring its demise.
 This Pokémon cannot take damage or be switched out. Hears Perish Song upon entry, ensuring its demise.
 On the first turn, this Pokémon's special attacks trap the target and damage it for three turns.
@@ -43972,8 +44004,8 @@ Boosts this Pokémon's Attack by 30% in moonglow.
 Boosts this Pokémon's Attack by 30% in moonglow.
 This Pokémon draws in moves from foes with non-volatile status conditions.
 This Pokémon draws in moves from foes with non-volatile status conditions.
-At end of turn, this Pokémon heals 1/12th HP if holding a clothing item.
-At end of turn, this Pokémon heals 1/12th HP if holding a clothing item.
+At the end of each turn, this Pokémon heals 1/12th HP if it's holding a clothing item.
+At the end of each turn, this Pokémon heals 1/12th HP if it's holding a clothing item.
 This Pokémon's Speed is doubled while using sound-based moves.
 This Pokémon's Speed is doubled while using sound-based moves.
 Pokémon that swap in for this have their Attack and Sp. Atk raised.
@@ -44066,8 +44098,8 @@ On the first turn, this Pokémon's attacks cause the target to flinch.
 On the first turn, this Pokémon's attacks cause the target to flinch.
 Prevents this Pokémon's stat steps from being lowered (except when self-inflicted). It's weight is doubled.
 Prevents this Pokémon's stat steps from being lowered (except when self-inflicted). It's weight is doubled.
-This Pokémon's stat steps are inverted at the end of every turn.
-This Pokémon's stat steps are inverted at the end of every turn.
+This Pokémon's stat steps are inverted at the end of each turn.
+This Pokémon's stat steps are inverted at the end of each turn.
 This Pokémon is also Fairy-type.
 This Pokémon is also Fairy-type.
 Raises this Pokémon's Attack and Speed after knocking out any Pokémon.
@@ -44320,8 +44352,8 @@ Doubles this Pokémon's critical hit chance. Restores HP for half the damage it 
 Doubles this Pokémon's critical hit chance. Restores HP for half the damage it does with critical hits.
 This Pokémon takes 30% less move damage from all tagged moves.
 This Pokémon takes 30% less move damage from all tagged moves.
-At the end of each round, lowers other waterlogged Pokémon's Attack and Sp. Atk by two steps.
-At the end of each round, lowers other waterlogged Pokémon's Attack and Sp. Atk by two steps.
+At the end of each turn, lowers other waterlogged Pokémon's Attack and Sp. Atk by two steps.
+At the end of each turn, lowers other waterlogged Pokémon's Attack and Sp. Atk by two steps.
 On the first turn, this Pokémon's attacks leech the target.
 On the first turn, this Pokémon's attacks leech the target.
 After this Pokémon uses a sound move, lowers one of each foe's Attack or Sp. Atk, whichever is higher.
@@ -44380,8 +44412,8 @@ Sets a Light Screen for four turns upon entry.
 Sets a Light Screen for four turns upon entry.
 During eclipse, this Pokémon's moves can't miss and always activate their random effects.
 During eclipse, this Pokémon's moves can't miss and always activate their random effects.
-This Pokémon's clice moves always crit. However, their damage is dealt at the end of the round.
-This Pokémon's clice moves always crit. However, their damage is dealt at the end of the round.
+This Pokémon's slice moves always crit. However, their damage is dealt at the end of the turn.
+This Pokémon's slice moves always crit. However, their damage is dealt at the end of the turn.
 This Pokémon takes 50% less damage from Water-type moves. Raises Speed by four steps when hit by one.
 This Pokémon takes 50% less damage from Water-type moves. Raises Speed by four steps when hit by one.
 Gains two steps of Attack and Speed if it didn’t deal attack damage this turn. When it does, reset its positive stat changes.
@@ -44422,8 +44454,8 @@ This Pokémon's Ice-type moves deal 50% more damage.
 This Pokémon's Ice-type moves deal 50% more damage.
 Boosts Sp. Def by 20%. When this Pokémon takes its second special hit from the same attacker, they become frostbitten.
 Boosts Sp. Def by 20%. When this Pokémon takes its second special hit from the same attacker, they become frostbitten.
-This Pokémon uses Rapid Spin if an attack lowers its HP below half.
-This Pokémon uses Rapid Spin if an attack lowers its HP below half.
+If an attack lowers this Pokémon's HP below half, hits back instantly with Rapid Spin.
+If an attack lowers this Pokémon's HP below half, hits back instantly with Rapid Spin.
 If an attack lowers this Pokémon's HP below half, the attacker enters a sugar rush for four turns.
 If an attack lowers this Pokémon's HP below half, the attacker enters a sugar rush for four turns.
 After this Pokémon knocks out any Pokémon, summons sunshine for four turns.
@@ -44456,8 +44488,8 @@ When hit, the attacker's Speed is lowered, and this Pokémon's next attack again
 When hit, the attacker's Speed is lowered, and this Pokémon's next attack against them is boosted by 30%.
 Every three turns this Pokémon gets to move twice.
 Every three turns this Pokémon gets to move twice.
-At the end of each round, lowers other numbed Pokémon's Defense and Sp. Def by two steps.
-At the end of each round, lowers other numbed Pokémon's Defense and Sp. Def by two steps.
+At the end of each turn, lowers other numbed Pokémon's Defense and Sp. Def by two steps.
+At the end of each turn, lowers other numbed Pokémon's Defense and Sp. Def by two steps.
 After this Pokémon knocks out any Pokémon, summons eclipse for four turns.
 After this Pokémon knocks out any Pokémon, summons eclipse for four turns.
 Boosts this Pokémon's move damage by 20% if there is a weather. Immune to weather downsides.
@@ -44568,8 +44600,8 @@ This Pokémon takes 50% less damage from not-very-effective or barely-effective 
 This Pokémon takes 50% less damage from not-very-effective or barely-effective attacks.
 This Pokémon draws in moves from foes with 100 base power or more. Takes 15% less move damage.
 This Pokémon draws in moves from foes with 100 base power or more. Takes 15% less move damage.
-This Pokémon uses Power Split upon entry or when hit by a move.
-This Pokémon uses Power Split upon entry or when hit by a move.
+This Pokémon uses Power Split upon entry against the closest foe or when hit by a move.
+This Pokémon uses Power Split upon entry against the closest foe or when hit by a move.
 Upon entry, summons a Primal Forest on this Pokémon's side for six turns.
 Upon entry, summons a Primal Forest on this Pokémon's side for six turns.
 Upon entry, creates a Willful Room for four turns, reducing all hits by 30 damage.
