@@ -3273,6 +3273,8 @@ There's a PokeCenter down there, but its been taken over by some punks.
 There's a PokeCenter down there, but its been taken over by some punks.
 They probably wouldn't let a 'suit' like me use it...
 They probably wouldn't let a 'suit' like me use it...
+The berry plant is growing.
+樹果還在生長中。
 Not right now.
 稍等一下
 Ready.
@@ -33954,8 +33956,6 @@ Gravity
 重力
 Mud Shot
 泥巴射擊
-Precipice Blades
-斷崖之劍
 Sandsear Storm
 熱沙風暴
 Scorching Sands
@@ -34220,8 +34220,6 @@ Life Dew
 生命水滴
 Liquidation
 水流裂破
-Origin Pulse
-根源脈衝
 Razor Shell
 貝殼刃
 Scald
@@ -34494,8 +34492,6 @@ Confide
 密語
 Crunch
 咬碎
-Darkest Lariat
-DD金勾臂
 Dark Pulse
 惡之脈衝
 Fake Tears
@@ -34726,8 +34722,12 @@ Aura Storm
 Aura Storm
 Bar
 妨礙
+Battle Bellow
+Battle Bellow
 Bear Hug
 熊抱
+Berserker Scream
+Berserker Scream
 Breakdance
 霹靂舞
 Built Different
@@ -34756,6 +34756,12 @@ Front Kick
 正踢
 Nerve Block
 神經阻斷
+Overawe
+Overawe
+Rapid Ki Combo
+Rapid Ki Combo
+Ray of Rage
+Ray of Rage
 Righteous Kick
 正義踢
 Scuffle
@@ -34766,12 +34772,18 @@ Sleepwalk Strike
 Sleepwalk Strike
 Smash
 粉碎
+Smiting Light
+Smiting Light
 Stand Together
 團結一致
 Threefold Volley
 三重排彈
 Valor Bolt
 勇氣螺旋
+War Cry
+War Cry
+Warrior Dance
+Warrior Dance
 Whip Trance
 鞭舞狂攻
 Whirlwind Kick
@@ -35410,6 +35422,8 @@ Tide Pull
 潮汐牽引
 Torrent Scythe
 洪流之鐮
+Tsunami
+Tsunami
 Wakeful Tide
 Wakeful Tide
 Waterlog
@@ -35878,6 +35892,8 @@ Lunatic Pulse
 Lunatic Pulse
 Lurk
 Lurk
+Malicious Moonsault
+Malicious Moonsault
 Mass Destruction
 大破滅
 Midnight Hunt
@@ -36257,8 +36273,8 @@ The user dances to compel the target to mimic it, making the target's Ability th
 用神奇的節奏跳舞。使對手模仿自己的動作，從而將特性變成一樣。
 The user explodes to inflict damage on those around it. The user faints upon using this move.
 引發大爆炸，攻擊自己周圍所有的精靈。使用後自己會陷入瀕死。
-The user rushes the target at blinding speed. This attack always goes before any other move.
-The user rushes the target at blinding speed. This attack always goes before any other move.
+The user rushes the target at blinding speed. This attack strikes before most other moves.
+The user rushes the target at blinding speed. This attack strikes before most other moves.
 Doubles its power if the user has a non-volatile status condition. Ignores damage reduction from burn or frostbite.
 Doubles its power if the user has a non-volatile status condition. Ignores damage reduction from burn or frostbite.
 An attack that hits first and makes the target flinch. It only works the first turn the user is in battle.
@@ -36441,7 +36457,7 @@ The target is attacked with a sharp chop. Can random critical hit.
 用銳利的手刀劈向對手進行攻擊。容易擊中要害。
 The user attacks the target's legs swiftly, lowering the target's Speed by two steps.
 以敏捷的動作瞄準對手的腳進行攻擊。大幅度減小對手的速度。
-The user throws a punch at blinding speed. It is certain to strike first.
+The user throws a punch at blinding speed. This attack strikes before most other moves.
 以迅雷不及掩耳之勢出拳。必定能夠先制攻擊。
 The user protects itself and allies from damaging moves. It only works the first turn the user is in battle.
 將掀起來的榻榻米當作盾牌，防住自己和同伴免受技能傷害。只有進入戰鬥的第一個回合可用。
@@ -36467,7 +36483,7 @@ The user attacks the target with great power. This lowers the user's Attack and 
 使用者以強大的力量攻擊目標。這會使使用者的物攻和物防減小2級。
 The user kicks the target with lightning-like movement. It lowers the target's Defense by two steps.
 以雷電般的動作戲耍對手的同時使出腳踢。可大幅度減小對手的防禦。
-The user whirls its fists to send a wave of pure vacuum at the target. This move always goes first.
+The user whirls its fists to send a wave of pure vacuum at the target. This attack strikes before most other moves.
 揮動拳頭，掀起真空波。必定能夠先制攻擊。
 The user nimbly strikes the foe. Doubles in damage if the user has no item when the move starts.
 輕巧地攻擊對手。自己沒有攜帶物品時，會給予較大的傷害。
@@ -36559,8 +36575,6 @@ Gravity is intensified for five turns, grounding all Pokémon, doubling weight, 
 Gravity is intensified for five turns, grounding all Pokémon, doubling weight, and doubling all move Accuracy.
 The user attacks by shooting a beam of mud at the target. It also lowers the target's Speed by two steps.
 The user attacks by shooting a beam of mud at the target. It also lowers the target's Speed by two steps.
-The user attacks its foes by manifesting the power of the land in fearsome blades of stone.
-將大地的力量變化為利刃攻擊對手。
 The user wraps foes in fierce winds and searingly hot sand. This has a 30% chance to burn.
 使用狂風和灼熱的沙子包裹對手，30%概率使對手燒傷。
 Throws scorching sand at the target to attack. This has a 10% chance to burn.
@@ -36613,11 +36627,11 @@ The user bites the target. If the target is holding a Berry, the user eats it an
 咬住進行攻擊。當對手攜帶樹果時，可以食用並獲得其效果。
 The user vibrates its wings to make a damaging sound wave. This has a 20% chance to lower Sp. Def.
 使用者振動翅膀發出破壞性的聲波。有20%的概率減小對手的特防。
-The user calls its underlings to shield it, raising its Defense and Sp. Def by two steps. Always goes first.
+The user calls its underlings to shield it, raising its Defense and Sp. Def by two steps. This move goes before most other moves.
 使用者召喚其手下進行掩護，增加物防和特防2級。總是先手。
 When the user knocks out a target with this move, this raises the user's Attack by five steps.
 When the user knocks out a target with this move, this raises the user's Attack by five steps.
-Only works on the first turn the user is in battle. This move always goes first.
+Only works on the first turn the user is in battle. This attack strikes before most other moves.
 威力很高的技能，但只有在出場戰鬥時，立刻使出才能成功。
 The user calls out its underlings to heal it. The user heals itself by 60% of its max HP.
 The user calls out its underlings to heal it. The user heals itself by 60% of its max HP.
@@ -36687,7 +36701,7 @@ The user disappears, charging and becoming hidden, then strikes on the second tu
 The user disappears, charging and becoming hidden, then strikes on the second turn. It hits even if the foe protects itself.
 The user throws a punch from the shadows. Lands without fail.
 The user throws a punch from the shadows. Lands without fail.
-The user extends its shadow and attacks the target from behind. This move always goes first.
+The user extends its shadow and attacks the target from behind. This attack strikes before most other moves.
 伸長影子，從對手的背後進行攻擊。必定能夠先制攻擊。
 The user moves into the target's shadow, steals the target's stat boosts, and then attacks.
 The user moves into the target's shadow, steals the target's stat boosts, and then attacks.
@@ -36703,7 +36717,7 @@ The user becomes a gigantic shield and slams into the target.
 變身為巨大的盾，撞擊對手。
 The user becomes a gigantic sword and cuts the target.
 變身為巨大的劍，揮斬對手。
-The user strikes the target with tough punches as fast as bullets. This move always goes first.
+The user strikes the target with tough punches as fast as bullets. This attack strikes before most other moves.
 向對手使出如子彈般快速而堅硬的拳頭。必定能夠先制攻擊。
 The user foretells doom. Two turns later, the targeted spot is hit with a concentrated beam of light.
 The user foretells doom. Two turns later, the targeted spot is hit with a concentrated beam of light.
@@ -36819,8 +36833,6 @@ The user scatters mysterious water around and heals itself and allies by 25% of 
 The user scatters mysterious water around and heals itself and allies by 25% of their max HP.
 Slams into the target using an aquatic blast with a 20% chance to lower Defense.
 用水之力量撞向對手進行攻擊。20%概率減小對手的防禦。
-The user attacks opposing Pokémon with a pulse of water which glows a deep and brilliant blue.
-The user attacks opposing Pokémon with a pulse of water which glows a deep and brilliant blue.
 The user cuts the foe with sharp shells. This has a 50% chance to lower Defense.
 用銳利的貝殼切斬對手進行攻擊。50%概率減小對手的防禦。
 The user shoots boiling hot water at its target. This has a 30% chance to burn.
@@ -36843,7 +36855,7 @@ The target is blasted with a forceful shot of water. Can random critical hit.
 目標被強力水柱擊中。可能隨機命中要害。
 A column of water hits the target. When used with its Fire equivalent, it creates a Rainbow for four turns.
 A column of water hits the target. When used with its Fire equivalent, it creates a Rainbow for four turns.
-The user multi-hits the target two to five times with throwing stars. This move always goes first.
+The user multi-hits the target two to five times with throwing stars. This attack strikes before most other moves.
 使用者用飛鏢連續攻擊目標2-5次。這個技能總是先手。
 The user spouts water to damage the foe. Weakens in damage as the user loses HP. Weakest at half HP.
 掀起潮水進行攻擊。自己的HP越少，技能的威力越小，半血後傷害不再減小。
@@ -37027,7 +37039,7 @@ The user bites with cold-infused fangs. This has a 20% chance to frostbite and a
 The user bites with cold-infused fangs. This has a 20% chance to frostbite and a 20% chance to lower Defense by two steps.
 The target is punched with an icy fist. This has a 10% chance to frostbite.
 用充滿寒氣的拳頭攻擊對手。10%概率讓對手陷入冰凍狀態。
-The user flash freezes chunks of ice and hurls them at the target. This move always goes first.
+The user flash freezes chunks of ice and hurls them at the target. This attack strikes before most other moves.
 瞬間製作冰塊，快速地扔向對手。必定能夠先制攻擊。
 The user launches sharp icicles at the target. It multi-hits two to five times.
 使用者向目標發射銳利的冰柱。它會連續攻擊2-5次。
@@ -37079,12 +37091,10 @@ The user swings its body around violently to inflict damage on everything in its
 用自己的身體狂舞揮打，給周圍全體造成傷害。
 The user slashes its shell blade, leaving a hazard layer of Spikes under the target if none have already been placed.
 使用者揮動其殼刃，如果目標下方還沒有菱，則會留下一層菱。
-The user tells the target a secret, lowering its Sp. Atk by three steps. Always goes first.
+The user tells the target a secret, lowering its Sp. Atk by three steps. This move goes before most other moves.
 和對手進行密語，使其失去集中力，從而減小對手的特攻3級，且必定先手發動。
 The user crunches up the target with sharp fangs. This has a 20% chance to lower Defense.
 用利牙咬碎對手進行攻擊。20%概率減小對手的物防。
-The user swings both arms and hits the target. Ignores the target's stat step changes.
-在不受到對手能力變化影響的情況下給予對手傷害。
 The user releases an aura imbued with dark thoughts. This has a 40% chance to flinch the target.
 從體內發出充滿惡意的恐怖氣場。40%概率使對手畏縮。
 The user feigns crying to worry the target, lowering its Sp. Def by four steps.
@@ -37149,8 +37159,8 @@ The user strikes with a fierce blow of Dark Mastery. It always results in a crit
 將惡之流派修煉至大成的猛烈一擊。必定會擊中要害。
 The user raises the Defense and Sp. Def of an ally Pokémon by two steps using a mysterious aroma.
 The user raises the Defense and Sp. Def of an ally Pokémon by two steps using a mysterious aroma.
-The user stares with its baby-doll eyes, which lowers the target's Attack by three steps. Always goes first.
-The user stares with its baby-doll eyes, which lowers the target's Attack by three steps. Always goes first.
+The user stares with its baby-doll eyes, which lowers the target's Attack by three steps. This move goes before most other moves.
+The user stares with its baby-doll eyes, which lowers the target's Attack by three steps. This move goes before most other moves.
 The user gazes charmingly at the target. The target's Attack is lowered by four steps.
 撅起小嘴，在對手面前裝可愛。減小對手的攻擊4級。
 The user protects itself and its allies from status moves with a mysterious power.
@@ -37277,7 +37287,7 @@ A blessed screen protects the user's side from critical hits for five turns, red
 A blessed screen protects the user's side from critical hits for five turns, reducing move damage taken by 25%, or 20% in multi battles.
 The user strikes while inviting the power of seasons. The user changes form to the next season.
 一邊進行攻擊，一邊召喚季節的力量，並改變自身的形態。
-The user shouts with force at the target. This move always hits first.
+The user shouts with force at the target. This attack strikes before most other moves.
 朝對手大聲喊叫，必定能夠先制攻擊。
 The user charges, then puts the target to sleep on the next turn.
 The user charges, then puts the target to sleep on the next turn.
@@ -37311,8 +37321,12 @@ This Pokémon charges up for a turn, then releases a powerful beam of aura. This
 This Pokémon charges up for a turn, then releases a powerful beam of aura. This does more damage the less HP the user has.
 The target is barred by rules which prevent it from using off-type moves for three more turns.
 制定規則，使對方在三個回合內無法使用非本屬性的技能。
+Anticipating battle, the user lets out an ear-piercing scream. This deals 50% more damage on the user's first turn out.
+Anticipating battle, the user lets out an ear-piercing scream. This deals 50% more damage on the user's first turn out.
 The user hugs the target intensely, trapping and binding it for three turns.
 The user hugs the target intensely, trapping and binding it for three turns.
+Overcome with lust for battle, the user splits the air with a strong roar. This deals double damage on the user's first turn out.
+Overcome with lust for battle, the user splits the air with a strong roar. This deals double damage on the user's first turn out.
 The user improvises a dance, raising its two weakest stats by three steps.
 使用者即興跳舞，增加自身最弱的兩項能力3級。
 The user flexes its rocky skin, raising its Attack and Defense by two steps and gaining the Rock-type.
@@ -37341,6 +37355,12 @@ The user strikes the target with a basic frontal kicking technique.
 使用者用基本的正面踢擊技巧攻擊目標。
 The user strikes the target's pressure points with precise punches, numbing it.
 The user strikes the target's pressure points with precise punches, numbing it.
+Attacks the target and overwhelms its confidence. Lowers the target's Attack by two steps.
+Attacks the target and overwhelms its confidence. Lowers the target's Attack by two steps.
+The user looses a barrage of energy blasts that multi-hit two to five times.
+The user looses a barrage of energy blasts that multi-hit two to five times.
+The user unleashes its anger in a beam of crimson light. It becomes taunted for the next three turns, and loses 10% of its total HP.
+The user unleashes its anger in a beam of crimson light. It becomes taunted for the next three turns, and loses 10% of its total HP.
 A kick that can also eliminate trapping and hazards afflicting your side. Also raises user's Speed.
 一種踢擊，可以消除對己方的束縛類效果和陷阱類效果，同時速度增加1級。
 The user grabs the target, slamming both of them into the ground. The user takes 20% recoil.
@@ -37351,12 +37371,18 @@ The user mimics Kung Fu techniques while sleeping. This move can only be used wh
 The user mimics Kung Fu techniques while sleeping. This move can only be used while asleep.
 The user attacks with a strong punch. This has a 20% chance to lower Defense.
 能夠粉碎岩石的拳頭攻擊對手。20%的概率減小對手的防禦。
+The user shoots a ray of light to bring justice to evil. Deals 50% more damage versus Dark-types.
+The user shoots a ray of light to bring justice to evil. Deals 50% more damage versus Dark-types.
 The user holds fast with its teammates, raise its Defense by three steps, and its allies' by one.
 使用者與隊友緊密配合，自身的物防增加3級，其隊友的物防增加1級。
 The user shoots three arrows made of Aura with extreme precision. Can random critical hit.
 以極高的精度射出三支氣場製成的箭。容易擊中要害。
 The user manifests a bolt of pure courage. This has a 20% chance of raising the user's Sp. Atk.
 The user manifests a bolt of pure courage. This has a 20% chance of raising the user's Sp. Atk.
+The user lets out a shrill war cry, causing pain to the target.
+The user lets out a shrill war cry, causing pain to the target.
+The user shocks the opposing side with an intense war dance. This lowers their Attack and Sp. Atk.
+The user shocks the opposing side with an intense war dance. This lowers their Attack and Sp. Atk.
 The user relentlessly rampages with its whip-like hands for two turns. Each hit will always be a critical hit.
 使用者用鞭子一樣的手無情地連續2回合進行狂暴攻擊。每次攻擊必定命中要害。
 The user kicks while rotating at high speed, dashing across the battlefield to deal damage to all nearby battlers.
@@ -37371,7 +37397,7 @@ The user fires a stormy gust at the target. This also raises the user's Sp. Atk 
 向對手釋放出一陣狂風，大幅度增加自己的特攻。
 The user whips up a cold north wind to attack the target. This has a 30% chance to frostbite.
 The user whips up a cold north wind to attack the target. This has a 30% chance to frostbite.
-An apple falls from high up to strike the foe. Always goes first. Deals double damage in intense Gravity.
+An apple falls from high up to strike the foe. This attack strikes before most other moves. Deals double damage in intense Gravity.
 蘋果從高處落下砸擊對手，必定先手行動，且在重力更大時造成雙倍傷害。
 The user propels a gale-force wind at the target. This has a 10% chance to frostbite.
 向對手釋放寒風，10%概率讓對手陷入凍傷狀態。
@@ -37401,8 +37427,8 @@ The user falls from up high, crushing the target beneath. This move does 30% mor
 The user falls from up high, crushing the target beneath. This move does 30% more damage if the user is asleep.
 The user quickly jumps high up, then falls onto the target. This has a 10% chance to numb.
 The user quickly jumps high up, then falls onto the target. This has a 10% chance to numb.
-The user quickly increases the air pressure to damage the target. This attack always goes before any other move.
-The user quickly increases the air pressure to damage the target. This attack always goes before any other move.
+The user quickly increases the air pressure to damage the target. This attack strikes before most other moves.
+The user quickly increases the air pressure to damage the target. This attack strikes before most other moves.
 Clears hazards on the opponent's side of the field, moves hazards on the user's side to the opponent's, then forces the targets to switch.
 Clears hazards on the opponent's side of the field, moves hazards on the user's side to the opponent's, then forces the targets to switch.
 Attacks all near foes while clearing weather. This move fails in the absence of a weather.
@@ -37449,8 +37475,8 @@ The user stabs the opponent with a toxin-infused limb. This has a 10% chance to 
 注入毒素的肢體刺向對手。10%概率讓對手陷入中毒狀態。
 This poisons the target. If the target is already poisoned, the poison worsens and its Speed is lowered.
 This poisons the target. If the target is already poisoned, the poison worsens and its Speed is lowered.
-The user shoots the target with a dart made of toxins. This move always goes first.
-The user shoots the target with a dart made of toxins. This move always goes first.
+The user shoots the target with a dart made of toxins. This attack strikes before most other moves.
+The user shoots the target with a dart made of toxins. This attack strikes before most other moves.
 The user lays a hazard layer of poison spikes on the foe's side. One layer hurts switched in foes, two layers poisons.
 使用者在對手一側放置一層毒菱。一層會使替換進入的對手受傷，兩層會使對手中毒。
 The user jabs the target with its stinger while retreating. This poisons the target and switches the user out.
@@ -37555,8 +37581,8 @@ The user calls up spikes of diamond. Can random critical hit.
 召喚出鑽石尖刺。容易擊中要害。
 The user weakens the target's bones, making it fracture. It deals 33% less damage.
 使用者削弱目標的骨骼，使其破碎。它們造成的傷害減小33%。
-Attacks by blasting rocks and debris at the target. This move always goes first in sandstorm.
-Attacks by blasting rocks and debris at the target. This move always goes first in sandstorm.
+Attacks by blasting rocks and debris at the target. In sandstorm, this attack strikes before most other moves.
+Attacks by blasting rocks and debris at the target. In sandstorm, this attack strikes before most other moves.
 The user bites down on the target’s held item, destroying it. Destroyed Berries and Herbs are consumed.
 The user bites down on the target’s held item, destroying it. Destroyed Berries and Herbs are consumed.
 The user rushes into the target with its stony body. The user also takes 25% recoil.
@@ -37617,7 +37643,7 @@ The user injects the target with an extremely painful bio-chemical. This has a 1
 使用者向目標註入一種極其痛苦的生化物質。有10%的概率使對手中毒。
 The user makes the target have an allergic reaction. This lowers its Speed by three steps.
 The user makes the target have an allergic reaction. This lowers its Speed by three steps.
-The user shoots out a quick flash of bioluminescence to damage the target. This move always goes first.
+The user shoots out a quick flash of bioluminescence to damage the target. This attack strikes before most other moves.
 使用者快速發射生物熒光攻擊目標。必定能夠先制攻擊。
 An army of insects, working as one, strike at the target from below. Super effective versus Ground-types.
 An army of insects, working as one, strike at the target from below. Super effective versus Ground-types.
@@ -37765,8 +37791,8 @@ The user slashes with gusto, inspiring its allies to follow up by using Slash on
 猛力揮砍，同時激勵同伴對其使用劈開。
 The user uses gunpowder to rocket at its foe. This has a 30% chance to raise its Speed.
 點燃火藥後衝向對手。30%概率增加自己的速度。
-A reckless maneuver that forces the user to switch out if it misses. Always goes first.
-A reckless maneuver that forces the user to switch out if it misses. Always goes first.
+A reckless maneuver that forces the user to switch out if it misses. This attack strikes before most other moves.
+A reckless maneuver that forces the user to switch out if it misses. This attack strikes before most other moves.
 Inflicts physical or special damage, whichever deals more. Then, raises Attack or Sp. Atk, whichever wasn't used.
 是造成物理還是特殊傷害，以傷害更高者為準，然後增加未使用的物攻或特攻1級。
 Conductive materials ensnare the target, trapping and binding it for three turns.
@@ -37841,8 +37867,8 @@ Welds heavy steel onto the target, giving it the Steel type and lowering its Spe
 Welds heavy steel onto the target, giving it the Steel type and lowering its Speed by four steps.
 Charges by summoning sunshine for five turns, then overwhelms the foe with fiery light on the second turn.
 Charges by summoning sunshine for five turns, then overwhelms the foe with fiery light on the second turn.
-The user rushes the target at blazing-fast speed. This attack always goes before any other move.
-The user rushes the target at blazing-fast speed. This attack always goes before any other move.
+The user rushes the target at blazing-fast speed. This attack strikes before most other moves.
+The user rushes the target at blazing-fast speed. This attack strikes before most other moves.
 The user attacks by sending a wave of hot air towards the target. This has a 30% chance to burn.
 The user attacks by sending a wave of hot air towards the target. This has a 30% chance to burn.
 Guaranteed to critical hit if the target has stat step changes. The target is cleansed, reseting its stat changes.
@@ -37871,7 +37897,7 @@ The user dances with great heat. Pokémon hit by this are cured of frostbite. De
 The user dances with great heat. Pokémon hit by this are cured of frostbite. Deals 50% less damage to allies.
 The user pauses to plan its ranged attacks. This raises its Sp. Atk, Sp. Def, and Accuracy by two steps.
 The user pauses to plan its ranged attacks. This raises its Sp. Atk, Sp. Def, and Accuracy by two steps.
-The user shoots the target with a small bolt of fire. This move always goes first.
+The user shoots the target with a small bolt of fire. This attack strikes before most other moves.
 使用小火苗射擊目標，必定能夠先制攻擊。
 The user sets the target on fire, inflicting a burn.
 點燃對手，造成燒傷狀態。
@@ -37989,6 +38015,8 @@ The user wields tidal power to grab at the target. This has a 10% chance to wate
 使用者運用潮汐之力抓住目標。有10%的概率使目標浸水。
 The user uses a jet of water like a sword and attacks by slashing. Can random critical hit.
 利用水流的力量形成劍刃形狀向對手發起攻擊，容易擊中要害。
+The user foretells a devastating flood. Two turns later, a towering tsunami crashes down on all near opponents.
+The user foretells a devastating flood. Two turns later, a towering tsunami crashes down on all near opponents.
 The user wakes to unleash devastating tides. Can only be used while asleep, and wakes the user up.
 The user wakes to unleash devastating tides. Can only be used while asleep, and wakes the user up.
 The target is doused with water in order to waterlog it.
@@ -38063,7 +38091,7 @@ A parasitic seed leeches the target and lowers both its Attack and Sp. Atk.
 A parasitic seed leeches the target and lowers both its Attack and Sp. Atk.
 The user and the target each share their highest stat step with the other.
 與目標分享雙方的最高能力變化等級。
-Attacks by gliding on the ground. This move always goes first in sunshine.
+Attacks by gliding on the ground. In sunshine, this attack strikes before most other moves.
 通過在地面滑行進行攻擊。在陽光下必定能夠先制攻擊。
 The user calms itself and its teammates, raise its Sp. Def by three steps, and its allies' by one.
 使用者安撫自己和隊友，自身的特防增加3級，其隊友的特防增加1級。
@@ -38081,7 +38109,7 @@ The user assists an ally's next move, boosting its power by 50% and letting it m
 協助同伴進行行動，增加其50%的威力，並使其立即進行行動。
 A flare of electricity creates a bright light, damaging all nearby battlers.
 A flare of electricity creates a bright light, damaging all nearby battlers.
-For the rest of the round, the target's healing is reversed. Always goes first.
+For the rest of the round, the target's healing is reversed. This attack strikes before most other moves.
 在本回合剩餘時間內，會逆轉對手受到的治療效果，總是先手出擊。
 The user and the target pit their energy against one another. The damage is based on the target's Sp. Atk rather than its Sp. Def.
 使用者和目標互相較量。傷害取決於目標的特攻而非特防。
@@ -38171,7 +38199,7 @@ The user slows the target's mind with a psychically infused blow. This has a 30%
 將自身的精神力注入對方的大腦中，並模擬冰凍過程，30%概率使其凍傷。
 Splits off a section of the target's psyche. This disables its last used move for five turns.
 分裂目標的心靈，使其最後使用的技能在5回合內無法使用。
-Astral energy explodes around the target. This move always goes first. The user also takes 50% recoil.
+Astral energy explodes around the target. This attack strikes before most other moves. The user also takes 50% recoil.
 對手周圍爆發出星體能量。必定能夠先制攻擊。但會受到50%的反傷。
 By sacrificing half its max HP, the user makes the target fall asleep.
 使用者犧牲自身一半的最大HP，使目標陷入睡眠。
@@ -38191,7 +38219,7 @@ The user swings its pendulum to cure a statused target, but make it fall into a 
 The user swings its pendulum to cure a statused target, but make it fall into a deep sleep.
 The user dizzies the target, then welcomes in eclipse for eight turns.
 使用者使目標混亂，然後召喚8回合的日食。
-The user encourages the target to attack right after the user. Always goes first.
+The user encourages the target to attack right after the user. This attack strikes before most other moves.
 鼓勵對手在其之後立即發起攻擊，必定能夠先制攻擊。
 The user conjures a giant fist to crush the target, trapping and binding it for three turns.
 召喚出巨大的拳頭來碾壓對手，將其束縛並在接下來的三個回合內受到傷害。
@@ -38257,7 +38285,7 @@ The user imparts knowledge on its ally Pokémon, raising its Sp. Atk and Sp. Def
 向同伴傳遞知識，大幅度增加目標的特攻和特防。
 The user chills all near foes so severely that their Speed becomes zero.
 The user chills all near foes so severely that their Speed becomes zero.
-An aurora borealis flashes brightly at the target, lowering its Attack. Always goes first.
+An aurora borealis flashes brightly at the target, lowering its Attack. This attack strikes before most other moves.
 利用極光的閃爍減小對方的攻擊，必定先一步出手。
 The user lowers the target's body temperature, afflicting it with frostbite.
 減小對手的體溫，使其陷入凍傷。
@@ -38357,7 +38385,7 @@ Sends hindering waves of energy forward, lowering hit foes' Evasion by four step
 Sends hindering waves of energy forward, lowering hit foes' Evasion by four steps.
 Doubles target ally's Attack and Speed. However, if the user faints, so too does that ally.
 讓同伴的攻擊和速度翻倍。但是如果自己倒下，那麼同伴也會倒下。
-The user inspires a sudden dread in the target, damaging it. This move always goes first.
+The user inspires a sudden dread in the target, damaging it. This attack strikes before most other moves.
 使對方突然感到恐懼，並造成傷害，必定能夠先制攻擊。
 The user launches four Dreepies, which spread out equally to hit near foes. But, they avoid targets they can't hit.
 The user launches four Dreepies, which spread out equally to hit near foes. But, they avoid targets they can't hit.
@@ -38385,8 +38413,8 @@ The user whips up a tornado to tear at the target. This has a 40% chance to flin
 使用者捲起一陣旋風撕扯目標。有40%的概率使目標畏縮。
 The user lets out a thunderous noise while sleeping. This move can only be used while asleep.
 The user lets out a thunderous noise while sleeping. This move can only be used while asleep.
-The user shoots a ray of mythical, faster-than-light particles. This attack always goes before any other move.
-The user shoots a ray of mythical, faster-than-light particles. This attack always goes before any other move.
+The user shoots a ray of mythical, faster-than-light particles. This attack strikes before most other moves.
+The user shoots a ray of mythical, faster-than-light particles. This attack strikes before most other moves.
 The user charges up insane amounts of energy the first turn, then transforms on the second turn.
 使用者在第1回合聚集大量能量，然後在第2回合進行變身。
 The user strikes with a simultaneous three-beam attack. This has a 20% chance each to numb, burn, or frostbite.
@@ -38447,6 +38475,8 @@ The target is struck by a pulse of insane thoughts. During moonglow, the target 
 The target is struck by a pulse of insane thoughts. During moonglow, the target also hits itself in confusion.
 The user hides stealthily, charging and becoming hidden, then strikes on the second turn.
 The user hides stealthily, charging and becoming hidden, then strikes on the second turn.
+The user strengthens its body and crashes into the target with full force. Can't miss and skips protections. Only one use per battle.
+The user strengthens its body and crashes into the target with full force. Can't miss and skips protections. Only one use per battle.
 The user emits a wave of anxious feelings which overwhelms all nearby Pokémon, taking 50% recoil.
 散發出一股焦慮的情緒波動，影響所有的精靈，並承受50%的反作用傷害。
 Summons moonglow for eight turns and raises the user's Attack by two steps.
@@ -38527,7 +38557,7 @@ The target is punished by a barrage of fae wind. This has a 30% chance of jinxin
 The target is punished by a barrage of fae wind. This has a 30% chance of jinxing it.
 The user draws the Crystal Caliburn, which empowers light and slice moves by 50% and transforms the holder into Royal form.
 The user draws the Crystal Caliburn, which empowers light and slice moves by 50% and transforms the holder into Royal form.
-The user flashes colorful light to damage the target. This move always goes first.
+The user flashes colorful light to damage the target. This attack strikes before most other moves.
 使用閃爍的七彩光芒攻擊對手，必定能夠先制攻擊。
 The user chucks a party favor which explodes in the target's face.
 扔出派對小禮物，使其在對方臉上爆炸。
@@ -38541,7 +38571,7 @@ The user hopes for bad luck, jinxing the target. Attacks against it crit and pie
 使用者祈求厄運，使目標陷入不幸。對目標的攻擊會命中要害並穿透保護。
 The user wields an exaggerated power to strike the target. This lowers the user's Attack by four steps.
 施展極其強大的力量打擊對手。而自己的攻擊會減小4級。
-The target is taunted by a deceptive look. It can't use status moves this or next turn. This move always goes first.
+The target is taunted by a deceptive look. It can't use status moves this or next turn. This move goes before most other moves.
 利用欺騙眼神挑釁對手，使其本回合和下回合無法使用變化技能。必定能夠先制攻擊。
 The user leeches the target, then welcomes in moonglow for eight turns.
 使用者吸取目標的HP，然後召喚8回合的月輝。
@@ -38675,7 +38705,7 @@ The user applies a damaging curse to all nearby foes. User becomes Ghost-type.
 詛咒附近的所有對手，並使自身變為幽靈屬性。
 Attackers against the user suffer recoil for the rest of the battle. User becomes Ghost-type.
 對使用者發動攻擊的精靈在接下來的戰鬥中會受到反噬傷害。使用者變為幽靈屬性。
-The user strikes the target with three punches like bullets. This move always goes first.
+The user strikes the target with three punches like bullets. This attack strikes before most other moves.
 連續三拳像子彈一樣打向對手，必定能夠先制攻擊。
 The target is raked with steel claws twice. This raises the user's Attack after each hit.
 使用鋼爪攻擊對手兩次，每次命中都會增加自身攻擊。
@@ -41797,6 +41827,8 @@ Afrotection
 安全防護
 Afterimage
 殘影
+Aftershock
+Aftershock
 Aggravate
 加劇
 All-Consuming
@@ -42025,8 +42057,6 @@ Dominating
 主導者
 Domineering
 霸氣側漏
-Double Check
-惡意打擊
 Dragon's Blood
 龍之血
 Dragon Slayer
@@ -42667,6 +42697,8 @@ Resolute
 堅決
 Resonant
 共振
+Ring Work
+Ring Work
 Roaring Flame
 Roaring Flame
 Roast
@@ -42859,8 +42891,6 @@ Strikes Twice
 二度罷工
 Stubborn
 倔強
-Stupefying
-炫目
 Stygian Night
 幽冥之夜
 Stylish
@@ -43009,6 +43039,8 @@ Warping Effect
 扭轉翹曲
 Waterfall Conditioning
 瀑布調節
+Wave Bringer
+Wave Bringer
 Weathered
 飽經風霜
 Well Rounded
@@ -43074,49 +43106,49 @@ Possesses two Abilities: Unnerve and Grim Neigh.
 兼備蕾冠王的緊張感和靈幽馬的漆黑嘶鳴這兩種特性。
 Possesses two Abilities: Unnerve and Chilling Neigh.
 兼備蕾冠王的緊張感和雪暴馬的蒼白嘶鳴這兩種特性。
-Reduces a sleeping foe's HP by 1/8th at the end of a round.
+Reduces a sleeping foe's HP by 1/8th at the end of each turn.
 回合結束時，使一名處於睡眠中的對手減小1/8的HP。
 Powers up ally Pokémon's special moves by 30%.
 會增加我方的特殊技能30%的威力。
-Raises Attack and Sp. Atk by two steps if an attack lowers its HP below half.
-Raises Attack and Sp. Atk by two steps if an attack lowers its HP below half.
+Raises this Pokémon's Attack and Sp. Atk by two steps if an attack lowers its HP below half.
+Raises this Pokémon's Attack and Sp. Atk by two steps if an attack lowers its HP below half.
 When this Pokémon eats a Berry, it restores 33% of its max health.
 無論是哪種樹果，食用後，都會回覆33%最大HP。
-Boosts Attack after knocking out any Pokémon.
+Raises this Pokémon's Attack after knocking out any Pokémon.
 打倒對手時會用冰冷的聲音嘶鳴並增加攻擊。
 Doubles this Pokémon's Speed in sunshine.
 晴朗天氣時，速度會增加。
-Prevents stat steps from being lowered (except when self-inflicted).
+Prevents this Pokémon's stat steps from being lowered (except when self-inflicted).
 能力等級不會被其他精靈減小。
-It's always drowsing, and attacks without waking.
+This Pokémon is always drowsing, and attacks without waking.
 總是半夢半醒的狀態，絕對不會醒來。可以就這麼睡著進行攻擊。
-Raises Sp. Atk by four steps when a stat is lowered by a foe.
+Raises this Pokémon's Sp. Atk by four steps when a stat is lowered by a foe.
 如果能力被減小，特攻就會極大幅增加。
-Makes stat changes have an opposite effect.
+Makes this Pokémon's stat changes have an opposite effect.
 能力的變化發生逆轉，原本增加時會減小,而原本減小時會增加。
-Lowers everyone else's Speed by two steps when hit by an attack.
+Lowers everyone else's Speed by two steps when this Pokémon is hit by an attack.
 受到攻擊後撒下棉絮，大幅度減小除自己以外的所有精靈的速度。
 When this Pokémon eats a Berry, it will regurgitate that Berry at the end of the next turn and eat it one more time.
 吃掉樹果的下個回合，會將樹果反芻出來，再吃一次。
 Upon entry, clears the stat changes of other Pokémon.
 上場時清除其他所有精靈的能力變化。
-Repeats another Pokémon's dance move immediately.
+This Pokémon repeats another Pokémon's dance move immediately.
 有誰使出跳舞技能時，自己也能就這麼接著使出跳舞技能。
 Powers up each Pokémon's Dark-type moves by 33%.
 Powers up each Pokémon's Dark-type moves by 33%.
-Halves move damage when HP becomes half or less.
+Halves this Pokémon's move damage when HP becomes half or less.
 HP減半時，會變得軟弱，攻擊和特攻會減半。
-Raises Attack by four steps when a stat is lowered by a foe.
+Raises this Pokémon's Attack by four steps when a stat is lowered by a foe.
 如果能力被減小，攻擊就會極大幅增加。
 Summons Strong Winds, which remove Flying-type's weaknesses. Lingers for three turns after leaving.
 將天氣變為強風，移除飛行屬性的弱點，離場後持續3回合。
 Summons Harsh Sunlight, which prevents most moves from critting. Lingers for three turns after leaving.
 將天氣變為怒陽，使水屬性技能失效，離場後持續3回合。
-Its shroud protects it from an attack once.
+This Pokémon's shroud protects it from an attack once.
 通過畫皮覆蓋住=身體，可以防住1次攻擊。
-Boosts either Attack or Sp. Atk by two steps according to the foe's defenses.
+Upon entry, raises either Attack or Sp. Atk of this Pokémon by two steps according to the foe's defenses.
 根據對手的物防或者特防，增加物攻或特攻2級。
-Powers up Dragon-type moves by 50%.
+This Pokémon's Dragon-type moves deal 50% more damage.
 龍屬性的技能威力增加50%。
 Summons rainstorm for four turns upon entry.
 出場時，召喚持續4回合的暴雨。
@@ -43124,7 +43156,7 @@ Summons sunshine for four turns upon entry.
 出場時，將天氣變為晴朗，持續4回合。
 Heals 1/8th HP in rainstorm, 1/4th when hit by Water-type moves. Loses 1/8th in sunshine, Fire-type moves do 25% more.
 暴雨天每回合恢復1/8HP，受水攻恢復25%HP。晴天每回合損失1/8HP，受火攻損失25%HP。
-Switches out if its HP is lowered below half.
+This Pokémon switches out if its HP is lowered below half.
 HP變為一半時，會慌慌張張逃走，退回同行隊伍中。
 Powers up each Pokémon's Fairy-type moves by 33%.
 Powers up each Pokémon's Fairy-type moves by 33%.
@@ -43144,103 +43176,101 @@ Reduces damage done to allies by 25%.
 可以減小我方的傷害。
 Doubles this Pokémon's Defense.
 精靈的防禦力翻倍。
-The user's Speed is doubled while using Flying-type moves.
+This Pokémon's Speed is doubled while using Flying-type moves.
 使用飛行屬性技能時速度翻倍。
-Normal-type moves become Electric-type and power up by 30%.
+This Pokémon's Normal-type moves become Electric-type and deal 30% more damage.
 一般屬性的技能會變為電屬性。威力會少量增加。
-Will eat berries normally eaten at 25% HP (in a pinch) at 50% instead.
+This Pokémon will eat berries normally eaten at 25% HP (in a pinch) at 50% instead.
 會在HP一半時就吃掉原本HP在1/4時才會吃掉的樹果。
-Physical moves against it lower the attacker's Speed and Attack.
+Physical moves against this Pokémon lower the attacker's Speed and Attack.
 對於用物理類技能攻擊自己的對手，會減小其速度和物攻1級。
-Boosts Attack by 40% but the user is locked into the first move they use.
-Boosts Attack by 40% but the user is locked into the first move they use.
-Boosts Sp. Atk after knocking out any Pokémon.
+Boosts this Pokémon's Attack by 40% but it's locked into the first move it uses.
+Boosts this Pokémon's Attack by 40% but it's locked into the first move it uses.
+Raises this Pokémon's Sp. Atk after knocking out any Pokémon.
 打倒對手時會用恐怖的聲音嘶鳴並增加特攻。
 Doubles this Pokémon's weight.
 自身的重量會變為2倍。
 It alternates between an Electric-type Mode and a Dark-type Mode.
 每回合結束時會在滿腹花紋與空腹花紋之間交替改變樣子。
-Boosts move damage by 50%, but lowers Accuracy by 20%.
+Boosts this Pokémon's move damage by 50%, but lowers Accuracy by 20%.
 技能傷害增加50%，但是命中率減小20%。
-Heals non-volatile status conditions each turn if in rainstorm.
+This Pokémon's non-volatile status conditions get healed each turn if in rainstorm.
 雨天時，每回合回覆穩定性異常。
 Doubles this Pokémon's Sp. Def.
 出場時偽裝成後排的精靈。
-Comes out disguised as the Pokémon in the party's last spot.
+This Pokémon comes out disguised as the Pokémon in the party's last spot.
 無視對手的各種屏障類效果，以及增加的物防和特防。
-It transforms itself into the Pokémon it is facing.
+This Pokémon transforms itself into the Pokémon it is facing.
 變身為當前面對的精靈。
 This Pokémon is protected from flinching, Intimidate, Fascinate, and Frustrate.
 進入戰鬥時增加攻擊力。
-Upon entry, lowers the foe's Attack stat by two steps.
-Upon entry, lowers the foe's Attack stat by two steps.
-Physical moves against it inflict 1/8th max HP damage to the foe.
+Upon entry, lowers each near foe's Attack by two steps.
+Upon entry, lowers each near foe's Attack by two steps.
+When this Pokémon is attacked with a physical move, inflicts 1/8th max HP damage on the attacker.
 受到攻擊時，用粗糙的皮膚弄傷使用物理類技能攻擊自己的對手1/8HP。
-Boosts the power of punching moves by 30%.
+Boosts the power of this Pokémon's punching moves by 30%.
 使用拳類技能的威力增加30%。
-Immune to Ground-type moves. Immune to grounded hazards.
+This Pokémon is immune to Ground-type moves and grounded hazards.
 免疫地面屬性技能。免疫地面上的各種陷阱。
 Reflects enemy status moves that target this Pokémon or create hazards around it.
 可以不受到由對手使出的變化技能或者陷阱的影響，並將其反彈。
 This Pokémon only takes damage from attacks.
 不會受到攻擊以外的傷害。
-Steals the held item of a Pokémon it hits.
+This Pokémon steals the held item of a Pokémon it hits.
 奪走被自己的技能擊中的對手的物品。
-Boosts the power of pulse moves by 50%.
+Boosts the power of this Pokémon's pulse moves by 50%.
 脈衝類技能的威力會增加50%。
-Its attacks are critical against poisoned targets.
+This Pokémon's attacks are critical against poisoned targets.
 攻擊中毒狀態的對手時，必定會擊中要害。
-Bounces back stat-lowering effects.
+This Pokémon bounces back stat-lowering effects.
 反彈受到的能力減小效果。
-Immune to Electric-type moves and boosts Speed instead.
+This Pokémon is immune to Electric-type moves and boosts Speed instead.
 受到電屬性的技能攻擊時，不會受到傷害,而是速度會增加。
-Raises Attack after knocking out any Pokémon.
-如果打倒對手，就會充滿自信，攻擊會增加。
-Reduces move damage taken by 50% when HP is full.
-HP全滿時，受到的傷害會變少。
-Changes type to match the held Plate.
+This Pokémon takes 50% less move damage when HP is full.
+This Pokémon takes 50% less move damage when HP is full.
+Changes this Pokémon's type to match the held Plate.
 自己的屬性會根據攜帶石板的屬性而改變。
 When this Pokémon is hit by an attack, the attacker's ability becomes Mummy.
 被攻擊時，使攻擊者的特性變為木乃伊。
-All non-volatile status conditions heal when switched out.
+All non-volatile status conditions on this Pokémon heal when switched out.
 替換時，回覆穩定性異常。
-Powers up super-effective moves by 30%.
+This Pokémon's super-effective or hyper-effective moves deal 30% more damage.
 效果拔群的技能威力增加30%。
 Attacks by or against this Pokémon can't miss and hit hidden Pokémon.
 Attacks by or against this Pokémon can't miss and hit hidden Pokémon.
-Non-Normal moves become Normal-type. All moves are powered up by 50%.
-Non-Normal moves become Normal-type. All moves are powered up by 50%.
-Child attacks after the parent, for 25% of the previous damage.
+This Pokémon's non-Normal-type moves become Normal-type. All moves are powered up by 50%.
+This Pokémon's non-Normal-type moves become Normal-type. All moves are powered up by 50%.
+This Pokémon's child attacks after the parent, for 25% of the previous damage.
 攻擊時，孩子會以25%的傷害再攻擊一次。
 When it takes a hit, this Pokémon and the attacker both faint after three turns.
 當受到攻擊時，該精靈和攻擊者都會在3回合後陷入瀕死。
 Boosts Defense by 20%. When this Pokémon takes its second physical hit from the same attacker, they become poisoned.
 Boosts Defense by 20%. When this Pokémon takes its second physical hit from the same attacker, they become poisoned.
-Physical moves have a 30% chance to poison targets.
+This Pokémon's physical moves have a 30% chance to poison targets.
 使用接觸類技能攻擊時，有30%的概率使對手中毒。
-Changes with other Cells if HP becomes half or less.
+This Pokémon changes with other Cells if HP becomes half or less.
 HP變為一半時，細胞們會趕來支援，變為完全體形態。
 When an ally faints, this Pokémon also gains their ability or abilities.
 其他己方精靈失去戰鬥能力時，獲得其特性。
 Powers up nearby allies' moves by 30%.
 只要處在相鄰位置，技能的威力就會增加。
-Gives priority to status moves, but makes Dark-types immune to them.
+This Pokémon's status moves gain +1 priority, but makes Dark-types immune to them.
 使變化類技能先制度加1，但是惡屬性的精靈會免疫受加成的技能。
 This Pokémon raises the foe's PP usage.
 給予對手壓迫感，大量減小其使用技能的PP。
 Summons Heavy Rain, which prevents most moves' random added effects. Lingers for three turns after leaving.
 Summons Heavy Rain, which prevents most moves' random added effects. Lingers for three turns after leaving.
-It changes type to that of the move it's about to use.
+This Pokémon changes type to that of the move it's about to use.
 變為與自己將要使出的技能相同的屬性。
-Heals 1/8th of its max HP each turn if in rainstorm.
+This Pokémon heals 1/8th of its max HP each turn if in rainstorm.
 暴雨天氣時，會回覆1/8HP。
-Powers up moves that have recoil damage by 30%.
+Boosts the power of this Pokémon's recoil moves by 30%.
 反傷類技能威力增加30%。
-Restores 25% of max HP when switched out.
+This Pokémon restores 25% of max HP when switched out.
 退回同行隊伍後，HP會回覆25%。
-Ripens Berries and doubles their effect.
+Ripens this Pokémon's Berries and doubles their effect.
 使樹果的效果變為2倍。
-Its type matches the memory disc it holds.
+This Pokémon's type matches the memory disc it holds.
 根據攜帶的存儲碟，自己的屬性會改變。
 Protects this Pokémon from recoil damage.
 不會受到反傷的傷害。
@@ -43248,69 +43278,69 @@ Doubles this Pokémon's Speed in a sandstorm.
 沙暴天氣時，速度翻倍。
 Summons a sandstorm for four turns upon entry.
 出場時，會把天氣變為沙暴。
-Immune to Grass-type moves and raises Attack and Sp. Atk instead.
+This Pokémon is immune to Grass-type moves and raises Attack and Sp. Atk instead.
 免疫草屬性技能，被草屬性技能擊中時增加物攻和特攻1級。
-Forms a powerful school while it has a lot of HP.
+This Pokémon forms a powerful school while it has more than 25% HP.
 HP多的時候會聚起來變強。
-Doubles the likelihood of the user's random added effects activating.
+Doubles the likelihood of this Pokémon's random added effects activating.
 託天恩的福，技能的追加效果容易出現。
-At the end of each turn, heals from every non-volatile status condition (except Sleep).
+At the end of each turn, this Pokémon heals from every non-volatile status condition (except Sleep).
 回合結束時，治癒穩定性異常（睡眠除外）。
-Removes random added effects of attacks to increase their damage by 30%.
+Removes this Pokémon's random added effects of moves to deal 30% more damage with them.
 技能的追加效果消失，但因此能以更高的威力使出技能。
-Blocks all random added effects of attacks taken.
+This Pokémon blocks all random added effects of moves targeting it.
 被鱗粉守護著，不會受到技能的追加效果影響。
 Immune to non-volatile status conditions while it has its shell. Below half HP, its shell breaks and it turns aggressive.
 擁有殼時免疫穩定性異常，HP低於一半時，殼破裂並變得好鬥。
 Stat changes in this Pokémon are doubled.
 該精靈的能力等級變化翻倍。
-Maximizes the frequency of "two to five" multi-hit moves.
-Maximizes the frequency of "two to five" multi-hit moves.
-Halves Attack and Speed for three turns.
+Maximizes the frequency of "two to five" multi-hit moves used by this Pokémon.
+Maximizes the frequency of "two to five" multi-hit moves used by this Pokémon.
+Halves this Pokémon's Attack and Speed for three turns.
 在3回合內，物攻和速度減半。
-Doubles this Pokémon's Speed stat in a hail.
+Doubles this Pokémon's Speed in hail.
 冰雹時，速度翻倍。
-Doubles the critical hit chance of random crit moves. Powers up critical hits by another 50%.
+Doubles this Pokémon's critical hit chance of random crit moves. Powers up critical hits by another 50%.
 將隨機命中要害技能的命中要害率翻倍。使命中要害的威力再增加50%。
-Summons a hailstorm for four turns upon entry.
+Summons hail for four turns upon entry.
 出場時，開啟4回合的冰雹。
-In sunshine, Sp. Atk is boosted by 50%, but this Pokémon is hurt for 1/10th HP each turn.
+In sunshine, this Pokémon's Sp. Atk is boosted by 50%, but it is hurt for 1/10th HP each turn.
 晴朗天氣時，特攻增加50%，而每回合HP會減小。
-Boosts Sp. Atk each time a Pokémon faints.
+Raises this Pokémon's Sp. Atk each time a Pokémon faints.
 每當有精靈變為瀕死狀態時，特攻增加1級。
-Speed is raised by two steps at the end of each of its turns.
+This Pokémon's Speed is raised by two steps at the end of each of its turns.
 回合結束時，速度增加2級。
-Raises Defense when hit by an attack.
+Raises this Pokémon's Defense when hit by an attack.
 受到攻擊時，物防增加2級。
-Changes between Blade and Shield Form with attacks and King's Shield.
+This Pokémon changes between Blade and Shield Form with attacks and King's Shield.
 隨著使用攻擊和王者盾牌技能，在刀劍與盾牌形態之間改變。
 Boosts Defense by 20%. When this Pokémon takes its second physical hit from the same attacker, they become numbed.
 Boosts Defense by 20%. When this Pokémon takes its second physical hit from the same attacker, they become numbed.
-Powers up Steel-type moves by 50%.
+This Pokémon's Steel-type moves deal 50% more damage.
 鋼屬性的技能威力增加50%。
 Powers up Steel-type moves of itself and its allies by 50%.
 自己和同伴的鋼屬性技能的威力增加50%。
-Boosts the power of biting moves by 50%.
+Boosts the power of this Pokémon's biting moves by 50%.
 啃咬類技能的威力增加50%。
-It can't be knocked out with one hit.
+This Pokémon can't be knocked out with one hit.
 即使受到對手的技能攻擊，也不會被一擊打倒。一擊必殺的技能也沒有效果。
-Quadruples the critical hit chance of random crit moves.
+Quadruples this Pokémon's critical hit chance of random crit moves.
 將隨機命中要害的命中要害率變為4倍。
 Doubles this Pokémon's Speed in rainstorm.
 暴雨天氣時，速度翻倍。
 When this Pokémon is given a non-volatile status condition by another Pokémon, that Pokémon also gets that condition.
 當被另一隻精靈賦予穩定性異常時，那隻精靈也會陷入該異常。
-Moves with base power 60 or less deal 50% more damage.
+This Pokémon's moves with 60 base power or less deal 50% more damage.
 使用基礎威力60以下的技能攻擊時，傷害增加50%。
-Anticipates an ally's attack and dodges it.
+This Pokémon anticipates an ally's attack and dodges it.
 讀取我方的攻擊，並回避其傷害。
-Takes half damage from Fire- and Ice-type moves.
+This Pokémon takes half damage from Fire- and Ice-type moves.
 受到的火屬性和冰屬性的技能傷害減半。
-Doubles the damage of "not very effective" moves.
+This Pokémon's not-very-effective or barely-effective moves deal double damage.
 對於效果不好的技能，傷害翻倍。
-Powers up Electric-type moves by 50%.
+This Pokémon's Electric-type moves deal 50% more damage.
 電屬性技能的威力增加50%。
-Gives +3 priority to healing and draining moves.
+Gives +3 priority to this Pokémon's healing and draining moves.
 可以率先使出回覆類技能。
 Every other turn, this Pokémon can't use any move but Slack Off.
 每隔1回合，不能使用除偷懶之外的其他技能。
@@ -43320,27 +43350,27 @@ Doubles this Pokémon's Speed if its held item is consumed or lost.
 如果攜帶的物品丟失或消耗，則使其速度翻倍。
 Makes the foe nervous and unable to eat Berries or Leftovers.
 讓對手緊張，使其無法食用樹果或剩飯。
-Physical moves negate all protection effects.
+This Pokémon's physical moves negate all protection effects.
 如果使出的是物理類技能，則可以無視保護類效果進行攻擊。
 Doubles the Accuracy, critical hit rate, and chance to activate random added effects for its allies and itself.
 將自身及隊友的命中率、命中要害率和觸發隨機附加效果的概率翻倍。
 Prevents this Pokémon from falling asleep.
 因為是不會睡覺的體質，所以不會變為睡眠狀態。
-Immune to Electric-type moves and restores 25% of max HP instead.
+This Pokémon is immune to Electric-type moves and restores 25% of max HP instead.
 免疫電屬性技能，被電屬性技能攻擊時，恢復1/4的HP。
 When this Pokémon is hit by an attack, this Pokémon and the attacker switch abilities.
 被攻擊時，和攻擊者交換特性。
-Immune to Water-type moves and restores 25% of max HP instead.
+This Pokémon is immune to Water-type moves and restores 25% of max HP instead.
 免疫水屬性技能，被水屬性技能攻擊時，恢復1/4的HP。
-Takes half from incoming Fire-type moves and doubles this Pokémon's Water-type move damage.
-Takes half from incoming Fire-type moves and doubles this Pokémon's Water-type move damage.
+This Pokémon takes half from incoming Fire-type moves and doubles this Pokémon's Water-type move damage.
+This Pokémon takes half from incoming Fire-type moves and doubles this Pokémon's Water-type move damage.
 Physical attacks against this Pokémon raise its Speed by two steps but lower its Defense.
 如果因物理技能受到傷害，防禦會減小，速度會大幅增加。
-Cowardly switches out if its HP is lowered below half.
+This Pokémon cowardly switches out if its HP is lowered below half.
 HP變為一半時，會慌慌張張逃走，退回同行隊伍中。
-Only super-effective and hyper-effective moves will hit.
-Only super-effective and hyper-effective moves will hit.
-After being attacked, uses Parting Shot to switch out.
+Only super-effective and hyper-effective moves will hit this Pokémon.
+Only super-effective and hyper-effective moves will hit this Pokémon.
+After this Pokémon is being attacked, uses Parting Shot to switch out.
 受到攻擊後，會造成反擊並回到隊伍中。
 This Pokémon gains twice as many stats from leveling up. It can't have its base stats modified.
 This Pokémon gains twice as many stats from leveling up. It can't have its base stats modified.
@@ -43348,21 +43378,23 @@ At the end of each turn in rainstorm, each Pokémon not immune to rainstorm has 
 在暴雨的每個回合結束時，每個不免疫暴雨的負面效果的精靈的雙防減小1級。
 After landing a super-effective or hyper-effective hit, deals 30% more damage on its next Normal-type move.
 After landing a super-effective or hyper-effective hit, deals 30% more damage on its next Normal-type move.
-Powers up moves of the same type by 33%.
+Powers up this Pokémon's moves of the same type as it by 33%.
 與自身同屬性的技能威力增加33%。
-Raises Speed by four steps if an attack lowers its HP below half.
-Raises Speed by four steps if an attack lowers its HP below half.
-Immune to Flying-type moves and raises Speed instead.
+Raises this Pokémon's Speed by four steps if an attack lowers its HP below half.
+Raises this Pokémon's Speed by four steps if an attack lowers its HP below half.
+This Pokémon is immune to Flying-type moves and raises Speed instead.
 不會受到飛行屬性技能的傷害，而是會增加攻擊。
 Protects this Pokémon from recoil damage. This Pokémon doesn't trigger items, abilities, or effects of targets it hits.
 免疫反傷傷害，同時不會觸發被擊中目標的物品、特性或技能效果。
-Slips past all types of Spikes hazards. Deals 50% more damage to targets that switched in this turn.
+This Pokémon slips past all types of Spikes hazards. Deals 50% more damage to targets that switched in this turn.
 避開所有類型的尖刺陷阱，對這一回合替換上場的目標造成的傷害增加50%。
+This Pokemon's Ground-type attacks are repeated at the end of the turn at half power.
+This Pokemon's Ground-type attacks are repeated at the end of the turn at half power.
 HP-fraction-based damage effects deal 35% more damage to opponents.
 基於HP造成的傷害增加35%。
-When another Pokémon faints, consumes their item, ability, and stat steps.
+When another Pokémon faints, this Pokémon consumes their item, ability, and stat steps.
 其他精靈失去戰鬥力時，消除在場的所有物品、特性和能力變化。
-Can hold two different items, if both are Gems.
+This Pokémon can hold two different items, if both are Gems.
 可同時攜帶兩個寶石類物品。
 Moves that cause the user to become hidden deal additional damage equal to half this Pokémon's level.
 Moves that cause the user to become hidden deal additional damage equal to half this Pokémon's level.
@@ -43370,103 +43402,103 @@ Doubles this Pokémon's Speed in eclipse.
 日食天氣時，速度翻倍。
 This Pokémon moves after all other Pokémon do.
 This Pokémon moves after all other Pokémon do.
-Takes 35% less damage in eclipse, except in total eclipse.
+This Pokémon takes 35% less damage in eclipse, except in total eclipse.
 在日食中受到的傷害減小35%，全蝕除外。
-Takes 40% less damage from attacks by Pokémon who have a non-volatile status condition.
+This Pokémon takes 40% less damage from attacks by Pokémon who have a non-volatile status condition.
 從處於穩定性異常的精靈的攻擊中受到的傷害減小40%。
-Increases Sp. Atk by 30%.
+Boosts this Pokémon's Sp. Atk by 30%.
 增加30%的特攻。
-Turns to Finale Form when only unfainted on team. Ability becomes Synchronize.
+This Pokémon turns into Finale Form when it's the last unfainted on the team. Ability becomes Synchronize.
 當隊伍只剩下自己後，將變為終結形態，特性更改為同步。
-Inflicts 1/6th max HP damage to the foe when damaged during rainstorm.
+Inflicts 1/6th max HP damage on the attacker when damaged during rainstorm.
 在暴雨天受到攻擊時，對手會扣除1/6的HP。
 Boosts this Pokémon's Attack by 50%, but its attacks cannot faint the target.
 物攻增加50%，但它的攻擊不會使對手瀕死。
-Sound-based attacks turn Ice-type and are boosted by 30%.
+Boosts the power of this Pokémon's sound-based moves by 30% and turns them Ice-type.
 聲音類技能變成冰屬性，並且威力增加30%。
-Deals double damage against Pokémon that have raised defenses or that are protected by a screen.
+This Pokémon deals double damage against Pokémon that have raised defenses or are protected by a screen.
 對於增加了防禦或受到屏障保護的精靈造成雙倍傷害。
-Uses Aromatherapy if an attack lowers its HP below half.
+This Pokémon uses Aromatherapy if an attack lowers its HP below half.
 當HP因為被攻擊而降到一半或更低時，立即使用芳香治療。
 Doubles this Pokémon's Sp. Def, but can't use status moves.
 特防翻倍，但無法使用變化類技能。
-During eclipse, it restores its HP by half the damage it deals with attacks.
+During eclipse, this Pokémon restores its HP by half the damage it deals with attacks.
 日食時，回覆自身攻擊造成傷害的一半的HP。
 Attacks this Pokémon uses that don't share a type with it are boosted by 50%. It can't use attacks of its own types.
 無法使用與自己屬性相同的技能，使用不同屬性的技能時，傷害增加50%。
-At the start of every 5th turn, this Pokémon forcibly switches into battle. When it does, raises its highest stat by 2 steps.
-At the start of every 5th turn, this Pokémon forcibly switches into battle. When it does, raises its highest stat by 2 steps.
-At the end of every turn, its stats shift position (Attack-> Defense -> Sp. Atk -> Sp. Def -> Speed -> Attack...)
-At the end of every turn, its stats shift position (Attack-> Defense -> Sp. Atk -> Sp. Def -> Speed -> Attack...)
+At the start of every 5th turn, it forcibly switches into battle. When it does, raises its highest stat by two steps.
+At the start of every 5th turn, it forcibly switches into battle. When it does, raises its highest stat by two steps.
+At the end of each turn, this Pokémon's stats shift position (Attack-> Defense -> Sp. Atk -> Sp. Def -> Speed -> Attack...)
+At the end of each turn, this Pokémon's stats shift position (Attack-> Defense -> Sp. Atk -> Sp. Def -> Speed -> Attack...)
 Healing on this Pokémon is reversed.
 被特殊類技能攻擊時，有30%概率使攻擊者陷入浸水狀態。
 Boosts Sp. Def by 20%. When this Pokémon takes its second special hit from the same attacker, they become waterlogged.
 Boosts Sp. Def by 20%. When this Pokémon takes its second special hit from the same attacker, they become waterlogged.
 The effect of healing on foes is reversed.
 使敵方的治療效果發生反轉。
-When free from non-volatile status conditions, non-damaging moves by foes are drawn in.
+When this Pokémon is free from non-volatile status conditions, non-damaging moves by foes are drawn in.
 當沒有處於穩定性異常時，會吸引對手的非傷害類技能。
-Foretelling moves hit two turns quicker and deal 30% more damage.
+This Pokémon's foretelling moves hit two turns quicker and deal 30% more damage.
 速度越快造成的傷害越高，速度為對方的兩倍時，增加50%傷害。
 All foes' moves get redirected to this Pokémon while it's on the field.
 All foes' moves get redirected to this Pokémon while it's on the field.
-Deals more damage to targets the faster it is than them. Up to a 50% bonus at double Speed.
-Deals more damage to targets the faster it is than them. Up to a 50% bonus at double Speed.
+This Pokémon deals more damage to targets the faster it is than them. Up to a 50% bonus at double Speed.
+This Pokémon deals more damage to targets the faster it is than them. Up to a 50% bonus at double Speed.
 Your Poké Balls are 50% more effective.
 所有精靈球的捕捉率增加50%。
-During sandstorm, deal and take 50% more damage.
-During sandstorm, deal and take 50% more damage.
+During sandstorm, this Pokémon deals and takes 50% more damage.
+During sandstorm, this Pokémon deals and takes 50% more damage.
 Sets a Reflect for four turns upon entry.
 當HP低於一半時，雙防增加3級。
-Raises Defense and Sp. Def by three steps if an attack lowers its HP below half. This only works once per switch-in.
-Raises Defense and Sp. Def by three steps if an attack lowers its HP below half. This only works once per switch-in.
-Boosts power of light-based moves by 30%.
-Boosts power of light-based moves by 30%.
-After using a sound move, all foes are Tormented.
+Raises this Pokémon's Defense and Sp. Def by three steps if an attack lowers its HP below half. Only works once per switch-in.
+Raises this Pokémon's Defense and Sp. Def by three steps if an attack lowers its HP below half. Only works once per switch-in.
+Boosts the power of this Pokémon's light-based moves by 30%.
+Boosts the power of this Pokémon's light-based moves by 30%.
+After this Pokémon uses a sound move, all foes are Tormented.
 聲音類技能會對敵方全員施加折磨狀態。
-Can hold two different items, if both are Berries.
-Can hold two different items, if both are Berries.
-If an attack lowers its HP below half, lowers the attacker's highest stat by four steps.
-If an attack lowers its HP below half, lowers the attacker's highest stat by four steps.
-Moves that make the user become hidden hide the user for one turn longer.
-Moves that make the user become hidden hide the user for one turn longer.
-Deals 30% more damage to targets that are below half health or that swapped in this turn.
-Deals 30% more damage to targets that are below half health or that swapped in this turn.
-Boosts the power of biting moves by 30%.
-Boosts the power of biting moves by 30%.
+This Pokémon can hold two different items, if both are Berries.
+This Pokémon can hold two different items, if both are Berries.
+If an attack lowers this Pokémon's HP below half, lowers the attacker's highest stat by four steps.
+If an attack lowers this Pokémon's HP below half, lowers the attacker's highest stat by four steps.
+Moves that make this Pokémon become hidden hide it for one turn longer.
+Moves that make this Pokémon become hidden hide it for one turn longer.
+This Pokémon deals 30% more damage to targets that are below half health or that swapped in this turn.
+This Pokémon deals 30% more damage to targets that are below half health or that swapped in this turn.
+Boosts the power of this Pokémon's biting moves by 30%.
+Boosts the power of this Pokémon's biting moves by 30%.
 Causes hail to deal double damage and increase Defense of Ice-types by 2.0x instead of 1.5x.
 使冰雹造成的傷害翻倍，並且使冰屬性的物防增加效果從1.5倍變為2倍。
-Boosts the power of slice moves by 30%. Slice moves ignore the target's modified Defense and Sp. Def.
+Boosts the power of this Pokémon's slice moves by 30%. Slice moves ignore the target's modified Defense and Sp. Def.
 增加切割類技能的威力30%，並且切割類技能無視目標增加或者減小的物防和特防。
-After using a light move, lowers each foe's Sp. Def.
-After using a light move, lowers each foe's Sp. Def.
+After this Pokémon uses a light move, lowers each foe's Sp. Def.
+After this Pokémon uses a light move, lowers each foe's Sp. Def.
 Move damage that's decreased by sunshine is decreased twice as much.
 受陽光削弱的技能會額外減小傷害。
-Increase the EXP gained from battles in which it participates by 50%.
+Increase the EXP gained from battles in which this Pokémon participates by 50%.
 戰鬥獲得的經驗增加50%。
-After using a dance move, lowers one of each foe's Attack or Sp. Atk by two steps, whichever is higher.
-After using a dance move, lowers one of each foe's Attack or Sp. Atk by two steps, whichever is higher.
-Heals from binding damage it deals. Takes 25% less damage from Pokémon that are trapped.
+After this Pokémon uses a dance move, lowers one of each foe's Attack or Sp. Atk by two steps, whichever is higher.
+After this Pokémon uses a dance move, lowers one of each foe's Attack or Sp. Atk by two steps, whichever is higher.
+This Pokémon heals from binding damage it deals. Takes 25% less damage from Pokémon that are trapped.
 回覆自身施加的束縛類效果造成的同等傷害的HP。被束縛的精靈攻擊時，受到的傷害減小25%。
-Lays a hazard of levitating stones around the opponent when its HP is lowered below half.
+Lays a hazard of levitating stones around the opponent when this Pokémon's HP is lowered below half.
 HP低於一半時，在對手周圍放置隱型巖。
-When hit with an attack, uses Pain Split on the attacker if its HP is lower than the attacker.
-When hit with an attack, uses Pain Split on the attacker if its HP is lower than the attacker.
-Slips past hazards. On the first turn, its attacks are always critical.
+When this Pokémon is hit with an attack, uses Pain Split on the attacker if its HP is lower than the attacker.
+When this Pokémon is hit with an attack, uses Pain Split on the attacker if its HP is lower than the attacker.
+This Pokémon slips past hazards. On the first turn, its attacks are always critical.
 無視陷阱，出場的第1回合必定會擊中對手的要害。
 This Pokémon's moves deal 20% more damage and ignore immunities due to typing.
 This Pokémon's moves deal 20% more damage and ignore immunities due to typing.
-If an attack lowers its HP below half, lowers all of the attacker's stats.
+If an attack lowers this Pokémon's HP below half, lowers all of the attacker's stats.
 如果被攻擊到HP低於一半，會使對方全能力減小1級。
-Boosts the power of wind-based moves by 30%.
+Boosts the power of this Pokémon's wind-based moves by 30%.
 風類技能威力增加30%。
-Takes 30% less move damage from Pokémon that are shorter than it.
+This Pokémon takes 30% less move damage from Pokémon that are shorter than it.
 如果身高比對手高，受到的傷害減小30%。
-Self-destructing at full health leaves it at 1 HP.
+Self-destructing at full health leaves this Pokémon at 1 HP.
 在滿HP時自爆，會留下1HP。
-Receives 33% less move damage, but this Pokémon is hurt for 1/10th HP each turn.
+This Pokémon receives 33% less move damage, but it is hurt for 1/10th HP each turn.
 受到技能傷害減小33%，但每回合減小10%的最大HP。
-Has a 30% chance to burn targets when using physical moves.
+This Pokémon's physical moves have a 30% chance to burn targets.
 使用物理技能時，30%概率使對方燒傷。
 During hail, this Pokémon is twice as likely to crit and its Speed is boosted by 50%.
 During hail, this Pokémon is twice as likely to crit and its Speed is boosted by 50%.
@@ -43474,59 +43506,59 @@ After this Pokémon is hit thrice, a Sanctuary is set on its side for 5 turns. T
 After this Pokémon is hit thrice, a Sanctuary is set on its side for 5 turns. The attacker becomes drowsy.
 Prevents itself and allies from being poisoned, leeched, or numbed.
 Prevents itself and allies from being poisoned, leeched, or numbed.
-On the first turn, its attacks fracture the target.
-On the first turn, its attacks fracture the target.
-Upon entry, consumes scattered coins to heal for 1/10th the amount consumed. This can overheal.
+On the first turn, this Pokémon's attacks fracture the target.
+On the first turn, this Pokémon's attacks fracture the target.
+Upon entry, this Pokémon consumes scattered coins to heal for 1/10th the amount consumed. This can overheal.
 出場時，消耗散落的金錢來回復HP，回覆量為金錢總價的1/10。可以過量回復。
-Boosts Attack and Sp. Atk by 30% in rooms.
-Boosts Attack and Sp. Atk by 30% in rooms.
-The user's damaging attacks hit all other Pokémon on the field and always activate their random effects.
-The user's damaging attacks hit all other Pokémon on the field and always activate their random effects.
-Heals by 1/5th HP whenever any Pokémon uses a dance move. Can overheal.
-Heals by 1/5th HP whenever any Pokémon uses a dance move. Can overheal.
+Boosts this Pokémon's Attack and Sp. Atk by 30% in Rooms.
+Boosts this Pokémon's Attack and Sp. Atk by 30% in Rooms.
+This Pokémon's damaging attacks hit all other Pokémon on the field and always activate their random effects.
+This Pokémon's damaging attacks hit all other Pokémon on the field and always activate their random effects.
+This Pokémon heals by 1/5th HP whenever any Pokémon uses a dance move. This can overheal.
+This Pokémon heals by 1/5th HP whenever any Pokémon uses a dance move. This can overheal.
 This Pokémon's Speed is doubled while using light-based moves.
 This Pokémon's Speed is doubled while using light-based moves.
-Immune to Fighting-type moves and raises Attack and Sp. Atk instead.
+This Pokémon is immune to Fighting-type moves and raises Attack and Sp. Atk instead.
 免疫格鬥屬性技能，被格鬥屬性技能擊中時物攻和特攻增加1級。
 Boosts Defense by 20%. When this Pokémon takes its second physical hit from the same attacker, they become frostbitten.
 Boosts Defense by 20%. When this Pokémon takes its second physical hit from the same attacker, they become frostbitten.
-Has a 30% chance to frostbite targets when using special moves.
+This Pokémon's special moves have a 30% chance to frostbite targets.
 使用特殊技能時，30%概率使對方凍傷。
-Raises Speed whenever any Pokémon uses a dance move.
+Raises this Pokémon's Speed whenever any Pokémon uses a dance move.
 任何精靈使用舞蹈類技能時，都會增加其速度。
-Physical moves have a 30% chance to frostbite targets.
+This Pokémon's physical moves have a 30% chance to frostbite targets.
 使用物理技能時，30%概率使對方凍傷。
-After knocking out any Pokémon with Waterfall, transforms into its Rampage form. Ability becomes Juggernaut.
+After this Pokémon knocks out any Pokémon with Waterfall, transforms into its Rampage form. Ability becomes Juggernaut.
 當使用攀瀑擊倒對手後，會變成暴走形態，特性變為破格。
 Boosts move damage by 50% while it has a non-volatile status condition. It suffers double effect from such status conditions.
 處於穩定性異常時，技能傷害增加50%，但是它會受到該異常的雙倍效果。
 Traps foes with non-volatile status conditions.
 困住處於穩定性異常的對手。
-It changes form to match the move it selected.
+This Pokémon changes form to match the move it selected.
 根據使用的技能切換自身的狀態。
-Boosts Sp. Atk and Speed by 30% in rainstorm.
+Boosts this Pokémon's Sp. Atk and Speed by 30% in rainstorm.
 雨天時，特攻和速度增加30%。
-Can hold two different items, but drops one when swapping out.
-Can hold two different items, but drops one when swapping out.
-Its attacks are critical against frostbitten targets.
+This Pokémon can hold two different items, but drops one when swapping out.
 攻擊陷入凍傷的對手時必定會擊中要害。
-Boosts Sp. Atk by 75%, but this Pokémon becomes frostbitten after attacking.
+This Pokémon's attacks are critical against frostbitten targets.
 特攻增加75%，但攻擊後會使自己凍傷。
-Immune to Fire- and Electric-type moves and raises Attack and Sp. Atk by two steps instead.
-Immune to Fire- and Electric-type moves and raises Attack and Sp. Atk by two steps instead.
-Immune to Ice-type moves and raises Attack and Sp. Atk instead.
-Immune to Ice-type moves and raises Attack and Sp. Atk instead.
-When hit with an attack, gains that attack's type.
-When hit with an attack, gains that attack's type.
-When hit with a physical move, traps and binds the attacker for three turns. Fails on turns the user switched in.
-When hit with a physical move, traps and binds the attacker for three turns. Fails on turns the user switched in.
+Boosts this Pokémon's Sp. Atk by 75%, but it becomes frostbitten after attacking.
+Boosts this Pokémon's Sp. Atk by 75%, but it becomes frostbitten after attacking.
+This Pokémon is immune to Fire- and Electric-type moves and raises Attack and Sp. Atk by two steps instead.
+This Pokémon is immune to Fire- and Electric-type moves and raises Attack and Sp. Atk by two steps instead.
+This Pokémon is immune to Ice-type moves and raises Attack and Sp. Atk instead.
+This Pokémon is immune to Ice-type moves and raises Attack and Sp. Atk instead.
+When this Pokémon is hit with an attack, gains that attack's type.
+When this Pokémon is hit with an attack, gains that attack's type.
+When this Pokémon is hit with a physical move, traps and binds the attacker for three turns. Fails on turns it switched in.
+When this Pokémon is hit with a physical move, traps and binds the attacker for three turns. Fails on turns it switched in.
 Using or being hit by a physical move leaves a rock on the field. Status moves collect them, healing by 1/4th each.
 使用物理技能攻擊或被物理攻擊命中時，將留下一塊石頭。能力發生變化時將拾起石塊，每塊恢復25%HP。
-Changes to the form of your choosing after switching out.
+This Pokémon changes to the form of your choosing after switching out.
 替換後可以選擇一個形態並變成那個形態。
-Upon entry, creates a Substitute from 1/4th of its HP.
+Upon entry, this Pokémon creates a Substitute from 1/4th of its HP.
 進入戰鬥後使用25%HP製造一個替身。
-When hit with a special move, hits back instantly with Breach.
+When this Pokémon is hit with a special move, hits back instantly with Breach.
 被特殊技能擊中時，會立即使用潮汐一擊進行反擊。
 While a Foretelling move is waiting to hit, this Pokémon takes 25% less damage.
 While a Foretelling move is waiting to hit, this Pokémon takes 25% less damage.
@@ -43538,23 +43570,23 @@ Powers up this Pokémon's Dark-type moves by 50% in sandstorm.
 在沙暴中，精靈的惡系技能威力增加50%。
 While this Pokémon is below half health, its attacks poisons those hit.
 當精靈的HP低於一半時，其攻擊會使被擊中的目標中毒。
-Takes 30% less move damage if a Tailwind is blowing.
+This Pokémon takes 30% less move damage if a Tailwind is blowing.
 在開啟順風時，受到技能的傷害減小30%。
-Boosts Attack and Sp. Atk after knocking out any Pokémon.
+Raises this Pokémon's Attack and Sp. Atk after knocking out any Pokémon.
 擊倒任意精靈後，增加雙攻1級。
-On the first turn, its attacks burn the target.
+On the first turn, this Pokémon's attacks burn the target.
 第1回合的攻擊會使對方燒傷。
-Has a 30% chance to leech targets when using physical moves.
-Has a 30% chance to leech targets when using physical moves.
-After knocking out any Pokémon, summons hail for four turns.
-After knocking out any Pokémon, summons hail for four turns.
+This Pokémon's physical moves have a 30% chance to leech targets.
+This Pokémon's physical moves have a 30% chance to leech targets.
+After this Pokémon knocks out any Pokémon, summons hail for four turns.
+After this Pokémon knocks out any Pokémon, summons hail for four turns.
 Immune to non-volatile status conditions. In sandstorm, powers up Rock-type moves by 50% and deals 1/6th max HP when hit.
 Immune to non-volatile status conditions. In sandstorm, powers up Rock-type moves by 50% and deals 1/6th max HP when hit.
-Immune to Bug-type moves and raises Speed instead.
+This Pokémon is immune to Bug-type moves and raises Speed instead.
 對蟲屬性技能免疫，被蟲屬性技能攻擊時，速度增加1級。
 Prevents Bug- or Poison-type moves during moonglow.
 在月輝天氣中，免疫蟲、毒屬性技能。
-Boosts Attack by 50%, but physical moves deal 25% damage back as recoil.
+Boosts this Pokémon's Attack by 50%, but physical moves deal 25% damage back as recoil.
 物攻增加50%，但使用物理技能時會造成25%的反傷。
 33% of all move damage taken by this Pokémon is instead taken at the end of the next turn.
 精靈受到的所有技能傷害的33%會在下1回合結束時再承受。
@@ -43570,116 +43602,112 @@ Prevents Water- or Grass-type moves during sandstorm.
 在沙暴天氣中使水、草屬性的技能失效。
 Enemies which swap in take damage equal to 1/8th their HP.
 換人入場的對手將會受到其1/8最大HP的傷害。
-Light moves hit a second time for 33% damage if this Pokémon is protected by a screen.
-Light moves hit a second time for 33% damage if this Pokémon is protected by a screen.
-At the end of each turn, its Sp. Atk is lowered. Then, you choose to raise its Speed or heal it for 1/5th HP.
+This Pokémon's light moves hit a second time for 33% damage if it is protected by a screen.
+This Pokémon's light moves hit a second time for 33% damage if it is protected by a screen.
+At the end of each turn, this Pokémon's Sp. Atk is lowered. Then, you choose to raise its Speed or heal it for 1/5th HP.
 每回合結束時特攻減小，但會增加其速度或治療20%HP。
 This Pokémon gains an extra turn whenever it gains a non-volatile status condition or becomes trapped.
 This Pokémon gains an extra turn whenever it gains a non-volatile status condition or becomes trapped.
 When this Pokémon flinches a target that has already moved, it will flinch next turn.
 When this Pokémon flinches a target that has already moved, it will flinch next turn.
-On the first turn, its attacks numb the target.
+On the first turn, this Pokémon's attacks numb the target.
 出場的第1回合的攻擊會使目標麻痺。
 While Gravity is active, deals damage to all foes. While this Pokémon is active, Gravity does not decay.
 While Gravity is active, deals damage to all foes. While this Pokémon is active, Gravity does not decay.
-After knocking out any Pokémon, raises its Attack and Defense.
+Raises this Pokémon's Attack and Defense after knocking out any Pokémon.
 擊敗任意精靈後，增加物攻和物防1級。
-Reduces move damage taken by 50% when HP is full. Can't be dizzied.
+This Pokémon takes 50% less move damage when HP is full. Can't be dizzied.
 滿HP時受到技能傷害減小50%，且不會陷入混亂。
-Deals 50% more damage to targets who have already taken damage this turn.
+Reduces the damage of each hit against this Pokémon by an amount equal to its level.
 對於本回合受到過傷害的目標，造成的傷害增加50%。
-Reduces the damage of each hit against it by an amount equal to its level.
-減小等同於等級數的每次受到的傷害。
-Immune to Dragon-type moves. Deals double damage to Dragon-types.
+This Pokémon is immune to Dragon-type moves. Deals double damage to Dragon-types.
 免疫龍屬性技能，且對龍屬性造成雙倍傷害。
-Upon entry during eclipse, lowers foe's Attack and Sp. Atk by two steps.
+Upon entry during eclipse, lowers each near foe's Attack and Sp. Atk by two steps.
 在日食入場時，減小對手的物攻和特攻2級。
-Raises Sp. Atk by two steps whenever any battler falls asleep.
+Raises this Pokémon's Sp. Atk by two steps whenever any battler falls asleep.
 每當有一隻精靈在戰鬥中陷入睡眠，大幅度增加自身特攻。
-If an attack lowers its HP below half, the attacker becomes drowsy.
+If an attack lowers this Pokémon's HP below half, the attacker becomes drowsy.
 如果攻擊將對手的HP削減到一半或更低，使其進入瞌睡狀態。
 Move damage that's decreased by rainstorm is decreased twice as much.
 暴雨天減小技能傷害的效果加倍。
 Creates Grey Mist for three turns upon entry.
 進入戰場時，製造持續3回合的灰霧。
-After knocking out any Pokémon, summons sandstorm for four turns.
-After knocking out any Pokémon, summons sandstorm for four turns.
-Speed is doubled on the first turn.
+After this Pokémon knocks out any Pokémon, summons sandstorm for four turns.
+After this Pokémon knocks out any Pokémon, summons sandstorm for four turns.
+This Pokémon's Speed is doubled on the first turn.
 出場的第1回合速度翻倍。
-Whenever it uses a status move, becomes energized, doubling the power of its next Electric-type attack.
+Whenever this Pokémon uses a status move, becomes energized, doubling the power of its next Electric-type attack.
 使用變化類技能時，進入充電狀態。
-Boosts power of this Pokémon's sound-based moves by 50%.
+Boosts the power of this Pokémon's sound-based moves by 50%.
 精靈聲音類技能的威力增加50%。
 In sandstorm, this Pokémon's Attack is boosted by 30%.
 在沙暴中，精靈的物攻增加30%。
-Repeats another Pokémon's sound and pulse moves immediately at 50% power.
+This Pokémon repeats another Pokémon's sound and pulse moves immediately at 50% power.
 立即以50%的威力重複另一隻精靈的聲音類或者脈衝類技能。
 This Pokémon and its allies are protected from flinching, Intimidate, Fascinate, and Frustrate.
 自身及其同伴受到保護，不會受到畏縮、威嚇、震懾和阻撓的影響。
-Boosts the power of pulse moves by 30%.
-Boosts the power of pulse moves by 30%.
-Uses Lightning Dance if an attack lowers its HP below half.
+Boosts the power of this Pokémon's pulse moves by 30%.
+Boosts the power of this Pokémon's pulse moves by 30%.
+This Pokémon uses Lightning Dance if an attack lowers its HP below half.
 被攻擊使自身HP降到一半或更低，會使用閃電舞。
 Upon entry, creates an Emotion Room for four turns, which swaps each Pokémon's ability to its other ability each turn.
 出場時，創建一個持續4回合的情感空間，在該空間下，精靈每回合都會切換自身的特性。
 When a foe switches to replace a fainted Pokémon, gives information about the switch and lets you switch beforehand.
 When a foe switches to replace a fainted Pokémon, gives information about the switch and lets you switch beforehand.
-Can't be numbed, waterlogged, or have its Speed reduced.
-Can't be numbed, waterlogged, or have its Speed reduced.
-This Pokémon's moves have priority against single targets with increased stats.
-This Pokémon's moves have priority against single targets with increased stats.
+This Pokémon can't be numbed, waterlogged, or have its Speed lowered.
+This Pokémon can't be numbed, waterlogged, or have its Speed lowered.
+This Pokémon's moves have +1 priority against single targets with increased stats.
+This Pokémon's moves have +1 priority against single targets with increased stats.
 When this Pokémon is using a status move that targets allies, the ally receives the Eon Dew, replacing their existing item.
 When this Pokémon is using a status move that targets allies, the ally receives the Eon Dew, replacing their existing item.
 Eclipse counts down twice as quickly.
 Eclipse counts down twice as quickly.
-Powers up Psychic-type moves by 50%.
-Powers up Psychic-type moves by 50%.
+This Pokémon's Psychic-type moves deal 50% more damage.
+This Pokémon's Psychic-type moves deal 50% more damage.
 This Pokémon's Fighting-type attacks become spread and deal 35% more damage.
 This Pokémon's Fighting-type attacks become spread and deal 35% more damage.
 Changes weather to Star Storm. Damages and increases HP-fraction damage by 50%. Lingers for three turns after leaving.
 Changes weather to Star Storm. Damages and increases HP-fraction damage by 50%. Lingers for three turns after leaving.
-Takes half damage from Psychic- and Ghost-type attacks.
-Takes half damage from Psychic- and Ghost-type attacks.
-Cannot enter battle unless all party members are below half HP. Upon entry, transforms into Meteoric Form.
-Cannot enter battle unless all party members are below half HP. Upon entry, transforms into Meteoric Form.
-Boosts Speed by 40% but this Pokémon is locked into the first move they use.
-Boosts Speed by 40% but this Pokémon is locked into the first move they use.
-Powers up super-effective or hyper-effective moves by 30%.
+This Pokémon takes half damage from Psychic- and Ghost-type attacks.
+This Pokémon takes half damage from Psychic- and Ghost-type attacks.
+This Pokémon cannot enter battle unless all party members are below half HP. Upon entry, transforms into Meteoric Form.
+This Pokémon cannot enter battle unless all party members are below half HP. Upon entry, transforms into Meteoric Form.
+Boosts this Pokémon's Speed by 40% but it's locked into the first move it uses.
+Boosts this Pokémon's Speed by 40% but it's locked into the first move it uses.
 Upon entry, this Pokémon heals itself for 1/4th max HP. This can overheal.
 Upon entry, this Pokémon heals itself for 1/4th max HP. This can overheal.
-Upon entry, this Pokémon heals itself for 1/4th max HP. This can overheal.
-Increases Attack by 50%, but this Pokémon is hurt for 1/10th HP each turn.
-Increases Attack by 50%, but this Pokémon is hurt for 1/10th HP each turn.
-Increases Sp. Atk by 50%, but this Pokémon is hurt for 1/10th HP each turn.
-Increases Sp. Atk by 50%, but this Pokémon is hurt for 1/10th HP each turn.
-Heals by 1/8th of its max HP each turn if in eclipse.
-Heals by 1/8th of its max HP each turn if in eclipse.
-Boosts the power of kick and light moves by 50%, but this Pokémon is hurt for 1/10th HP each turn.
-Boosts the power of kick and light moves by 50%, but this Pokémon is hurt for 1/10th HP each turn.
-Upon entry, gains your choice of Fighting-, Dark-, or Fairy-type.
-Upon entry, gains your choice of Fighting-, Dark-, or Fairy-type.
-Upon entry, lowers the foe's Sp. Atk stat by two steps.
-Upon entry, lowers the foe's Sp. Atk stat by two steps.
-Can hold two different items, if one is clothing and the other is not.
-Can hold two different items, if one is clothing and the other is not.
-Raises all of its stats whenever it knocks out a Pokémon with a critical hit.
-Raises all of its stats whenever it knocks out a Pokémon with a critical hit.
+Increases this Pokémon's Attack by 50%, but it is hurt for 1/10th HP each turn.
+Increases this Pokémon's Attack by 50%, but it is hurt for 1/10th HP each turn.
+Increases this Pokémon's Sp. Atk by 50%, but it is hurt for 1/10th HP each turn.
+Increases this Pokémon's Sp. Atk by 50%, but it is hurt for 1/10th HP each turn.
+This Pokémon heals by 1/8th of its max HP each turn if in eclipse.
+This Pokémon heals by 1/8th of its max HP each turn if in eclipse.
+Boosts the power of this Pokémon's kick and light moves by 50%, but it is hurt for 1/10th HP each turn.
+Boosts the power of this Pokémon's kick and light moves by 50%, but it is hurt for 1/10th HP each turn.
+Upon entry, this Pokémon gains your choice of Fighting-, Dark-, or Fairy-type.
+Upon entry, this Pokémon gains your choice of Fighting-, Dark-, or Fairy-type.
+Upon entry, lowers each near foe's Sp. Atk by two steps.
+Upon entry, lowers each near foe's Sp. Atk by two steps.
+This Pokémon can hold two different items, if one is clothing and the other is not.
+This Pokémon can hold two different items, if one is clothing and the other is not.
+Raises all of this Pokémon's stats whenever it knocks out a Pokémon with a critical hit.
+Raises all of this Pokémon's stats whenever it knocks out a Pokémon with a critical hit.
 After attacking any foe, this Pokémon immediately uses Rest.
 After attacking any foe, this Pokémon immediately uses Rest.
-Takes half damage from Ice- and Flying-type attacks.
-Takes half damage from Ice- and Flying-type attacks.
-When attacked with a special move, inflicts 1/8th max HP damage on the attacker.
-When attacked with a special move, inflicts 1/8th max HP damage on the attacker.
-Boosts Attack by 75%, but this Pokémon becomes burned after attacking.
-Boosts Attack by 75%, but this Pokémon becomes burned after attacking.
-During eclipse, gets a 30% boost to Sp. Atk.
-During eclipse, gets a 30% boost to Sp. Atk.
+This Pokémon takes half damage from Ice- and Flying-type attacks.
+This Pokémon takes half damage from Ice- and Flying-type attacks.
+When this Pokémon is attacked with a special move, inflicts 1/8th max HP damage on the attacker.
+When this Pokémon is attacked with a special move, inflicts 1/8th max HP damage on the attacker.
+Boosts this Pokémon's Attack by 75%, but it becomes burned after attacking.
+Boosts this Pokémon's Attack by 75%, but it becomes burned after attacking.
+During eclipse, this Pokémon's Sp. Atk is boosted by 30%.
+During eclipse, this Pokémon's Sp. Atk is boosted by 30%.
 Double this Pokémon's Speed if any enemy is below half health.
 Double this Pokémon's Speed if any enemy is below half health.
-Takes 30% less damage in a rainstorm.
-Takes 30% less damage in a rainstorm.
-Pulse moves multi-hit three to five times at 30% power.
-Pulse moves multi-hit three to five times at 30% power.
+This Pokémon takes 30% less move damage in a rainstorm.
+This Pokémon takes 30% less move damage in a rainstorm.
+This Pokémon's pulse moves multi-hit three to five times at 30% power.
+This Pokémon's pulse moves multi-hit three to five times at 30% power.
 While this Pokémon is on the field, all attacks restore their user's HP by 30% of damage dealt.
 While this Pokémon is on the field, all attacks restore their user's HP by 30% of damage dealt.
 While this Pokémon is on the field, all healing is boosted by 20% and can overheal.
@@ -43688,72 +43716,72 @@ This Pokémon is also Fire-type.
 This Pokémon is also Fire-type.
 Boosts Sp. Def by 20%. When this Pokémon takes its second special hit from the same attacker, they become burned.
 Boosts Sp. Def by 20%. When this Pokémon takes its second special hit from the same attacker, they become burned.
-Heals 1/16th HP every turn. Protected from being numbed or waterlogged.
-Heals 1/16th HP every turn. Protected from being numbed or waterlogged.
+This Pokémon heals 1/16th HP every turn. Protected from being numbed or waterlogged.
+This Pokémon heals 1/16th HP every turn. Protected from being numbed or waterlogged.
 Heals 1/8th HP in sunshine, 1/4th when hit by Fire-type moves. Loses 1/8th in rainstorm, Water-type moves do 25% more.
 Heals 1/8th HP in sunshine, 1/4th when hit by Fire-type moves. Loses 1/8th in rainstorm, Water-type moves do 25% more.
-At the end of every turn, each Pokémon takes 1/8th HP damage. This is treated as Fire-type.
-At the end of every turn, each Pokémon takes 1/8th HP damage. This is treated as Fire-type.
-Immune to Fire-type moves and raises Attack and Sp. Atk instead.
-Immune to Fire-type moves and raises Attack and Sp. Atk instead.
-Powers up priority moves by 30%.
-Powers up priority moves by 30%.
+At the end of each turn, each Pokémon takes 1/8th HP damage. This is treated as Fire-type.
+At the end of each turn, each Pokémon takes 1/8th HP damage. This is treated as Fire-type.
+This Pokémon is immune to Fire-type moves and raises Attack and Sp. Atk instead.
+This Pokémon is immune to Fire-type moves and raises Attack and Sp. Atk instead.
+Boosts the power of this Pokémon's priority moves by 30%.
+Boosts the power of this Pokémon's priority moves by 30%.
 Upon entry, summons Natural Protection for eight turns.
 Upon entry, summons Natural Protection for eight turns.
-On the first turn, its attacks frostbite the target.
-On the first turn, its attacks frostbite the target.
+On the first turn, this Pokémon's attacks frostbite the target.
+On the first turn, this Pokémon's attacks frostbite the target.
 Attacks this Pokémon uses that don't share a type with it are boosted by 30%.
 Attacks this Pokémon uses that don't share a type with it are boosted by 30%.
-Grows at the end of each turn, slowing down but improving other stats.
-Grows at the end of each turn, slowing down but improving other stats.
+This Pokémon grows at the end of each turn, slowing down but improving other stats.
+This Pokémon grows at the end of each turn, slowing down but improving other stats.
 Doubles this Pokémon's Attack, but becomes dizzy after attacking.
 Doubles this Pokémon's Attack, but becomes dizzy after attacking.
 Upon entry, summons a Cruel Cocoon on this Pokémon's side for six turns.
 Upon entry, summons a Cruel Cocoon on this Pokémon's side for six turns.
-Hits opponent with Gust when switched out.
-Hits opponent with Gust when switched out.
-Immune to Bug-type moves and raises Attack and Sp. Atk instead.
-Immune to Bug-type moves and raises Attack and Sp. Atk instead.
+This Pokémon hits the closest opponent with Gust when switched out.
+This Pokémon hits the closest opponent with Gust when switched out.
+This Pokémon is immune to Bug-type moves and raises Attack and Sp. Atk instead.
+This Pokémon is immune to Bug-type moves and raises Attack and Sp. Atk instead.
 Upon entry, summons a Misdirecting Fog on this Pokémon's side for six turns.
 Upon entry, summons a Misdirecting Fog on this Pokémon's side for six turns.
-Raises Speed by two steps after knocking out any Pokémon.
-Raises Speed by two steps after knocking out any Pokémon.
-Immune to Psychic-type moves and raises Attack and Sp. Atk instead.
-Immune to Psychic-type moves and raises Attack and Sp. Atk instead.
+Raises this Pokémon's Speed by two steps after knocking out any Pokémon.
+Raises this Pokémon's Speed by two steps after knocking out any Pokémon.
+This Pokémon is immune to Psychic-type moves and raises Attack and Sp. Atk instead.
+This Pokémon is immune to Psychic-type moves and raises Attack and Sp. Atk instead.
 Doubles this Pokémon's Speed in Rooms.
 Doubles this Pokémon's Speed in Rooms.
-Foretelling moves also hit for half power on the turn they are used.
-Foretelling moves also hit for half power on the turn they are used.
-Take 30% less damage from attacks on turns when it hasn't moved yet.
-Take 30% less damage from attacks on turns when it hasn't moved yet.
+This Pokémon's foretelling moves also hit for half power on the turn they are used.
+This Pokémon's foretelling moves also hit for half power on the turn they are used.
+This Pokémon takes 30% less move damage on turns when it hasn't moved yet.
+This Pokémon takes 30% less move damage on turns when it hasn't moved yet.
 Raises other allies' Speed by two steps upon entry.
 Raises other allies' Speed by two steps upon entry.
-This Pokémon changes type to that of the move it's about to use. However, it's 20% less accurate.
-This Pokémon changes type to that of the move it's about to use. However, it's 20% less accurate.
-Counts as every tribe.
-Counts as every tribe.
-After using a biting move, lowers the target's highest attacking stat by two steps.
-After being attacked with a special move, hits back with that same move.
-After being attacked with a special move, hits back with that same move.
-After being attacked with a special move, hits back with that same move.
-Boosts Attack and Speed by 30% in hail.
-Boosts Attack and Speed by 30% in hail.
-Summons a hail for four turns when hit by an attack.
-Summons a hail for four turns when hit by an attack.
-Upon entry, lowers the foe's Speed stat by two steps.
-Upon entry, lowers the foe's Speed stat by two steps.
-Boosts move damage by 50%, but lowers the attacking stat that was used by two steps.
-Boosts move damage by 50%, but lowers the attacking stat that was used by two steps.
-Immune to Fire-type and Ice-type moves.
-Immune to Fire-type and Ice-type moves.
-Doubled Attack during the turn of a Full Moon.
-Doubled Attack during the turn of a Full Moon.
-Random added effects of wind-based moves are +50% more likely to occur.
-Random added effects of wind-based moves are +50% more likely to occur.
-Boosts the power of wind-based moves by 50%.
-Boosts the power of wind-based moves by 50%.
-After knocking out any Pokémon, summons rainstorm for four turns.
-After knocking out any Pokémon, summons rainstorm for four turns.
+This Pokémon changes type to that of the move it's about to use. However, it lowers Accuracy by 20%.
+This Pokémon changes type to that of the move it's about to use. However, it lowers Accuracy by 20%.
+This Pokémon counts as every tribe.
+This Pokémon counts as every tribe.
+After this Pokémon uses a biting move, lowers the target's highest attacking stat by two steps.
+After this Pokémon uses a biting move, lowers the target's highest attacking stat by two steps.
+After this Pokémon is attacked with a special move, hits back with that same move.
+After this Pokémon is attacked with a special move, hits back with that same move.
+Boosts this Pokémon's Attack and Speed by 30% in hail.
+Boosts this Pokémon's Attack and Speed by 30% in hail.
+Summons hail for four turns when hit by an attack.
+Summons hail for four turns when hit by an attack.
+Upon entry, lowers each near foe's Speed by two steps.
+Upon entry, lowers each near foe's Speed by two steps.
+Boosts this Pokémon's move damage by 50%, but lowers the attacking stat that was used by two steps.
+Boosts this Pokémon's move damage by 50%, but lowers the attacking stat that was used by two steps.
+This Pokémon is immune to Fire-type and Ice-type moves.
+This Pokémon is immune to Fire-type and Ice-type moves.
+Doubles this Pokémon's Attack during the turn of a Full Moon.
+Doubles this Pokémon's Attack during the turn of a Full Moon.
+This Pokémon's random added effects of wind-based attacks are +50% more likely to occur.
+This Pokémon's random added effects of wind-based attacks are +50% more likely to occur.
+Boosts the power of this Pokémon's wind-based moves by 50%.
+Boosts the power of this Pokémon's wind-based moves by 50%.
+After this Pokémon knocks out any Pokémon, summons rainstorm for four turns.
+After this Pokémon knocks out any Pokémon, summons rainstorm for four turns.
 Foes that become numbed are severely so. This Pokémon's Flying-type moves have a 30% chance to severely numb.
 Foes that become numbed are severely so. This Pokémon's Flying-type moves have a 30% chance to severely numb.
 Completely protects allies from foes' spread moves.
@@ -43762,32 +43790,32 @@ Turns the held item of a Pokémon it hits into scattered gold coins for you to t
 Turns the held item of a Pokémon it hits into scattered gold coins for you to take.
 Foes that become frostbitten are severely so. This Pokémon's Flying-type moves have a 30% chance to severely frostbite.
 Foes that become frostbitten are severely so. This Pokémon's Flying-type moves have a 30% chance to severely frostbite.
-Immune to Fire-type moves and raises Defense and Sp. Def instead.
-Immune to Fire-type moves and raises Defense and Sp. Def instead.
-Random added effects of bite attacks are +50% more likely to occur.
-Random added effects of bite attacks are +50% more likely to occur.
-Draining moves deal 30% more damage. Can overheal when draining.
-Draining moves deal 30% more damage. Can overheal when draining.
+This Pokémon is immune to Fire-type moves and raises Defense and Sp. Def instead.
+This Pokémon is immune to Fire-type moves and raises Defense and Sp. Def instead.
+This Pokémon's random added effects of biting attacks are +50% more likely to occur.
+This Pokémon's random added effects of biting attacks are +50% more likely to occur.
+This Pokémon's draining moves deal 30% more damage. Can overheal when draining.
+This Pokémon's draining moves deal 30% more damage. Can overheal when draining.
 This Pokémon's Speed is doubled while using wind-based moves.
 This Pokémon's Speed is doubled while using wind-based moves.
-Eats pinch berries earlier than normal. Gets a random pinch berry at the end of each turn if it has no item.
-Eats pinch berries earlier than normal. Gets a random pinch berry at the end of each turn if it has no item.
+This Pokémon eats pinch berries earlier than normal. Gets a random pinch berry at the end of each turn if it has no item.
+This Pokémon eats pinch berries earlier than normal. Gets a random pinch berry at the end of each turn if it has no item.
 While this Pokémon is on the field, super-effective or hyper-effective moves are boosted by 50%.
 While this Pokémon is on the field, super-effective or hyper-effective moves are boosted by 50%.
 Upon entry, intensifies gravity for four turns.
 Upon entry, intensifies gravity for four turns.
 Intensifies gravity for four turns when hit by an attack.
 Intensifies gravity for four turns when hit by an attack.
-Moves that trap and bind the opponent deal 50% more damage on the initial hit.
-Moves that trap and bind the opponent deal 50% more damage on the initial hit.
-Raises Sp. Def when hit by an attack.
-Raises Sp. Def when hit by an attack.
-Raises Attack and Sp. Atk whenever any Pokémon uses a dance move.
-Raises Attack and Sp. Atk whenever any Pokémon uses a dance move.
-Heals 1/16th HP every turn. Protected from being poisoned.
-Heals 1/16th HP every turn. Protected from being poisoned.
-When hit with an attacking move, hits back instantly with Mega Punch.
-When hit with an attacking move, hits back instantly with Mega Punch.
+This Pokémon's moves that trap and bind the opponent deal 50% more damage on the initial hit.
+This Pokémon's moves that trap and bind the opponent deal 50% more damage on the initial hit.
+Raises this Pokémon's Sp. Def when hit by an attack.
+Raises this Pokémon's Sp. Def when hit by an attack.
+Raises this Pokémon's Attack and Sp. Atk whenever any Pokémon uses a dance move.
+Raises this Pokémon's Attack and Sp. Atk whenever any Pokémon uses a dance move.
+This Pokémon heals 1/16th HP every turn. Protected from being poisoned.
+This Pokémon heals 1/16th HP every turn. Protected from being poisoned.
+When this Pokémon is hit with an attacking move, hits back instantly with Mega Punch.
+When this Pokémon is hit with an attacking move, hits back instantly with Mega Punch.
 When suffering from recoil, this Pokémon cannot go below 1 HP.
 When suffering from recoil, this Pokémon cannot go below 1 HP.
 During hail, this Pokémon takes 50% less move damage, but its Speed is halved.
@@ -43798,10 +43826,10 @@ This Pokémon deals 30% more damage with "two to five" multi-hit moves and moves
 This Pokémon deals 30% more damage with "two to five" multi-hit moves and moves with less than 100% accuracy.
 Summons eclipse for four turns upon entry.
 Summons eclipse for four turns upon entry.
-Deals 30% more move damage to Pokémon that are taller than it.
-Deals 30% more move damage to Pokémon that are taller than it.
-Its attacks are critical against burned targets.
-Its attacks are critical against burned targets.
+This Pokémon deals 30% more move damage to Pokémon that are taller than it.
+This Pokémon deals 30% more move damage to Pokémon that are taller than it.
+This Pokémon's attacks are critical against burned targets.
+This Pokémon's attacks are critical against burned targets.
 While this Pokémon is on the field, not-very-effective or barely-effective moves are boosted by 50%.
 While this Pokémon is on the field, not-very-effective or barely-effective moves are boosted by 50%.
 When this Pokémon gains a non-volatile status condition, its Speed is raised by three steps.
@@ -43810,26 +43838,26 @@ This Pokémon is also Ghost-type.
 This Pokémon is also Ghost-type.
 Doubles this Pokémon's Sp. Atk, but becomes dizzy after attacking.
 Doubles this Pokémon's Sp. Atk, but becomes dizzy after attacking.
-Immune to Fairy-type moves and restores 25% of max HP instead. This can overheal.
-Immune to Fairy-type moves and restores 25% of max HP instead. This can overheal.
-Immune to Dark-type moves and boosts Attack and Sp. Atk instead.
-Immune to Dark-type moves and boosts Attack and Sp. Atk instead.
+This Pokémon is immune to Fairy-type moves and restores 25% of max HP instead. This can overheal.
+This Pokémon is immune to Fairy-type moves and restores 25% of max HP instead. This can overheal.
+This Pokémon is immune to Dark-type moves and boosts Attack and Sp. Atk instead.
+This Pokémon is immune to Dark-type moves and boosts Attack and Sp. Atk instead.
 Changes the weather to Ice Age, which damages and prevents healing. Lingers for three turns after leaving.
 Changes the weather to Ice Age, which damages and prevents healing. Lingers for three turns after leaving.
-Heals by 1/8th of its max HP each turn if in sunshine.
-Heals by 1/8th of its max HP each turn if in sunshine.
+This Pokémon heals by 1/8th of its max HP each turn if in sunshine.
+This Pokémon heals by 1/8th of its max HP each turn if in sunshine.
 Doubles this Pokémon's Sp. Def in sunshine.
 Doubles this Pokémon's Sp. Def in sunshine.
-Boosts the power of kicking moves by 30%. Immune to hazards.
-Boosts the power of kicking moves by 30%. Immune to hazards.
-Can hold two different items, if both are Herbs.
-Can hold two different items, if both are Herbs.
-Turns to Finale Form when only unfainted on team. Ability becomes Inner Focus.
-Turns to Finale Form when only unfainted on team. Ability becomes Inner Focus.
-After switching in for a fainted ally, using a status move and knocking out a foe, heals to full and transforms.
-After switching in for a fainted ally, using a status move and knocking out a foe, heals to full and transforms.
-Has Judgment as its 5th move.
-Has Judgment as its 5th move.
+Boosts the power of this Pokémon's kicking moves by 30%. Immune to hazards.
+Boosts the power of this Pokémon's kicking moves by 30%. Immune to hazards.
+This Pokémon can hold two different items, if both are Herbs.
+This Pokémon can hold two different items, if both are Herbs.
+This Pokémon turns into Finale Form when it's the last unfainted on the team. Ability becomes Inner Focus.
+This Pokémon turns into Finale Form when it's the last unfainted on the team. Ability becomes Inner Focus.
+After switching in for a fainted ally, using a status move and knocking out a foe, this Pokémon heals to full and transforms.
+After switching in for a fainted ally, using a status move and knocking out a foe, this Pokémon heals to full and transforms.
+This Pokémon has Judgment as its 5th move.
+This Pokémon has Judgment as its 5th move.
 This Pokémon and its allies are immune to weather downsides.
 This Pokémon and its allies are immune to weather downsides.
 When this Pokémon's attacks deal less than 50% of the target's max HP, this Pokémon switches out.
@@ -43838,52 +43866,50 @@ Powers up Bug-type moves of itself and its allies by 50%.
 Powers up Bug-type moves of itself and its allies by 50%.
 Upon entry, heals self and allies for 25% of their max health.
 Upon entry, heals self and allies for 25% of their max health.
-Powers up recoil and sound moves by 30%.
-Powers up recoil and sound moves by 30%.
+Boosts the power of this Pokémon's recoil and sound moves by 30%.
+Boosts the power of this Pokémon's recoil and sound moves by 30%.
 This Pokémon's Speed is doubled while using rampaging moves.
 This Pokémon's Speed is doubled while using rampaging moves.
 This Pokémon's Normal-type attacks become spread and drain 33% HP.
 This Pokémon's Normal-type attacks become spread and drain 33% HP.
-Raises Sp. Atk after knocking out any Pokémon.
-Raises Sp. Atk after knocking out any Pokémon.
-When hit by a move with 95 or more base power, hits back instantly with Nuzzle.
-When hit by a move with 95 or more base power, hits back instantly with Nuzzle.
-Immune to Steel-type moves and restores 25% of max HP instead.
-免疫鋼屬性技能，並且受到鋼屬性技能攻擊時會恢復最大HP的25%。
-Punches, Kicks, and Bites combo together to create special effects.
-Punches, Kicks, and Bites combo together to create special effects.
+When this Pokémon is hit by a move with 95 base power or more, hits back instantly with Nuzzle.
+When this Pokémon is hit by a move with 95 base power or more, hits back instantly with Nuzzle.
+This Pokémon is immune to Steel-type moves and restores 25% of max HP instead.
+This Pokémon is immune to Steel-type moves and restores 25% of max HP instead.
+This Pokémon's Punches, Kicks, and Bites combo together to create special effects.
+This Pokémon's Punches, Kicks, and Bites combo together to create special effects.
 Doubles this Pokémon's Speed. Dashes to avoid hazards upon entry.
 Doubles this Pokémon's Speed. Dashes to avoid hazards upon entry.
-It can avoid being knocked out by using its face. The face then melts.
-It can avoid being knocked out by using its face. The face then melts.
+This Pokémon can avoid being knocked out by using its face. The face then melts.
+This Pokémon can avoid being knocked out by using its face. The face then melts.
 Doubles this Pokémon's Sp. Def in hail.
 Doubles this Pokémon's Sp. Def in hail.
-During hail, it restores its HP by half the damage it deals with attacks.
-During hail, it restores its HP by half the damage it deals with attacks.
-Each turn, raises Speed by three steps and loses 1/8th max HP. If Speed was maxed, instead Speed and HP are reset.
-Each turn, raises Speed by three steps and loses 1/8th max HP. If Speed was maxed, instead Speed and HP are reset.
-Boosts Sp. Atk by 30% in moonglow.
-Boosts Sp. Atk by 30% in moonglow.
-Raises Speed by four steps when a stat is lowered by a foe.
-Raises Speed by four steps when a stat is lowered by a foe.
-Prevents stat steps from being lowered (except when self-inflicted). Protects from critical hits.
-Prevents stat steps from being lowered (except when self-inflicted). Protects from critical hits.
+During hail, this Pokémon restores its HP by half the damage it deals with attacks.
+During hail, this Pokémon restores its HP by half the damage it deals with attacks.
+Each turn, raises this Pokémon's Speed by three steps and loses 1/8th max HP. If Speed is maxed, Speed and HP are reset.
+Each turn, raises this Pokémon's Speed by three steps and loses 1/8th max HP. If Speed is maxed, Speed and HP are reset.
+Boosts this Pokémon's Sp. Atk by 30% in moonglow.
+Boosts this Pokémon's Sp. Atk by 30% in moonglow.
+Raises this Pokémon's Speed by four steps when a stat is lowered by a foe.
+Raises this Pokémon's Speed by four steps when a stat is lowered by a foe.
+Prevents this Pokémon's stat steps from being lowered (except when self-inflicted). Protects from critical hits.
+Prevents this Pokémon's stat steps from being lowered (except when self-inflicted). Protects from critical hits.
 Special attacks against this Pokémon raise its Speed by two steps but lower its Sp. Def.
 Special attacks against this Pokémon raise its Speed by two steps but lower its Sp. Def.
 Its same-type attack bonus is based on its party members rather than itself.
 Its same-type attack bonus is based on its party members rather than itself.
 When this Pokémon gains a non-volatile status condition, its Sp. Atk is raised by three steps.
 When this Pokémon gains a non-volatile status condition, its Sp. Atk is raised by three steps.
-Comes out disguised as the Pokémon in the party's last spot. While disguised, copies its ability.
-Comes out disguised as the Pokémon in the party's last spot. While disguised, copies its ability.
-After being attacked, gains immunity to that move's type but loses other morphed immunities.
-After being attacked, gains immunity to that move's type but loses other morphed immunities.
-Immune to Steel-type moves and raises Speed instead.
-Immune to Steel-type moves and raises Speed instead.
+This Pokémon comes out disguised as the Pokémon in the party's last spot. While disguised, copies its ability.
+This Pokémon comes out disguised as the Pokémon in the party's last spot. While disguised, copies its ability.
+After this Pokémon is being attacked, gains immunity to that move's type but loses other morphed immunities.
+After this Pokémon is being attacked, gains immunity to that move's type but loses other morphed immunities.
+This Pokémon is immune to Steel-type moves and raises Speed instead.
+This Pokémon is immune to Steel-type moves and raises Speed instead.
 Pokémon take damage from non-volatile status conditions even while switched out.
 Pokémon take damage from non-volatile status conditions even while switched out.
-On the first turn, its attacks jinx the target.
-On the first turn, its attacks jinx the target.
+On the first turn, this Pokémon's attacks jinx the target.
+On the first turn, this Pokémon's attacks jinx the target.
 This Pokémon is also Grass-type. When hit by an attack, the attacker's ability becomes Infected.
 This Pokémon is also Grass-type. When hit by an attack, the attacker's ability becomes Infected.
 Upon entry, blinds all foes.
@@ -43892,217 +43918,217 @@ Summons sunshine for four turns when hit by an attack.
 Summons sunshine for four turns when hit by an attack.
 This Pokémon deals 30% more move damage, but is continually Tormented.
 This Pokémon deals 30% more move damage, but is continually Tormented.
-Hits opponent with Covet when switched out.
-Hits opponent with Covet when switched out.
+This Pokémon hits the closest opponent with Covet when switched out.
+This Pokémon hits the closest opponent with Covet when switched out.
 Upon entry, creates an Insight Room for four turns, giving everyone a fifth move.
 Upon entry, creates an Insight Room for four turns, giving everyone a fifth move.
-Special moves have a 30% chance to poison targets.
-Special moves have a 30% chance to poison targets.
-Takes 30% less damage until the first time it uses an attacking move.
-Takes 30% less damage until the first time it uses an attacking move.
-If its stats would be changed, instead they're changed half as much in the opposite direction (rounded up).
-If its stats would be changed, instead they're changed half as much in the opposite direction (rounded up).
-At the beginning of each turn, gives clues about a foe's plan.
-At the beginning of each turn, gives clues about a foe's plan.
+This Pokémon's special moves have a 30% chance to poison targets.
+This Pokémon's special moves have a 30% chance to poison targets.
+This Pokémon takes 30% less damage until the first time it uses an attacking move.
+This Pokémon takes 30% less damage until the first time it uses an attacking move.
+If this Pokémon's stats would be changed, instead they're changed half as much in the opposite direction (rounded up).
+If this Pokémon's stats would be changed, instead they're changed half as much in the opposite direction (rounded up).
+At the beginning of each turn, this Pokémon gives clues about a foe's plan.
+At the beginning of each turn, this Pokémon gives clues about a foe's plan.
 This Pokémon gains the Electric-type in rainstorm.
 This Pokémon gains the Electric-type in rainstorm.
-Boosts the power of kicking moves by 30%.
-Boosts the power of kicking moves by 30%.
+Boosts the power of this Pokémon's kicking moves by 30%.
+Boosts the power of this Pokémon's kicking moves by 30%.
 Causes sandstorm to deal double damage and increase Sp. Def of Rock-types by 2.0x instead of 1.5x.
 Causes sandstorm to deal double damage and increase Sp. Def of Rock-types by 2.0x instead of 1.5x.
-Raises Attack by two steps after dealing not-very-effective or barely-effective damage.
-Raises Attack by two steps after dealing not-very-effective or barely-effective damage.
-Uses Wish after knocking out any Pokémon.
-Uses Wish after knocking out any Pokémon.
+Raises this Pokémon's Attack by two steps after it deals not-very-effective or barely-effective damage.
+Raises this Pokémon's Attack by two steps after it deals not-very-effective or barely-effective damage.
+This Pokémon uses Wish after knocking out any Pokémon.
+This Pokémon uses Wish after knocking out any Pokémon.
 This Pokémon's moves deal 20% more damage and ignore abilities that would affect them.
 This Pokémon's moves deal 20% more damage and ignore abilities that would affect them.
 The first time each turn this Pokémon consumes an item, it is passed to its ally, and vice versa.
 The first time each turn this Pokémon consumes an item, it is passed to its ally, and vice versa.
 If an attack lowers this Pokémon's HP below half, the attacker becomes jinxed.
 If an attack lowers this Pokémon's HP below half, the attacker becomes jinxed.
-After attacks, lower Attack and Sp. Atk by two steps, and raise Defense and Sp. Def by two steps. After status moves, do the opposite.
-After attacks, lower Attack and Sp. Atk by two steps, and raise Defense and Sp. Def by two steps. After status moves, do the opposite.
+After attacks, lower offensive- and raise defensive stats by two steps. After status moves, do the opposite.
+After attacks, lower offensive- and raise defensive stats by two steps. After status moves, do the opposite.
 Boosts Defense by 20%. When this Pokémon takes its second physical hit from the same attacker, they become leeched.
 Boosts Defense by 20%. When this Pokémon takes its second physical hit from the same attacker, they become leeched.
-Rather than take recoil damage, it swaps out, and its replacement takes that damage.
-Rather than take recoil damage, it swaps out, and its replacement takes that damage.
+Rather than take recoil damage, this Pokémon swaps out, and its replacement takes that damage.
+Rather than take recoil damage, this Pokémon swaps out, and its replacement takes that damage.
 Pokémon can't raise their stats. Pokémon that dance take damage equal to 1/4th their HP.
 Pokémon can't raise their stats. Pokémon that dance take damage equal to 1/4th their HP.
 After this Pokémon is hit with a super- or hyper-effective move, the attacker takes 33% of the damage dealt as recoil.
 After this Pokémon is hit with a super- or hyper-effective move, the attacker takes 33% of the damage dealt as recoil.
-Boosts the power of punching moves by 50%.
-Boosts the power of punching moves by 50%.
-At end of turn, regenerates its previously-used berry.
-At end of turn, regenerates its previously-used berry.
-Cannot take damage or be switched out. Hears Perish Song upon entry, ensuring its demise.
-Cannot take damage or be switched out. Hears Perish Song upon entry, ensuring its demise.
-On the first turn, its special attacks trap the target and damage it for three turns.
-On the first turn, its special attacks trap the target and damage it for three turns.
-The user's dance moves have increased priority.
-The user's dance moves have increased priority.
-Boosts power of sound-based moves by 30%. After using a sound move, all enemy attacks target this Pokémon this turn.
-Boosts power of sound-based moves by 30%. After using a sound move, all enemy attacks target this Pokémon this turn.
+Boosts the power of this Pokémon's punching moves by 50%.
+Boosts the power of this Pokémon's punching moves by 50%.
+At the end of each turn, this Pokémon regenerates its previously-used berry.
+At the end of each turn, this Pokémon regenerates its previously-used berry.
+This Pokémon cannot take damage or be switched out. Hears Perish Song upon entry, ensuring its demise.
+This Pokémon cannot take damage or be switched out. Hears Perish Song upon entry, ensuring its demise.
+On the first turn, this Pokémon's special attacks trap the target and damage it for three turns.
+On the first turn, this Pokémon's special attacks trap the target and damage it for three turns.
+This Pokémon's dance moves have +1 priority.
+This Pokémon's dance moves have +1 priority.
+Boosts the power of this Pokémon's sound moves by 30%. After using a sound move, all enemies target it this turn.
+Boosts the power of this Pokémon's sound moves by 30%. After using a sound move, all enemies target it this turn.
 This Pokémon's pulse attacks become spread and deal 25% more damage.
 This Pokémon's pulse attacks become spread and deal 25% more damage.
-Protected from critical hits. Can't be burned or frostbitten.
-Protected from critical hits. Can't be burned or frostbitten.
-Doubled Speed if any enemy has a non-volatile status condition.
-Doubled Speed if any enemy has a non-volatile status condition.
-Deals 50% more damage to targets that switched in this turn. Takes 50% less damage if it switched in this turn.
-Deals 50% more damage to targets that switched in this turn. Takes 50% less damage if it switched in this turn.
-Doubles the damage and recoil of recoil moves.
-Doubles the damage and recoil of recoil moves.
+This Pokémon is protected from critical hits. Can't be burned or frostbitten.
+This Pokémon is protected from critical hits. Can't be burned or frostbitten.
+Doubles this Pokémon's Speed if any enemy has a non-volatile status condition.
+Doubles this Pokémon's Speed if any enemy has a non-volatile status condition.
+This Pokémon deals 50% more damage to targets that switched in this turn. Takes 50% less damage if it switched in this turn.
+This Pokémon deals 50% more damage to targets that switched in this turn. Takes 50% less damage if it switched in this turn.
+Doubles the damage and recoil of this Pokémon's recoil moves.
+Doubles the damage and recoil of this Pokémon's recoil moves.
 When this Pokémon charges and becomes hidden, it heals for 25% HP. This can overheal.
 When this Pokémon charges and becomes hidden, it heals for 25% HP. This can overheal.
-Boosts Speed by 50%, but this Pokémon is hurt for 1/10th HP each turn.
-Boosts Speed by 50%, but this Pokémon is hurt for 1/10th HP each turn.
-Protected against critical hits. Heals 1/12th HP every turn if hit by an attack.
-Protected against critical hits. Heals 1/12th HP every turn if hit by an attack.
-Multi-hit moves can hit up to twice as many times.
-Multi-hit moves can hit up to twice as many times.
+Boosts this Pokémon's Speed by 50%, but it is hurt for 1/10th HP each turn.
+Boosts this Pokémon's Speed by 50%, but it is hurt for 1/10th HP each turn.
+This Pokémon is protected against critical hits. Heals 1/12th HP every turn if hit by an attack.
+This Pokémon is protected against critical hits. Heals 1/12th HP every turn if hit by an attack.
+This Pokémon's multi-hit moves can hit up to twice as many times.
+This Pokémon's multi-hit moves can hit up to twice as many times.
 Copies the Ability of the Pokémon it switches in to replace. This excludes fainted allies.
 Copies the Ability of the Pokémon it switches in to replace. This excludes fainted allies.
 Effects placed by this Pokémon last 50% longer.
 Effects placed by this Pokémon last 50% longer.
 This Pokémon's Speed is doubled while using pulse moves.
 This Pokémon's Speed is doubled while using pulse moves.
-Boosts power of sound-based moves by 30%.
-Boosts power of sound-based moves by 30%.
-When hit while asleep, hits back instantly with Snore.
-When hit while asleep, hits back instantly with Snore.
+Boosts power of this Pokémon's sound-based moves by 30%.
+Boosts power of this Pokémon's sound-based moves by 30%.
+When this Pokémon is hit while asleep, hits back instantly with Snore.
+When this Pokémon is hit while asleep, hits back instantly with Snore.
 Sets a Sanctuary for four turns upon entry.
 Sets a Sanctuary for four turns upon entry.
 Summons moonglow for four turns when hit by an attack.
 Summons moonglow for four turns when hit by an attack.
-Boosts Attack by 30% in moonglow.
-Boosts Attack by 30% in moonglow.
-Draws in moves from foes with non-volatile status conditions.
-Draws in moves from foes with non-volatile status conditions.
-At end of turn, heals 1/12th HP if holding a clothing item.
-At end of turn, heals 1/12th HP if holding a clothing item.
-This Pokémon's Speed is doubled while using Sound-based moves.
-This Pokémon's Speed is doubled while using Sound-based moves.
+Boosts this Pokémon's Attack by 30% in moonglow.
+Boosts this Pokémon's Attack by 30% in moonglow.
+This Pokémon draws in moves from foes with non-volatile status conditions.
+This Pokémon draws in moves from foes with non-volatile status conditions.
+At the end of each turn, this Pokémon heals 1/12th HP if it's holding a clothing item.
+At the end of each turn, this Pokémon heals 1/12th HP if it's holding a clothing item.
+This Pokémon's Speed is doubled while using sound-based moves.
+This Pokémon's Speed is doubled while using sound-based moves.
 Pokémon that swap in for this have their Attack and Sp. Atk raised.
 Pokémon that swap in for this have their Attack and Sp. Atk raised.
-When hit with a special move, traps and binds the attacker for three turns. Fails on turns the user switched in.
-When hit with a special move, traps and binds the attacker for three turns. Fails on turns the user switched in.
+When this Pokémon is hit with a special move, traps and binds the attacker for three turns. Fails on turns it switched in.
+When this Pokémon is hit with a special move, traps and binds the attacker for three turns. Fails on turns it switched in.
 If an attack lowers this Pokémon's HP below half, the attacker becomes cursed.
 If an attack lowers this Pokémon's HP below half, the attacker becomes cursed.
-When attacking during moonglow, uses the target's Attack and Sp. Atk instead of its own.
-When attacking during moonglow, uses the target's Attack and Sp. Atk instead of its own.
-Boosts the power of pulse moves by 50%, and makes them physical when that would be more effective.
-Boosts the power of pulse moves by 50%, and makes them physical when that would be more effective.
-Boosts Sp. Atk after using a sound move. Heals for 1/5th max HP after using a dance move.
-Boosts Sp. Atk after using a sound move. Heals for 1/5th max HP after using a dance move.
-Physical moves have a 30% chance to waterlog targets.
-Physical moves have a 30% chance to waterlog targets.
-Repeats another Pokémon's punch and kick moves immediately at 50% power.
-Repeats another Pokémon's punch and kick moves immediately at 50% power.
+When this Pokémon attacks during moonglow, uses the target's Attack and Sp. Atk instead of its own.
+When this Pokémon attacks during moonglow, uses the target's Attack and Sp. Atk instead of its own.
+Boosts the power of this Pokémon's pulse moves by 50%, and makes them physical when that would be more effective.
+Boosts the power of this Pokémon's pulse moves by 50%, and makes them physical when that would be more effective.
+Boosts this Pokémon's Sp. Atk after using a sound move. Heals for 1/5th max HP after using a dance move.
+Boosts this Pokémon's Sp. Atk after using a sound move. Heals for 1/5th max HP after using a dance move.
+This Pokémon's physical moves have a 30% chance to waterlog targets.
+This Pokémon's physical moves have a 30% chance to waterlog targets.
+This Pokémon repeats another Pokémon's punch and kick moves immediately at 50% power.
+This Pokémon repeats another Pokémon's punch and kick moves immediately at 50% power.
 All Pokémon's damage is decreased proportional to their health remaining.
 All Pokémon's damage is decreased proportional to their health remaining.
 When this Pokémon is hit thrice, all party members heal for 1/8th HP. The attacker is forced to switch out.
 When this Pokémon is hit thrice, all party members heal for 1/8th HP. The attacker is forced to switch out.
 This Pokémon is immune to mental effects and can't be Dizzied, or Flinched.
 This Pokémon is immune to mental effects and can't be Dizzied, or Flinched.
-Disables the opponent's most recently-used move for two turns upon hitting it.
-Disables the opponent's most recently-used move for two turns upon hitting it.
+This Pokémon disables the opponent's most recently-used move for two turns upon hitting it.
+This Pokémon disables the opponent's most recently-used move for two turns upon hitting it.
 Boosts this Pokémon's Speed by 50% in sandstorm or hail.
 Boosts this Pokémon's Speed by 50% in sandstorm or hail.
-Boosts Attack by 50% if it used a special move last turn, or boosts Sp. Atk if physical.
-Boosts Attack by 50% if it used a special move last turn, or boosts Sp. Atk if physical.
-Using a status move in moonglow extends the weather by a turn.
-Using a status move in moonglow extends the weather by a turn.
+Boosts this Pokémon's Attack by 50% if it used a special move last turn, or boosts Sp. Atk if physical.
+Boosts this Pokémon's Attack by 50% if it used a special move last turn, or boosts Sp. Atk if physical.
+When this Pokémon uses a status move in moonglow it extends the weather by a turn.
+When this Pokémon uses a status move in moonglow it extends the weather by a turn.
 Powers up this Pokémon's Dark-type moves by 50% in sunshine.
 Powers up this Pokémon's Dark-type moves by 50% in sunshine.
-Immune to Psychic-type moves and mental effects.
-Immune to Psychic-type moves and mental effects.
-Slips past hazards. Takes one third less damage if it switched in this turn.
-Slips past hazards. Takes one third less damage if it switched in this turn.
-Pokémon that swap in for this have their Defense and Sp. Defense raised.
-Pokémon that swap in for this have their Defense and Sp. Defense raised.
-If an attack lowers its HP below half, waterlogs the attacker.
-If an attack lowers its HP below half, waterlogs the attacker.
-This Pokémon is also Fire-type. Powers up moves of the same type by 33%.
-This Pokémon is also Fire-type. Powers up moves of the same type by 33%.
-When hit by another Pokémon, destroys one of their items.
+This Pokémon is immune to Psychic-type moves and mental effects.
+This Pokémon is immune to Psychic-type moves and mental effects.
+This Pokémon slips past hazards. Takes one third less move damage if it switched in this turn.
+This Pokémon slips past hazards. Takes one third less move damage if it switched in this turn.
+Pokémon that swap in for this have their Defense and Sp. Def raised.
+Pokémon that swap in for this have their Defense and Sp. Def raised.
+If an attack lowers this Pokémon's HP below half, waterlogs the attacker.
+If an attack lowers this Pokémon's HP below half, waterlogs the attacker.
+This Pokémon is also Fire-type. Powers up moves of the same type as it by 33%.
+This Pokémon is also Fire-type. Powers up moves of the same type as it by 33%.
+When this Pokémon is hit by another Pokémon, destroys one of their items.
 被其他精靈擊中時，會摧毀對方的一個物品。
-Heals 1/8th of its max HP each turn if in moonglow.
+This Pokémon heals 1/8th of its max HP each turn if in moonglow.
 在月輝下每回合回覆1/8的HP。
 This Pokémon and its allies take 25% less move damage during moonglow.
 在月輝下，該精靈及其隊友受到的技能傷害減小25%。
 Summons moonglow for four turns upon entry.
 進入戰鬥後，召喚持續4回合的月輝。
-When the Full Moon rises, heals for 50% of its total HP. This can overheal.
-When the Full Moon rises, heals for 50% of its total HP. This can overheal.
-Heals 1/8th of its max HP each turn in a hail.
+When the Full Moon rises, this Pokémon heals for 50% of its max HP. This can overheal.
+When the Full Moon rises, this Pokémon heals for 50% of its max HP. This can overheal.
+This Pokémon heals 1/8th of its max HP each turn if in hail.
 冰雹時，每回合恢復1/8的HP。
 This Pokémon's Psychic-type attacks become spread and deal 35% more damage.
 This Pokémon's Psychic-type attacks become spread and deal 35% more damage.
-Immune to the type of the memory disc it holds.
+This Pokémon is immune to the type of the memory disc it holds.
 對存儲盤相同的屬性免疫。
-It changes type to that of the move it's about to use. This works only once each time this Pokémon enters battle.
+This Pokémon changes type to that of the move it's about to use. This works only once each time it enters battle.
 每次戰鬥生效一次，根據即將使用的技能改變自身的屬性。
-Boosts the power of punching moves by 30%, and makes them special when that would be more effective.
+Boosts the power of this Pokémon's punching moves by 30%, and makes them special when that would be more effective.
 拳類技能威力增加30%，並在更有效的情況下，轉化為特殊攻擊。
 Attackers lose 1/10th of their HP. If this Pokémon is below half health, attackers lose 1/5th instead.
 攻擊者會減小1/10HP。若自身HP低於一半，攻擊者將減小1/5HP。
-Special moves have a 30% chance to numb targets.
+This Pokémon's special moves have a 30% chance to numb targets.
 特殊類技能有30%的概率麻痺對手。
 While this Pokémon is unfainted (in battle or switched out), poisoned foes cannot use the same move twice in a row.
 While this Pokémon is unfainted (in battle or switched out), poisoned foes cannot use the same move twice in a row.
 Doubles this Pokémon's Speed in moonglow.
 在月輝下速度加倍。
-Boosts Speed by 50% in moonglow. Can't miss during moonglow.
+Boosts this Pokémon's Speed by 50% in moonglow. Can't miss during moonglow.
 在月輝下增加50%的速度，且攻擊必中。
-In moonglow, Attack is boosted by 50%, but this Pokémon is hurt for 1/10th HP each turn.
+In moonglow, this Pokémon's Attack is boosted by 50%, but it is hurt for 1/10th HP each turn.
 在月輝下，攻擊力增加50%，但每回合受到1/10HP的傷害。
 During moonglow, this Pokémon is twice as likely to crit and its Speed is boosted by 50%.
 在月輝下，速度增加50%，擊中要害概率增加兩倍。
-Deals no damage to a target while they are using a status move.
+This Pokémon deals no damage to a target while they are using a status move.
 在對方使用變化類技能時，無法對其造成傷害。
-Traps foes when they are below half health.
-Traps foes when they are below half health.
-Physical moves have a 30% chance to numb targets.
+This Pokémon traps foes when they are below half health.
+This Pokémon traps foes when they are below half health.
+This Pokémon's physical moves have a 30% chance to numb targets.
 物理技能有30%的概率麻痺對手。
 Boosts the Accuracy of its allies and itself by 50%.
 使自身和隊友的命中率增加50%。
 Upon entry, creates an Odd Room for four turns, swapping offensive and defensive stats.
 出場時，創建一個持續4回合的奇異空間，交換物攻和物防，特攻和特防。。
-On the first turn, its attacks cause the target to flinch.
+On the first turn, this Pokémon's attacks cause the target to flinch.
 出場的第1回合的攻擊會使對手畏縮。
-Prevents stat steps from being lowered (except when self-inflicted). This Pokémon's weight is doubled.
+Prevents this Pokémon's stat steps from being lowered (except when self-inflicted). It's weight is doubled.
 能力等級不會被其他精靈減小，並且使體重翻倍。
-This Pokémon's stat steps are inverted at the end of every turn.
-This Pokémon's stat steps are inverted at the end of every turn.
+This Pokémon's stat steps are inverted at the end of each turn.
+This Pokémon's stat steps are inverted at the end of each turn.
 This Pokémon is also Fairy-type.
 This Pokémon is also Fairy-type.
-After knocking out any Pokémon, raises its Attack and Speed.
+Raises this Pokémon's Attack and Speed after knocking out any Pokémon.
 擊倒精靈後增加攻擊和速度。
-After knocking out any Pokémon, raises its Sp. Atk and Speed.
+Raises this Pokémon's Sp. Atk and Speed after knocking out any Pokémon.
 擊倒精靈後增加特攻和速度。
-Copies the unmodified stats of the Pokémon it switches in to replace.
+This Pokémon copies the unmodified stats of the Pokémon it switches in to replace.
 複製其要替換的精靈的能力。
-Boosts Sp. Atk by 30%, but lowers Sp. Atk after using a special move.
+Boosts this Pokémon's Sp. Atk by 30%, but lowers Sp. Atk after using a special move.
 特攻增加30%，但使用特殊技能後會減小特攻。
-Boosts Sp. Atk by 30% in rainstorm.
+Boosts this Pokémon's Sp. Atk by 30% in rainstorm.
 在暴雨中增加30%的特攻。
-Heals this Pokémon's non-volatile status conditions each turn if in sunshine.
-Heals this Pokémon's non-volatile status conditions each turn if in sunshine.
+This Pokémon's non-volatile status conditions get healed each turn if in sunshine.
+This Pokémon's non-volatile status conditions get healed each turn if in sunshine.
 This Pokémon refuses to fight. However, it gathers extra candy when trainers flee.
 This Pokémon refuses to fight. However, it gathers extra candy when trainers flee.
 This Pokémon receives 33% less move damage if there is an active Room.
 如果存在任一個激活的空間類效果，精靈受到的技能傷害減小33%。
-Powers up Rock-type moves by 50%.
+This Pokémon's Rock-type moves deal 50% more damage.
 岩石屬性技能的威力增加50%。
 Doubles this Pokémon's Sp. Def, but takes double damage from Psychic-type moves.
 特防翻倍，但受到的超能技能傷害也翻倍。
-Immune to Flying-type moves and deals 50% more damage with them.
+This Pokémon is immune to Flying-type moves and deals 50% more damage with them.
 免疫飛行屬性技能，並且使用飛行屬性技能時傷害增加50%。
-After fainting from self-destructing, revives at 1 HP after five turns.
-After fainting from self-destructing, revives at 1 HP after five turns.
+After this Pokémon faints from self-destructing, revives at 1 HP five turns later.
+After this Pokémon faints from self-destructing, revives at 1 HP five turns later.
 This Pokémon's hits deal half damage unless they are critical.
 如果沒有命中要害，自身造成的傷害減半。
-Maximizes the frequency of multi-hit moves. Always deals critical hits.
+Maximizes the frequency of multi-hit moves used by this Pokémon. Always deals critical hits.
 連續類技能總是能使出最大次數，且必定擊中要害。
 At the end of each turn, all enemy Pokémon lose 1/10th HP if there is an active room.
 At the end of each turn, all enemy Pokémon lose 1/10th HP if there is an active room.
@@ -44112,44 +44138,44 @@ Boosts Sp. Def by 20%. When this Pokémon takes its second special hit from the 
 Boosts Sp. Def by 20%. When this Pokémon takes its second special hit from the same attacker, they become numbed.
 Whenever a foe raises their stats, this Pokémon follows suit.
 對手增加能力時，自身能力也跟著增加。
-Moves that make the user become hidden deal 30% more move damage and deal 50% damage to protecting targets.
-Moves that make the user become hidden deal 30% more move damage and deal 50% damage to protecting targets.
-This Pokémon's moves deal 50% more damage if they're a different type than last.
+This Pokémon's moves that make the user become hidden deal 30% more move damage and deal 50% damage to protecting targets.
+This Pokémon's moves that make the user become hidden deal 30% more move damage and deal 50% damage to protecting targets.
+This Pokémon's moves deal 50% more damage if they're a different type than last turn.
 攻擊時，如果使用的技能和上回合使用的技能屬性不同，造成的傷害增加50%。
 Poison-type foes can be poisoned. Poison applied to foes starts already worsened.
 Poison-type foes can be poisoned. Poison applied to foes starts already worsened.
 Every three turns, this Pokémon gains a stockpile stack. This reduces move damage taken by 30% per stack.
 Every three turns, this Pokémon gains a stockpile stack. This reduces move damage taken by 30% per stack.
-The user's moves cannot miss against trapped targets. Takes 20% less damage from Pokémon that are trapped.
-The user's moves cannot miss against trapped targets. Takes 20% less damage from Pokémon that are trapped.
-Deals 30% more damage to trapped foes.
-Deals 30% more damage to trapped foes.
-Takes no damage from non-volatile status conditions.
+This Pokémon's moves cannot miss against trapped targets. Takes 20% less damage from Pokémon that are trapped.
+This Pokémon's moves cannot miss against trapped targets. Takes 20% less damage from Pokémon that are trapped.
+This Pokémon deals 30% more damage to trapped foes.
+This Pokémon deals 30% more damage to trapped foes.
+This Pokémon takes no damage from non-volatile status conditions.
 不會受到穩定性異常的傷害。
-Sets screens for two more turns.
+This Pokémon sets screens for two more turns.
 使屏障類效果延長2回合。
-This Pokémon is also Electric-type. Powers up moves of the same type by 33%.
-This Pokémon is also Electric-type. Powers up moves of the same type by 33%.
+This Pokémon is also Electric-type. Powers up moves of the same type as it by 33%.
+This Pokémon is also Electric-type. Powers up moves of the same type as it by 33%.
 Attacks against this Pokémon deal 50% more damage, but the attacker takes 100% recoil.
 傷害增加50%，但會受到100%的反傷。
-During eclipse, immune to non-volatile status conditions and stat reductions.
+During eclipse, this Pokémon is immune to non-volatile status conditions and stat reductions.
 日食時，免疫穩定性異常和能力等級減小效果。
-At the first chance, copies the legal Abilities of the Pokémon it is facing.
-At the first chance, copies the legal Abilities of the Pokémon it is facing.
-Immune to Poison-type moves and restores 25% of max HP instead.
+At the first chance, this Pokémon copies the legal Abilities of the Pokémon it is facing.
+At the first chance, this Pokémon copies the legal Abilities of the Pokémon it is facing.
+This Pokémon is immune to Poison-type moves and restores 25% of max HP instead.
 免疫毒屬性技能，被毒屬性技能攻擊時，恢復1/4的HP。
 Boosts Sp. Def by 20%. When this Pokémon takes its second special hit from the same attacker, they become poisoned.
 Boosts Sp. Def by 20%. When this Pokémon takes its second special hit from the same attacker, they become poisoned.
 Upon entry, creates a Polarized Room for four turns, exaggerating type matchups.
 出場時，創建一個持續4回合的極化空間。
-Upon switch out, lowers the foe's Attack and Sp. Atk stat by insulting them.
+Upon switch out, this Pokémon lowers each foe's Attack and Sp. Atk by insulting them.
 出場時，通過辱罵對手來減小其攻擊和特攻。
-Its physical attacks go last but force the target to switch out after use.
+This Pokémon's physical attacks go last but force the target to switch out after use.
 使用物理攻擊會後出手，但能讓對手強制替換。
-On the first turn, its physical attacks trap the target and damage it for three turns.
-On the first turn, its physical attacks trap the target and damage it for three turns.
-Deals 30% more move damage to Pokémon slower than it.
-Deals 30% more move damage to Pokémon slower than it.
+On the first turn, this Pokémon's physical attacks trap the target and damage it for three turns.
+On the first turn, this Pokémon's physical attacks trap the target and damage it for three turns.
+This Pokémon deals 30% more move damage to Pokémon slower than it.
+This Pokémon deals 30% more move damage to Pokémon slower than it.
 Right before this Pokémon is attacked, the attacker's stat changes are reset.
 受到攻擊前，重置對手的攻擊能力變化。
 This Pokémon cannot enter the battle before Regidrago, Regice, Regirock, Registeel and Regieleki have.
@@ -44158,7 +44184,7 @@ Doubles this Pokémon's crit chance, if it lands a move that could crit but does
 Doubles this Pokémon's crit chance, if it lands a move that could crit but doesn't. Powers up critical hits by another 50%.
 While this Pokémon has an ally that isn't fully evolved, both Pokémon take 33% less move damage.
 While this Pokémon has an ally that isn't fully evolved, both Pokémon take 33% less move damage.
-Deals 25% more damage per stockpile stack.
+This Pokémon deals 25% more damage per stockpile stack.
 每蓄力一次，造成的傷害增加25%。
 Boosts Sp. Def by 20%. When this Pokémon takes its second special hit from the same attacker, they become leeched.
 Boosts Sp. Def by 20%. When this Pokémon takes its second special hit from the same attacker, they become leeched.
@@ -44166,43 +44192,43 @@ Raises this Pokémon's Sp. Atk by 50%, including Style Values and other bonuses.
 特攻增加50%。
 Raises this Pokémon's Attack by 50%, including Style Values and other bonuses.
 Raises this Pokémon's Attack by 50%, including Style Values and other bonuses.
-This Pokémon's Dragon-type hits deal additional damage equal to half this Pokémon's level.
+This Pokémon's Dragon-type attacks deal additional damage equal to half this Pokémon's level.
 精靈的龍屬性攻擊會造成額外傷害，數值等於精靈等級的一半。
-Has Light That Burns the Sky as its 5th move.
-Has Light That Burns the Sky as its 5th move.
+This Pokémon has Light That Burns the Sky as its 5th move.
+This Pokémon has Light That Burns the Sky as its 5th move.
 Upon entry, creates a Puzzle Room for four turns, swapping unmodified Attack and Sp. Atk.
 出場時，創建一個持續4回合的迷惑空間，交換基礎物攻和特攻。
-Both deals and takes double damage on its first full turn out in battle.
+This Pokémon both deals and takes double damage on its first full turn out in battle.
 第1回合時，造成和受到的傷害翻倍。
-Releases a hazard layer of Spikes when hit by an attack.
+This Pokémon releases a hazard layer of Spikes when hit by an attack.
 被擊時，釋放一層菱。
-Boosts power of light-based moves by 50%.
-Boosts power of light-based moves by 50%.
+Boosts the power of this Pokémon's light-based moves by 50%.
+Boosts the power of this Pokémon's light-based moves by 50%.
 When this Pokémon is rampaging, it can choose the rampage moves it uses.
 When this Pokémon is rampaging, it can choose the rampage moves it uses.
 When this Pokémon is hit thrice, a Live Wire is set on the foe's side. The attacker hits itself in a rage.
 When this Pokémon is hit thrice, a Live Wire is set on the foe's side. The attacker hits itself in a rage.
 Protects other allies, reducing their move damage taken by 33% while this Pokémon is using a status move.
 Protects other allies, reducing their move damage taken by 33% while this Pokémon is using a status move.
-Loses its Fire type. Whenever it uses a move, it gains that move's type.
-Loses its Fire type. Whenever it uses a move, it gains that move's type.
-Powers up Fairy-type moves by 50% in rainstorm.
+This Pokémon loses its Fire type. Whenever it uses a move, it gains that move's type.
+This Pokémon loses its Fire type. Whenever it uses a move, it gains that move's type.
+Powers up this Pokémon's Fairy-type moves by 50% in rainstorm.
 在暴雨天氣時，妖精屬性技能的威力增加50%。
-On the first turn, its attacks poison the target.
-On the first turn, its attacks poison the target.
-Heals 1/8th HP every turn if hit by an attack.
-Heals 1/8th HP every turn if hit by an attack.
+On the first turn, this Pokémon's attacks poison the target.
+On the first turn, this Pokémon's attacks poison the target.
+This Pokémon heals 1/8th HP every turn if it's hit by an attack.
+This Pokémon heals 1/8th HP every turn if it's hit by an attack.
 Lays an electrical hazard around the opponent when this Pokémon's HP is lowered below half.
 Lays an electrical hazard around the opponent when this Pokémon's HP is lowered below half.
-Boosts the power of slice moves by 30%. They're twice as likely to crit.
+Boosts the power of this Pokémon's slice moves by 30%. They're twice as likely to crit.
 切割類技能威力增加30%，命中要害率翻倍。
-Takes half damage from Dragon-, Fairy-, and Ghost-type attacks.
+This Pokémon takes half damage from Dragon-, Fairy-, and Ghost-type attacks.
 受到龍屬性、妖精屬性和幽靈屬性攻擊的傷害減半。
 If this Pokémon faints from Perish Song, it is revived in a new form.
 如果被滅亡之歌擊敗，將復活並進入新形態。
-Maximizes Sp. Atk if an attack lowers its HP below half.
-Maximizes Sp. Atk if an attack lowers its HP below half.
-After knocking out any Pokémon, regenerates its previously-used item.
+Maximizes this Pokémon Sp. Atk if an attack lowers its HP below half.
+Maximizes this Pokémon Sp. Atk if an attack lowers its HP below half.
+Regenerates this Pokémon's previously-used item after it knocks out any Pokémon.
 擊倒任何精靈後，再生自身之前使用的物品。
 Light moves change this Pokémon's secondary type and their power is boosted by 30%.
 Light moves change this Pokémon's secondary type and their power is boosted by 30%.
@@ -44212,79 +44238,81 @@ Upon entry during sunshine, heals the lowest HP ally or self by 33%.
 在陽光下出場時，為HP最低的隊友或自身回覆33%的HP。
 Pokémon that swap in for this have their non-volatile status conditions healed, and take 30% less damage that turn.
 替換該精靈上場的精靈會回覆其穩定性異常，並且在那一回合受到的傷害減小30%。
-At the end of each turn, heals from every volatile status condition.
-At the end of each turn, heals from every volatile status condition.
-Below half health, it has a doubled crit chance and has +30% attack.
-Below half health, it has a doubled crit chance and has +30% attack.
+At the end of each turn, this Pokémon heals from every volatile status condition.
+At the end of each turn, this Pokémon heals from every volatile status condition.
+Below half health, boosts this Pokémon's Attack by 30% and doubles its crit chance.
+Below half health, boosts this Pokémon's Attack by 30% and doubles its crit chance.
 This Pokémon can use Electric-type moves when recharging from an exhausting move, but cannot switch out during them.
 This Pokémon can use Electric-type moves when recharging from an exhausting move, but cannot switch out during them.
-Critical hits lower all of the victim's stats.
+This Pokémon's critical hits lower all of the victim's stats.
 擊中要害時，減小其全能力。
 When this Pokémon is hit thrice, two layers of Spikes are set on the foe's side. The attacker will flinch next turn.
 When this Pokémon is hit thrice, two layers of Spikes are set on the foe's side. The attacker will flinch next turn.
-"Two to five" multi-hit moves hit an additional time.
-"Two to five" multi-hit moves hit an additional time.
-Immune to Dark-type and Bug-type moves.
+This Pokémon's "two to five" multi-hit moves hit an additional time.
+This Pokémon's "two to five" multi-hit moves hit an additional time.
+This Pokémon is immune to Dark-type and Bug-type moves.
 免疫惡屬性和蟲屬性技能。
-Spread moves hitting multiple targets deal 50% more damage.
-Spread moves hitting multiple targets deal 50% more damage.
-Has a 30% chance to burn targets when using special moves.
+This Pokémon's spread moves hitting multiple targets deal 50% more damage.
+This Pokémon's spread moves hitting multiple targets deal 50% more damage.
+In Rooms, each of this Pokémon's hits is followed by an extra hit at 25% power.
+In Rooms, each of this Pokémon's hits is followed by an extra hit at 25% power.
+This Pokémon's special moves have a 30% chance to burn targets.
 使用特殊技能時，30%概率使對方燒傷。
 When this Pokémon eats a Berry, it raises its Attack and Sp. Atk by two steps.
 精靈吃下樹果時，增加物攻和特攻2級。
-Heals 1/8th of its max HP each turn during sandstorm.
+This Pokémon heals 1/8th of its max HP each turn during sandstorm.
 沙暴天氣時，每回合回覆1/8的HP。
-Immune to Rock-type moves and to Stealth Rock, and raises Speed whenever one would hit it.
+This Pokémon is immune to Rock-type moves and to Stealth Rock, and raises Speed whenever one would hit it.
 受到岩石屬性技能攻擊時，免疫傷害並增加速度。
 While this Pokémon is active, Rooms do not decay.
 While this Pokémon is active, Rooms do not decay.
-Gets 50% more healing from all sources.
+This Pokémon gets 50% more healing from all sources.
 所有治療的回覆效果增加50%。
 Prevents foes from using priority moves that target this Pokémon or its allies.
 Prevents foes from using priority moves that target this Pokémon or its allies.
-Immune to Fighting-type and Rock-type moves. Prevents Stealth Rock damage.
+This Pokémon is immune to Fighting-type and Rock-type moves. Prevents Stealth Rock damage.
 免疫格鬥屬性和岩石屬性技能。不受隱形巖傷害。
-Protected from random added effects. Takes 30% less damage from moves with random added effects.
+This Pokémon is protected from random added effects. Takes 30% less damage from moves with random added effects.
 免疫技能附加效果，受到帶附加效果的技能傷害減小。
 All Pokémon deal 40% more move damage.
 所有精靈增加40%技能傷害。
-Can't be numbed, waterlogged, trapped, or have its Speed lowered.
+This Pokémon can't be numbed, waterlogged, trapped, or have its Speed lowered.
 不會被麻痺、浸水和無法逃走，速度也不會減小。
-Doubles critical hit chance for each Speed step up. All moves can random critical hit.
+Doubles this Pokémon's critical hit chance for each Speed step up. All moves can random critical hit.
 每有1級增加的速度能力等級，命中要害率翻倍。所有技能都有機率隨機命中要害。
 This Pokémon is also Steel-type, but it takes 15% more damage from moves.
 同時被視為鋼屬性，但受到的技能傷害增加15%。
 Doubles this Pokémon's Defense in rainstorm.
 在雨天時，物防翻倍。
-During sandstorm, its attacks can't miss and restore HP equal to 25% of the damage dealt.
-During sandstorm, its attacks can't miss and restore HP equal to 25% of the damage dealt.
+During sandstorm, this Pokémon's attacks can't miss and restore HP equal to 25% of the damage dealt.
+During sandstorm, this Pokémon's attacks can't miss and restore HP equal to 25% of the damage dealt.
 Summons a sandstorm for four turns when hit by an attack.
 受到攻擊後召喚持續4回合的沙暴。
-Prevents 75% of the self-damage from recoil and self-destructing during sandstorm.
-Prevents 75% of the self-damage from recoil and self-destructing during sandstorm.
-Takes 30% less damage in a sandstorm.
-Takes 30% less damage in a sandstorm.
-When it attacks from underground in sandstorm, it'll transform into Reaper form.
+Prevents 75% of the self-damage from recoil and self-destructing on this Pokémon during sandstorm.
+Prevents 75% of the self-damage from recoil and self-destructing on this Pokémon during sandstorm.
+This Pokémon takes 30% less damage in a sandstorm.
+This Pokémon takes 30% less damage in a sandstorm.
+When this Pokémon attacks from underground in sandstorm, it'll transform into Reaper form.
 在沙暴天氣下從地下攻擊時，會化身收割者形態。
 Boosts this Pokémon's Speed by 50% in sandstorm. Can't miss during sandstorm.
 在沙暴中，精靈的速度增加50%，且攻擊必定會命中。
 During sandstorm, this Pokémon is twice as likely to crit and its Speed is boosted by 50%.
 在沙暴中，精靈的速度增加50%，且命中要害率翻倍。
-Special moves have a 30% chance to waterlog targets.
+This Pokémon's special moves have a 30% chance to waterlog targets.
 特殊技能有30%的概率使目標浸水。
 Changes the weather to Ring Eclipse, which heralds the total Ring Eclipse. Lingers for three turns after leaving.
 將天氣變為環形日食，並預示著環形日全食的到來。離場後天氣持續3回合。
-Powers up Poison-type moves by 50%.
+This Pokémon's Poison-type moves deal 50% more damage.
 毒屬性技能的威力增加50%。
 Prevents itself and allies from being burned, frostbitten, or waterlogged.
 Prevents itself and allies from being burned, frostbitten, or waterlogged.
 Boosts all of this Pokémon's move damage by 25% during eclipse.
 日食天氣中，所有技能增加25%傷害。
-When using a physical move, switch to Pirouette Form. When using a special move, switch to Aria Form.
-When using a physical move, switch to Pirouette Form. When using a special move, switch to Aria Form.
-Restores 1/4th health after any foe faints.
+When this Pokémon uses a physical move, switch to Pirouette Form. When using a special move, switch to Aria Form.
+When this Pokémon uses a physical move, switch to Pirouette Form. When using a special move, switch to Aria Form.
+This Pokémon restores 25% max HP after any foe faints.
 對手被擊敗後恢復1/4HP。
-Upon entry during sandstorm, lowers foe's Attack and Sp. Atk by two steps.
+Upon entry during sandstorm, lowers each near foe's Attack and Sp. Atk by two steps.
 在沙暴入場時，減小對手的物攻和特攻2級。
 After attacking the same foe twice, they become fractured, and a trap of levitating stones is set on their side.
 After attacking the same foe twice, they become fractured, and a trap of levitating stones is set on their side.
@@ -44292,31 +44320,31 @@ Moves used against this Pokémon are disabled for two turns.
 對此精靈使用的技能將失效兩回合。
 Foes that become burned are severely so. This Pokémon's Flying-type moves have a 30% chance to severely burn.
 Foes that become burned are severely so. This Pokémon's Flying-type moves have a 30% chance to severely burn.
-When targeted by a status move, the offending Pokémon becomes poisoned.
+When this Pokémon is targeted by a status move, the offending Pokémon becomes poisoned.
 對手對自身使用變化技能後會陷入中毒狀態。
-Special moves have a 30% chance to leech targets.
+This Pokémon's special moves have a 30% chance to leech targets.
 特殊技能30%概率使對方被寄生。
-Foretelling moves deal 50% more damage.
-Foretelling moves deal 50% more damage.
-Boosts one defending stat by two steps according to the foe's Attack and Sp. Atk.
+This Pokémon's foretelling moves deal 50% more damage.
+This Pokémon's foretelling moves deal 50% more damage.
+Upon entry, raises either Defense of Sp. Def of this Pokémon by two steps according to the foe's offenses.
 根據對手的物攻和特攻，增加物防或者特防2級。
-Takes 25% less damage while using a status move.
+This Pokémon takes 25% less move damage while using a status move.
 在使用變化技能時受到的傷害減小25%。
-Boosts Attack by 20% in hail, or 40% if also below half health.
+Boosts this Pokémon's Attack by 20% in hail, or 40% if also below half health.
 在冰雹天氣中，物攻增加20%，若同時生命值低於一半則增加40%。
-Its attacks are critical against numbed targets.
+This Pokémon's attacks are critical against numbed targets.
 對麻痺的目標發動攻擊時必定會命中要害。
-Doubles the critical hit chance of random crit moves. This Pokémon's Speed is doubled while using them.
+Doubles this Pokémon's critical hit chance of random crit moves. It's Speed is doubled while using them.
 將隨機命中要害技能的命中要害率翻倍。使用這些技能時，精靈的速度翻倍。
-Its physical attacks reduce the target's Defense.
+This Pokémon's physical attacks lower the target's Defense.
 物理傷害會減小對手的防禦。
-Immune to Steel-type moves and boosts Defense and Sp. Def instead.
-Immune to Steel-type moves and boosts Defense and Sp. Def instead.
+This Pokémon is immune to Steel-type moves and boosts Defense and Sp. Def instead.
+This Pokémon is immune to Steel-type moves and boosts Defense and Sp. Def instead.
 Punching moves change this Pokémon's secondary type and their power is boosted by 30%.
 拳類技能會改變精靈的附加屬性，並且威力增加30%。
 When this Pokémon charges and becomes hidden, it lowers the Attack and Sp. Atk of all foes.
 When this Pokémon charges and becomes hidden, it lowers the Attack and Sp. Atk of all foes.
-Special moves against it lower the attacker's Speed and Sp. Atk.
+Special moves against this Pokémon lower the attacker's Speed and Sp. Atk.
 被特殊技能攻擊時，減小對方的速度和特攻。
 This Pokémon and other battlers don't benefit from same-type attacking bonus.
 全體失去本屬性技能加成。
@@ -44324,27 +44352,27 @@ Boosts this Pokémon's Speed by 50% in rainstorm. Doubles random added effect ch
 在暴雨天氣中，速度增加50%，技能的附加效果的觸發概率翻倍。
 Doubles this Pokémon's critical hit chance. Restores HP for half the damage it does with critical hits.
 將命中要害率翻倍。用命中要害造成的傷害的一半恢復HP。
-Takes 30% less damage from all tagged moves.
-Takes 30% less damage from all tagged moves.
-At the end of each round, lowers other waterlogged Pokémon's Attack and Sp. Atk by two steps.
+This Pokémon takes 30% less move damage from all tagged moves.
+This Pokémon takes 30% less move damage from all tagged moves.
+At the end of each turn, lowers other waterlogged Pokémon's Attack and Sp. Atk by two steps.
 在每回合結束時，減小其他處於浸水狀態的精靈的物攻和特攻2級。
-On the first turn, its attacks leech the target.
+On the first turn, this Pokémon's attacks leech the target.
 第1回合的攻擊會寄生對手。
-After using a sound move, lowers one of each foe's Attack or Sp. Atk, whichever is higher.
+After this Pokémon uses a sound move, lowers one of each foe's Attack or Sp. Atk, whichever is higher.
 使用聲音類技能後，減小每個對手較高的物攻或特攻1級。
-Whenever a foe fails or misses, they take 1/8th HP damage.
+Whenever a foe's move fails or misses, they take 1/8th HP damage.
 對手的技能失敗或沒命中時，將受到1/8最大HP的傷害。
-Boosts Attack by 30% in hail.
+Boosts this Pokémon's Attack by 30% in hail.
 在冰雹天氣中，物攻增加30%。
 This Pokémon deals double damage with moves that cause the user to become hidden.
 This Pokémon deals double damage with moves that cause the user to become hidden.
-Attack is boosted by 50% if a Tailwind is blowing.
+This Pokémon's Attack is boosted by 50% if a Tailwind is blowing.
 順風時攻擊力增加50%。
 This Pokémon is also Bug-type, but its Speed is halved.
 同時被視為蟲屬性，但速度減半。
-Its attacks deal 50% more move damage against sleeping targets.
-Its attacks deal 50% more move damage against sleeping targets.
-Falls asleep upon entry, but raises all of its stats by two steps.
+This Pokémon's attacks deal 50% more move damage against sleeping targets.
+This Pokémon's attacks deal 50% more move damage against sleeping targets.
+This Pokémon falls asleep upon entry, but raises all of its stats by two steps.
 進入戰鬥後會直接睡覺，但全能力大幅度增加。
 Cannot enter battle until a Rusted Shield is dropped on the field or after ten turns. Upon entry, transforms into Crowned form.
 Cannot enter battle until a Rusted Shield is dropped on the field or after ten turns. Upon entry, transforms into Crowned form.
@@ -44352,8 +44380,8 @@ Cannot enter battle until a Rusted Sword is dropped on the field or after ten tu
 Cannot enter battle until a Rusted Sword is dropped on the field or after ten turns. Upon entry, transforms into Crowned form.
 Whenever this Pokémon falls asleep, each other battler becomes drowsy.
 此精靈睡著時，其他精靈也會陷入瞌睡。
-When hit while asleep, hits back instantly with Snore at half power.
-When hit while asleep, hits back instantly with Snore at half power.
+When this Pokémon is hit while asleep, hits back instantly with Snore at half power.
+When this Pokémon is hit while asleep, hits back instantly with Snore at half power.
 This Pokémon takes 30% less move damage in hail.
 在冰雹中，精靈受到的技能傷害減小30%。
 Boosts this Pokémon's Sp. Atk and Sp. Def by 30% in sunshine.
@@ -44362,46 +44390,46 @@ Doubles this Pokémon's Defense in moonglow.
 在月輝下防禦翻倍。
 Boosts Defense by 20%. When this Pokémon takes its second physical hit from the same attacker, they become waterlogged.
 Boosts Defense by 20%. When this Pokémon takes its second physical hit from the same attacker, they become waterlogged.
-Attacks hit twice for half damage, drain 25% of damage dealt and become special.
+This Pokémon's attacks hit twice for half damage, drain 25% of damage dealt and become special.
 攻擊分為兩次，吸取25%的傷害，並變成特殊技能。
-Your attacks become spread.
-Your attacks become spread.
+This Pokémon's attacks become spread.
+This Pokémon's attacks become spread.
 This Pokémon is healed for 1/5th HP after using a Grass-, Ground-, or Steel-type move. Can overheal.
 This Pokémon is healed for 1/5th HP after using a Grass-, Ground-, or Steel-type move. Can overheal.
 This Pokémon and its allies' moves are twice as likely to be critical.
 該精靈和其隊友的技能的命中要害率翻倍。
-Leaves two hazard layers of Spikes after self-destructing.
+This Pokémon leaves two hazard layers of Spikes after self-destructing.
 自爆後會留下兩層菱。
-Speed is raised each turn. Speed is reset when hit, but the attacker takes 1/8th HP damage for each step lost.
+This Pokémon's Speed is raised each turn. Speed is reset when hit, but the attacker takes 1/8th HP damage for each step lost.
 每回合增加速度，被攻擊後減小速度，速度每次減小給對手造成1/8HP傷害。
 Foes that attack this Pokémon while it is hidden take 25% HP damage.
 Foes that attack this Pokémon while it is hidden take 25% HP damage.
 After attacking the same foe twice, they become trapped for three turns, and this Pokémon heals 33% HP. This can overheal.
 After attacking the same foe twice, they become trapped for three turns, and this Pokémon heals 33% HP. This can overheal.
-Can't be afflicted with any non-volatile status condition.
+This Pokémon can't be afflicted with any non-volatile status condition.
 不會陷入任何穩定類異常狀態。
-Prevents stat steps from being lowered (except when self-inflicted). Immune to weather downsides.
+Prevents this Pokémon's stat steps from being lowered (except when self-inflicted). Immune to weather downsides.
 防止能力等級減小效果（自身造成的除外）。免疫天氣的負面效果。
 Sets a Light Screen for four turns upon entry.
 進入戰鬥後釋放持續4回合的光牆。
-During eclipse, its moves can't miss and always activate their random effects.
+During eclipse, this Pokémon's moves can't miss and always activate their random effects.
 日食天氣時必定命中，且必定觸發額外效果。
-Slice moves always crit. However, their damage is dealt at the end of the round.
-Slice moves always crit. However, their damage is dealt at the end of the round.
-Takes 50% less damage from Water-type moves. Raises Speed by four steps when hit by one.
+This Pokémon's slice moves always crit. However, their damage is dealt at the end of the turn.
+This Pokémon's slice moves always crit. However, their damage is dealt at the end of the turn.
+This Pokémon takes 50% less damage from Water-type moves. Raises Speed by four steps when hit by one.
 減小受到的水屬性技能傷害，當被同一技能命中後，極大幅度增加速度。
 Gains two steps of Attack and Speed if it didn’t deal attack damage this turn. When it does, reset its positive stat changes.
 Gains two steps of Attack and Speed if it didn’t deal attack damage this turn. When it does, reset its positive stat changes.
-Its attacks are critical against waterlogged targets.
-Its attacks are critical against waterlogged targets.
-Can hold a second item by stealing it.
+This Pokémon's attacks are critical against waterlogged targets.
+This Pokémon's attacks are critical against waterlogged targets.
+This Pokémon can hold a second item by stealing it.
 可以通過小偷攜帶第二件物品。
-If an attack lowers its HP below half, leeches the attacker.
+If an attack lowers this Pokémon's HP below half, leeches the attacker.
 如果被攻擊將自身HP降至50%或以下，就會寄生攻擊者。
-Prevents half the self-damage from recoil. Powers up moves that have recoil damage by 20%.
+Boosts the power of this Pokémon's recoil moves by 20% and prevents half the self-damage from recoil.
 增加具有反傷效果的技能的威力20%，並且技能的反傷傷害減半。
-During sandstorm, immune to non-volatile status conditions and stat reductions.
-During sandstorm, immune to non-volatile status conditions and stat reductions.
+During sandstorm, this Pokémon is immune to non-volatile status conditions and stat reductions.
+During sandstorm, this Pokémon is immune to non-volatile status conditions and stat reductions.
 Summons rainstorm for four turns when hit by an attack.
 受到攻擊時，召喚持續4回合的暴雨。
 Upon entry, summons a Turbulent Sky on this Pokémon's side for six turns.
@@ -44416,26 +44444,24 @@ Makes foes stressed and unable to use their items.
 使對手的物品失效。
 Doubles this Pokémon's Defense, but can't use status moves.
 Doubles this Pokémon's Defense, but can't use status moves.
-In rainstorm, each of its hits is followed by an extra hit at 25% power.
+In rainstorm, each of this Pokémon's hits is followed by an extra hit at 25% power.
 在雨天時，會以25%的威力進行一次額外的攻擊。
-Prevents its stats from being lowered by more than one step at a time.
+Prevents this Pokémon's stats from being lowered by more than one step at a time.
 被能力減小時，減小量不會超過1級。
-Ignores Abilities that would affect its moves. Dizzies opponents that it hits below half health.
-無視會影響到它技能的特性，如果攻擊後對手的HP低於一半，對手將陷入混亂。
 Changes the weather to Blood Moon, which heralds the Full Blood Moon. Lingers for three turns after leaving.
 將天氣改變為血月，離場後依然能持續3回合。
 This Pokémon benefits twice as much from style points.
 讓風格點數的加成加倍。
-Powers up Ice-type moves by 50%.
+This Pokémon's Ice-type moves deal 50% more damage.
 冰屬性技能的威力增加50%。
 Boosts Sp. Def by 20%. When this Pokémon takes its second special hit from the same attacker, they become frostbitten.
 Boosts Sp. Def by 20%. When this Pokémon takes its second special hit from the same attacker, they become frostbitten.
-Uses Rapid Spin if an attack lowers its HP below half.
-Uses Rapid Spin if an attack lowers its HP below half.
-If an attack lowers its HP below half, the attacker enters a sugar rush for four turns.
-If an attack lowers its HP below half, the attacker enters a sugar rush for four turns.
-After knocking out any Pokémon, summons sunshine for four turns.
-After knocking out any Pokémon, summons sunshine for four turns.
+If an attack lowers this Pokémon's HP below half, hits back instantly with Rapid Spin.
+If an attack lowers this Pokémon's HP below half, hits back instantly with Rapid Spin.
+If an attack lowers this Pokémon's HP below half, the attacker enters a sugar rush for four turns.
+If an attack lowers this Pokémon's HP below half, the attacker enters a sugar rush for four turns.
+After this Pokémon knocks out any Pokémon, summons sunshine for four turns.
+After this Pokémon knocks out any Pokémon, summons sunshine for four turns.
 At the end of each turn in sunshine, each Pokémon not immune to sunshine has their Defense and Sp. Def lowered.
 在陽光下的每個回合結束時，所有不免疫陽光的負面效果的精靈的雙防減小1級。
 Boosts this Pokémon's Speed by 50% and reduces recoil taken by 50% in sunshine.
@@ -44444,9 +44470,9 @@ Summons eclipse for four turns when hit by an attack.
 受到攻擊後，召喚持續4回合的日食。
 Doubles the Speed of allied Pokémon.
 Doubles the Speed of allied Pokémon.
-Powers up Water-type moves by 50%.
+This Pokémon's Water-type moves deal 50% more damage.
 水屬性技能的威力增加50%。
-It avoids hazards and can't be knocked out with one hit.
+This Pokémon avoids hazards and can't be knocked out with one hit.
 免疫陷阱，並且不會被一擊打倒。
 When an ally switches in, this Pokémon's Speed is increased.
 When an ally switches in, this Pokémon's Speed is increased.
@@ -44454,33 +44480,33 @@ This Pokémon's Speed is doubled while using kicking moves.
 使用踢類技能時，該精靈的速度翻倍。
 After attacking the same foe twice, they become numbed, and a Sanctuary is set on this Pokémon's side for three turns.
 After attacking the same foe twice, they become numbed, and a Sanctuary is set on this Pokémon's side for three turns.
-Boosts the power of slice moves by 30%.
+Boosts the power of this Pokémon's slice moves by 30%.
 使用切割類技能時威力增加30%。
-Immune to Steel-type moves and boosts Attack and Sp. Atk instead.
-Immune to Steel-type moves and boosts Attack and Sp. Atk instead.
-During hail, boosts Speed and Grass-type damage by 50%.
+This Pokémon is immune to Steel-type moves and boosts Attack and Sp. Atk instead.
+This Pokémon is immune to Steel-type moves and boosts Attack and Sp. Atk instead.
+During hail, boosts this Pokémon's Speed and Grass-type damage by 50%.
 冰雹天氣時，速度和草屬性傷害增加50%。
-When hit, the attacker's Speed is reduced, and this Pokémon's next attack against them is boosted by 30%.
-When hit, the attacker's Speed is reduced, and this Pokémon's next attack against them is boosted by 30%.
-Every three turns it gets to move twice.
-Every three turns it gets to move twice.
-At the end of each round, lowers other numbed Pokémon's Defense and Sp. Def by two steps.
+When hit, the attacker's Speed is lowered, and this Pokémon's next attack against them is boosted by 30%.
+When hit, the attacker's Speed is lowered, and this Pokémon's next attack against them is boosted by 30%.
+Every three turns this Pokémon gets to move twice.
+Every three turns this Pokémon gets to move twice.
+At the end of each turn, lowers other numbed Pokémon's Defense and Sp. Def by two steps.
 回合結束時，其他被麻痺的精靈大幅度減小防禦和特防。
-After knocking out any Pokémon, summons eclipse for four turns.
-After knocking out any Pokémon, summons eclipse for four turns.
-Boosts damage by 20% if there is a weather. Immune to weather downsides.
+After this Pokémon knocks out any Pokémon, summons eclipse for four turns.
+After this Pokémon knocks out any Pokémon, summons eclipse for four turns.
+Boosts this Pokémon's move damage by 20% if there is a weather. Immune to weather downsides.
 在天氣下增加20%的傷害。免疫天氣的不利影響。
-Becomes energized upon entry, doubling the power of its next Electric-type attack.
+This Pokémon becomes energized upon entry, doubling the power of its next Electric-type attack.
 入場時獲得充電狀態，其下一次電屬性攻擊的威力翻倍。
-Heals 1/16th HP every turn. Takes half damage from Fire- and Ice-type moves.
-Heals 1/16th HP every turn. Takes half damage from Fire- and Ice-type moves.
+This Pokémon heals 1/16th HP every turn. Takes half damage from Fire- and Ice-type moves.
+This Pokémon heals 1/16th HP every turn. Takes half damage from Fire- and Ice-type moves.
 By sacrificing a held item this Pokémon didn't start with, it can negate one attack against it.
 通過犧牲一個精靈入場時未攜帶的物品，它可以抵消一次針對它的攻擊。
-When another party member uses Fling, they swap out for Pyukumuku.
-When another party member uses Fling, they swap out for Pyukumuku.
-Becomes energized when hit by an attack, doubling the power of its next Electric-type attack.
+When another party member uses Fling, they swap out for this Pokémon.
+When another party member uses Fling, they swap out for this Pokémon.
+This Pokémon becomes energized when hit by an attack, doubling the power of its next Electric-type attack.
 被攻擊時獲得充電狀態，其下一次電屬性攻擊的威力翻倍。
-Its attacks have priority, deal 25% less damage and become special.
+This Pokémon's attacks have +1 priority, deal 25% less damage and become special.
 可以率先發起攻擊，傷害減小25%，並變成特殊技能。
 Every two turns, starting with the first, another turn happens where no one moves.
 Every two turns, starting with the first, another turn happens where no one moves.
@@ -44488,74 +44514,74 @@ Foes suffer 50% more move damage reduction from burn, frostbite, and numb.
 對手因燒傷、凍傷和麻痺而受到的技能傷害減小效果增加50%。
 Upon entry during eclipse, heals the lowest HP ally or self by 33%.
 在日食出場時，為HP最低的隊友或自身恢復33%的HP。
-Non-biting attacks deal 50% more damage if this Pokémon used a biting move last turn.
-Non-biting attacks deal 50% more damage if this Pokémon used a biting move last turn.
-Restores its HP by 50% of the damage it deals to sleeping targets.
+This Pokémon's non-biting attacks deal 50% more damage if it used a biting move last turn.
+This Pokémon's non-biting attacks deal 50% more damage if it used a biting move last turn.
+This Pokémon restores its HP by 50% of the damage it deals to sleeping targets.
 攻擊睡眠中的目標會回覆自身的HP，回覆量為造成傷害的50%。
-Takes half damage from Fighting- and Rock-type moves.
+This Pokémon takes half damage from Fighting- and Rock-type moves.
 受到格鬥和岩石屬性技能攻擊時，傷害減半。
 Powers up Poison-type moves of itself and its allies by 50%.
 自身和同伴的毒屬性傷害增加50%。
-Heals based on the damage other battlers take from being poisoned.
+This Pokémon heals based on the damage other battlers take from being poisoned.
 根據其它精靈受到的中毒傷害恢復HP。
-Takes 30% less damage from Pokémon that are trapped.
+This Pokémon takes 30% less damage from Pokémon that are trapped.
 從被束縛的精靈那裡受到的傷害減小30%。
 Foes whose stats are lowered by this Pokémon keep those lowered stats even after switching.
 被它減小能力的對手被切換後，也依然保留被減小的能力。
-Increase the money rewarded by trainers from battles in which it participates by 50%.
-Increase the money rewarded by trainers from battles in which it participates by 50%.
+Increase the money rewarded by trainers from battles in which this Pokémon participates by 50%.
+Increase the money rewarded by trainers from battles in which this Pokémon participates by 50%.
 Whenever a grounded foe attacks, this Pokémon gains priority against them on the next turn.
 Whenever a grounded foe attacks, this Pokémon gains priority against them on the next turn.
 This Pokémon's Speed is doubled while using recoil moves.
 This Pokémon's Speed is doubled while using recoil moves.
-Boosts the power of sound moves by 30%. Sound moves ignore the target's modified Defense and Sp. Def.
+Boosts the power of this Pokémon's sound moves by 30%. Sound moves ignore the target's modified Defense and Sp. Def.
 增加聲音類技能的威力30%，並且聲音類技能無視目標增加或者減小的物防和特防。
-Powers up Ground-type moves by 50%.
+This Pokémon's Ground-type moves deal 50% more damage.
 地面屬性技能的威力增加50%。
 This Pokémon is the type of its first two moves. It can't use moves that aren't of its own types.
 This Pokémon is the type of its first two moves. It can't use moves that aren't of its own types.
-Powers up moves of the same type by 50%.
+Powers up this Pokémon's moves of the same type as it by 50%.
 與自身同屬性的技能威力會增加50%。
-Boosts the power of punch and pulse moves by 50%.
-Boosts the power of punch and pulse moves by 50%.
-During moonglow, take 35% less damage from attacks that aren't Steel-type.
-During moonglow, take 35% less damage from attacks that aren't Steel-type.
-After knocking out any Pokémon, summons moonglow for four turns.
-After knocking out any Pokémon, summons moonglow for four turns.
-Takes half damage from Dark- and Bug-type moves.
+Boosts the power of this Pokémon's punch and pulse moves by 50%.
+Boosts the power of this Pokémon's punch and pulse moves by 50%.
+During moonglow, this Pokémon takes 35% less damage from attacks that aren't Steel-type.
+During moonglow, this Pokémon takes 35% less damage from attacks that aren't Steel-type.
+After this Pokémon knocks out any Pokémon, summons moonglow for four turns.
+After this Pokémon knocks out any Pokémon, summons moonglow for four turns.
+This Pokémon takes half damage from Dark- and Bug-type moves.
 受到惡、蟲屬性技能攻擊傷害減半。
-Before using a status move against a single foe, lowers their Defense by two steps.
+Before this Pokémon uses a status move against a single foe, lowers their Defense by two steps.
 對單個對手使用變化類技能前，大幅度減小其物防。
 If an attacker would activate a random added effect on this Pokémon, that effect is placed on the attacker instead.
 在受到攻擊並觸發技能的附加效果時，該附加效果由對方承受。
-Moves that use stats other than the default deal 50% more damage.
+This Pokémon's moves that use stats other than the default deal 50% more damage.
 使用非技能本身默認的進攻端能力時，技能威力增加50%。
 If this Pokémon would faint while rampaging, it faints when the rampage ends instead. Its rampages last an additional turn.
 If this Pokémon would faint while rampaging, it faints when the rampage ends instead. Its rampages last an additional turn.
-Takes 20% less damage from neutrally effective attacks.
+This Pokémon takes 20% less damage from neutrally effective attacks.
 受到效果一般的攻擊時，受到的傷害減小20%。
 This Pokémon is Mutant-type.
 此精靈將視為基因屬性。
-Deals 30% more damage to targets that have an item. After attacking a foe, destroys their clothing items.
+This Pokémon deals 30% more damage to targets that have an item. After attacking a foe, destroys their clothing items.
 對攜帶物品的對手造成更高傷害，如果對手攜帶了衣服類物品，則將其破壞。
-After an attack reduces its HP below half, deals 1/4th of the attacker's HP back to the attacker.
+After an attack reduces this Pokémon's HP below half, deals 1/4th of the attacker's HP back to the attacker.
 被對手攻擊令自身HP降到一半以下時，使對方減小1/4的HP。
-Immune to Poison-type moves and raises Attack and Sp. Atk instead.
+This Pokémon is immune to Poison-type moves and raises Attack and Sp. Atk instead.
 免疫毒屬性技能，被毒屬性技能擊中時物攻和特攻增加1級。
 Whenever a foe's poison worsens, this Pokémon heals for 25% max HP.
 當對手中毒每次惡化時，自身恢復25%HP。
 Powers up Grass-type moves of itself and its allies by 50%.
 自身和同伴的草屬性技能威力增加50%。
-Gains the opposite side's last used move as a 5th move.
-Gains the opposite side's last used move as a 5th move.
+This Pokémon gains the opposite side's last used move as a 5th move.
+This Pokémon gains the opposite side's last used move as a 5th move.
 This Pokémon's Dragon-type attacks become spread and drain 33% HP.
 This Pokémon's Dragon-type attacks become spread and drain 33% HP.
-Heals non-volatile status conditions and resets stat changes after knocking out any Pokémon.
+This Pokémon heals non-volatile status conditions and resets stat changes after knocking out any Pokémon.
 擊倒任意精靈後，回覆穩定性異常並重置能力等級。
 At the end of each turn, itself and each ally heals for 1/16th of their HP.
 每回合結束時，該精靈和每個同伴會恢復其最大生命值的1/16。
-Changes into another form of your choosing when its HP is lowered below half.
-Changes into another form of your choosing when its HP is lowered below half.
+This Pokémon changes into another form of your choosing when its HP is lowered below half.
+This Pokémon changes into another form of your choosing when its HP is lowered below half.
 This Pokémon's random crit moves are always critical if there is an active Room.
 This Pokémon's random crit moves are always critical if there is an active Room.
 During the Full Moon, this Pokémon saps the enemy Pokémon of their vitality, leeching them.
@@ -44564,29 +44590,31 @@ Negates enemy status moves that target this Pokémon or create hazards around it
 Negates enemy status moves that target this Pokémon or create hazards around it.
 Boosts this Pokémon's Attack by 30% in sunshine.
 Boosts this Pokémon's Attack by 30% in sunshine.
-Double Sp. Def in eclipse.
+Double this Pokémon's Sp. Def in eclipse.
 日食天氣時，特防翻倍。
-Boosts Speed by 50% in rainstorm. Can't miss during rainstorm.
+Boosts this Pokémon's Speed by 50% in rainstorm. Can't miss during rainstorm.
 在暴雨天氣中，速度增加50%，且攻擊必定命中。
-Immune to weather downsides, and takes 20% less damage from attacks during weather.
+Upon entry, this Pokémon uses Tsunami.
+Upon entry, this Pokémon uses Tsunami.
+This Pokémon is immune to weather downsides, and takes 20% less damage from attacks during weather.
 免疫天氣的負面效果，在天氣變化時減小受到的傷害。
-Powers up all tagged moves by 20%.
-Powers up all tagged moves by 20%.
-Takes 50% less damage from not-very-effective or barely-effective attacks.
+Boosts the power of all tagged moves of this Pokémon by 20%.
+Boosts the power of all tagged moves of this Pokémon by 20%.
+This Pokémon takes 50% less damage from not-very-effective or barely-effective attacks.
 受到效果不佳的技能攻擊時，減小受到的傷害。
-Draws in moves from foes with base power 100 or more. Takes 15% less move damage.
+This Pokémon draws in moves from foes with 100 base power or more. Takes 15% less move damage.
 吸引基礎攻擊力超過100的對手攻擊，並減小15%受到的傷害。
-Uses Power Split upon entry or when hit by a move.
+This Pokémon uses Power Split upon entry against the closest foe or when hit by a move.
 進入戰鬥或被命中時，使用力量平分。
 Upon entry, summons a Primal Forest on this Pokémon's side for six turns.
 進入戰鬥時，召喚持續六個回合的原始之森。
 Upon entry, creates a Willful Room for four turns, reducing all hits by 30 damage.
 出場時，創建一個持續4回合的意願空間，減小所有攻擊30點傷害。
-During hail, immune to Fire- and Electric-type moves.
+During hail, this Pokémon is immune to Fire- and Electric-type moves.
 冰雹天氣時，免疫火和電屬性技能。
-Restores HP based on damage taken by others from hail, and increases hail damage by 50%.
-Restores HP based on damage taken by others from hail, and increases hail damage by 50%.
-After knocking out any Pokémon, raises its Sp. Atk and Sp. Def.
+Restores this Pokémon's HP based on damage taken by others from hail, and increases hail damage by 50%.
+Restores this Pokémon's HP based on damage taken by others from hail, and increases hail damage by 50%.
+Raises this Pokémon's Sp. Atk and Sp. Def after knocking out any Pokémon.
 擊倒任意精靈後，特攻和特防增加1級。
 The random added effects of moves by all battlers always activate.
 所有精靈使用技能時必定觸發附加效果。
@@ -44598,9 +44626,9 @@ Upon entry, summons Summer Festivals on this Pokémon's side for four turns.
 Upon entry, summons Summer Festivals on this Pokémon's side for four turns.
 Upon entry, summons Winter Hunts on this Pokémon's side for four turns.
 Upon entry, summons Winter Hunts on this Pokémon's side for four turns.
-Ground-type moves deal 50% more damage in eclipse.
+Powers up this Pokémon's Ground-type moves by 50% in eclipse.
 日食天氣時，地面屬性技能威力增加50%。
-Uses Dragon Dance if an attack lowers its HP below half.
+This Pokémon uses Dragon Dance if an attack lowers its HP below half.
 如果被攻擊將自身HP降至50%或以下，就會使用龍舞。
 Boosts the power of rampaging moves by 30%, and makes them physical or special based on which would be more effective.
 將暴走類技能的威力增加30%，並根據哪種更有效將其變為物理或特殊技能。
@@ -65314,6 +65342,22 @@ It doesn't affect {1} since it's {2} {3}-type...
 It doesn't affect {1} since it's {2} {3}-type...
 But it failed, since {1} & {2} share the exact same types!
 But it failed, since {1} & {2} share the exact same types!
+But it failed, since there are no valid choices in {1}!
+But it failed, since there are no valid choices in {1}!
+{1} stretched out its arms to guard {2}!
+{1} stretched out its arms to guard {2}!
+Trade for Origin Ore
+Trade for Origin Ore
+But it failed, since {1} can't be numbed!
+But it failed, since {1} can't be numbed!
+But it failed, since {1} can't be leeched!
+But it failed, since {1} can't be leeched!
+Tsunami
+Tsunami
+{1} senses a great wave approaching!
+{1} senses a great wave approaching!
+Devastating waves are forming around {1}!
+Devastating waves are forming around {1}!
 [27]
 0
 Animated
@@ -67167,6 +67211,12 @@ FrigidReflection
 FrigidReflection
 GutPunch
 GutPunch
+Aftershock Move ID
+Aftershock Move ID
+Aftershock Used
+Aftershock Used
+Aftershock Target
+Aftershock Target
 Spray and Pray
 Spray and Pray
 Curled Up
