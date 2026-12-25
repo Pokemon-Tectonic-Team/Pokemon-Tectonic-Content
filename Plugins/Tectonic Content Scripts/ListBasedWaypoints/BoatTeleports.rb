@@ -63,7 +63,7 @@ def unlockBoatingSpot(dockID, ignoreAlreadyActive = false)
     dockInfo = DOCK_LOCATIONS[dockID]
     raise _INTL("Dock ID {1} has no unlock_switch defined. Cannot unlock!", dockID) if dockInfo[:unlock_switch].nil?
     return if getGlobalSwitch(dockInfo[:unlock_switch]) && !ignoreAlreadyActive
-    mapName = dockInfo[:map_name]
+    mapName = _INTL(dockInfo[:map_name])
     text = _INTL("You can now travel to <imp>{1}</imp> on your boat!", mapName)
     pbMessage(_INTL("\\wm{1}\\me[Slots win]\\wtnp[80]\1", text))
     pbSetGlobalSwitch(dockInfo[:unlock_switch])
