@@ -1677,7 +1677,7 @@ Enfim, que tal uma batalhazinha rápida?
 Phione here hasn’t been slacking, and I want to show it a proper duel.
 A Phione aqui não tem sido nada preguiçosa, e eu quero mostrar pra ela como é uma batalha de verdade.
 You down?
-Tá afim?
+Tá a fim?
 Oh, yeah, take your time. I think I might need a few minutes to get Phione psyched up anyways.
 Ah, claro, sem pressa. Acho que vou precisar de alguns minutos para preparar Phione psicologicamente, de qualquer forma.
 Thanks. Don’t go easy on me, OK?
@@ -5146,7 +5146,7 @@ I é aí qui eu entro. A cartera fica um cadin mais leve, mas a mente fica em pa
 Great. Let’s keep these things fighting fit.
 Ótimo. Vamo mantê essas coisinha em boa forma.
 You down to help me train these?
-Tá afim di mi ajudá a treiná?
+Tá a fim di mi ajudá a treiná?
 You ain’t just any two-bit tourist, are you?
 Tu num é só um turista quarqué, né?
 Tell me: you got a rival? Someone that you keep running into at the worst times? Pushes you to your limit?
@@ -7834,7 +7834,7 @@ Um folheto estampado com a logo da Equipe Chasm.
 Some loose paper displaying the LuxTech logo.
 Um pedaço solto de papel com a logo da LuxTech.
 ...Ain’t really feelin’ it today, \PN.
-...Num tô muito afim hoje, \PN.
+...Num tô muito a fim hoje, \PN.
 Y’know, I’m a fan of yours, gotta admit. Like your style. Like how you move. Like how you fight.
 Sabe, eu sô fãzona tua, eu tenho qui admití. Eu gosto do teu istilo. Do jeito qui tu si move. Do jeito qui tu luta.
 Remind me of Yez, more than a li’l. But... I just ain’t feelin’ up to small talk. Today’s a day for big happenings, y’see?
@@ -10461,225 +10461,225 @@ Tá de brincadeira.
 You’re not even going to try?
 Você não vai nem tentar?
 I can’t believe you’d even consider it.
-I can’t believe you’d even consider it.
+Não dá para acreditar que você considerou recusar.
 You -- I can’t believe it.
-You -- I can’t believe it.
+Você -- inacreditável.
 You really are an asshole, aren’t you?
-You really are an asshole, aren’t you?
+Você é babaca mesmo, não é?
 You just want an opportunity to be smugly superior, like you always have.
-You just want an opportunity to be smugly superior, like you always have.
+Você só quer uma oportunidade para ter uma vantagenzinha e ser arrogante, como sempre fez.
 Figures. The only reason you’re doing this is to get more attention from mom.
-Figures. The only reason you’re doing this is to get more attention from mom.
+Faz sentido. O único motivo de você estar fazendo isso é para ter mais atenção da nossa mãe. 
 Well, go on. See how far that attitude gets you.
-Well, go on. See how far that attitude gets you.
+Bom, vai em frente. Vamos ver até onde essa atitude vai te levar.
 I’m leaving.
-I’m leaving.
+Eu tô vazando.
 The Grand Hotel:
-The Grand Hotel:
+O Grande Hotel:
 Makya's first five-star hotel!
-Makya's first five-star hotel!
+O primeiro hotel cinco estrelas Makiense!
 Poor Bence and Zoé, the two can't seem to agree on anything.
-Poor Bence and Zoé, the two can't seem to agree on anything.
+Ah, Bence e Zoé. Esses dois parecem não concordar com nada.
 If they took working together more seriously, the Gym might be much harder!
-If they took working together more seriously, the Gym might be much harder!
+Se eles levassem essa coisa de trabalho em equipe mais a sério, o Ginásio seria bem mais difícil!
 Zoé has a penchant for more supportive Pokemon.
-Zoé has a penchant for more supportive Pokemon.
+A Zoé é mais inclinada a usar Pokémon de suporte.
 Bence is the opposite. He mainly focuses on offense.
-Bence is the opposite. He mainly focuses on offense.
+Bence é o oposto. Ele foca principalmente no ataque.
 On the surface, the ideals seem conflicting, but they'd actually work together quite well.
-On the surface, the ideals seem conflicting, but they'd actually work together quite well.
+A primeira vista, esses dois ideais parecem ser conflitantes, mas, na verdade, eles funcionam muito bem juntos.
 So you've got the Solidarity Badge. Well done!
-So you've got the Solidarity Badge. Well done!
+Então você conseguiu a Insígnia Da Solidariedade. Boa!
 You're well on your way to becoming a champion.
-You're well on your way to becoming a champion.
+Você tá no caminho certo para se tornar Medalhista.
 I bet the Trainers at the Battle Plaza are itching to battle you.
-I bet the Trainers at the Battle Plaza are itching to battle you.
+Aposto que os Treinadores na Praça De Batalha mal podem esperar para batalharem contra você.
 Bence and Zoé... Zence... Boé...
-Bence and Zoé... Zence... Boé...
+Bence e Zoé... Zence... Boé...
 Oh, forgive me, the thought of taking on two gym leaders at the same time is stressing me out a little.
-Oh, forgive me, the thought of taking on two gym leaders at the same time is stressing me out a little.
+Ah, foi mal, essa ideia de enfrentar dois líderes de ginásio ao mesmo tempo tá me estressando um pouquinho.
 I hope my current team will work well against them, but I can't know for sure.
-I hope my current team will work well against them, but I can't know for sure.
+Espero que a minha equipe atual funcione bem contra eles, mas não tem como saber 100%.
 Help me out, pal, by being my test dummy? I'll wait for your answer.
-Help me out, pal, by being my test dummy? I'll wait for your answer.
+Me dá uma mãozinha, parça. Dá para ser minha cobaia? Vou esperar a sua resposta.
 The choice to battle me is an easy one. Got a round in ye?
-The choice to battle me is an easy one. Got a round in ye?
+Escolher batalhar comigo é fácil. Tá a fim?
 Understood.
-Understood.
+Entendido.
 I'll be here until you wish to battle.
 Estarei bem aqui, caso queira batalhar.
 No regrets!
-No regrets!
+Nada de arrependimentos!
 Hmm... should I go make a different team? Agh, I'm not sure...
-Hmm... should I go make a different team? Agh, I'm not sure...
+Hmm... eu deveria montar uma equipe diferente? Ahh, não sei...
 If only I had chosen different moves. Maybe I could have won that one.
-If only I had chosen different moves. Maybe I could have won that one.
+Acho que, se eu tivesse escolhido uns movimentos diferentes, teria ganho essa.
 Restoring my Pokemon to full health, though, ain't much of a choice.
-Restoring my Pokemon to full health, though, ain't much of a choice.
+Mas curar meus Pokémon não é bem uma escolha.
 Give me the chance, and we can face off again.
-Give me the chance, and we can face off again.
+Me deixa fazer isso, e aí a gente pode se enfrentar de novo.
 Your victory over the Prizca West Gym... it leaves me with no choice but to follow in your footsteps.
-Your victory over the Prizca West Gym... it leaves me with no choice but to follow in your footsteps.
+Sua vitória contra o Ginásio Da Prizca Ocidental... não me deixa muita escolha a não ser seguir os seus passos.
 Wish me luck!
-Wish me luck!
+Me deseje sorte!
 There you are. Ready now?
-There you are. Ready now?
+Então você tá aí. Tudo pronto agora?
 You’re insufferable some times, you know that?
-You’re insufferable some times, you know that?
+Você é insuportável às vezes, sabia disso?
 That last one was… real close.
-That last one was… real close.
+Essa última foi… bem por pouco.
 East: Battle Plaza
-East: Battle Plaza
+Leste: Praça De Batalha
 South: Eleig River Crossing
-South: Eleig River Crossing
+Sul: Travessia Do Rio Eleig
 Business Sector
-Business Sector
+Setor Empresarial
 Hello! Would you be interested in signing a petition to demolish the road?
-Hello! Would you be interested in signing a petition to demolish the road?
+Olá! Tem interesse em assinar uma petição pela demolição da estrada?
 This road currently has no financial benefit to the city ever since the bridge to the south was destroyed.
-This road currently has no financial benefit to the city ever since the bridge to the south was destroyed.
+No momento, esta estrada não tem nenhum benefício financeiro para a cidade, tendo em vista que a ponte ao sul foi destruída.
 It's quite an eyesore, and it disrupts pedestrian traffic.
-It's quite an eyesore, and it disrupts pedestrian traffic.
+É bem desagradável aos olhos e ela atrapalha a circulação de pedestres.
 Every signature counts.
-Every signature counts.
+Toda e qualquer assinatura é bem-vinda.
 Are you sure? Prizca only stands to gain!
-Are you sure? Prizca only stands to gain!
+Tem certeza? Prizca só tem a ganhar com isso!
 Thank you so much! You've contributed to Prizca's future.
-Thank you so much! You've contributed to Prizca's future.
+Muito obrigada! Você contribuiu para o futuro de Prizca.
 Ah, you again.
-Ah, you again.
+Ah, você de novo.
 Have you changed your mind about signing?
-Have you changed your mind about signing?
+Mudou de ideia quanto a assinar a petição?
 Eventually, we'll get enough signatures that the city's council has to listen.
-Eventually, we'll get enough signatures that the city's council has to listen.
+Eventualmente, vamos acabar conseguindo assinaturas suficientes para fazer a câmara municipal nos ouvir.
 The city will be much better off for pedestrians.
-The city will be much better off for pedestrians.
+A cidade vai ser muito melhor para os pedestres.
 It's weird seeing the streets here so empty.
-It's weird seeing the streets here so empty.
+É estranho ver as ruas daqui tão vazias.
 It's a combination of the road closure, and the Battle Festival happening right nearby.
-It's a combination of the road closure, and the Battle Festival happening right nearby.
+É uma combinação de fatores: os fatos da rua estar fechada e do Festival De Batalha estar acontecendo aqui por perto.
 Tourism Sector
-Tourism Sector
+Setor Turístico
 Aquatopia offers ocean fishing trips and competitions.
-Aquatopia offers ocean fishing trips and competitions.
+Aquatopia oferece passeios e concursos de pesca no oceano.
 They're the best fishing experience in Makya!
-They're the best fishing experience in Makya!
+Eles proporcionam a melhor experiência de pesca de Makya!
 Pokemon Tectonic Development Team
-Pokemon Tectonic Development Team
+Equipe De Desenvolvimento Do Pokémon Tectonic
 Closed while Bence....participate in the Makya Championship Tournament.
-Closed while Bence....participate in the Makya Championship Tournament.
+Fechado enquanto Bence <s>e Zoé</s> participam do Campeonato Makiense.
 Heavy graffiti covers a part that you think may have said "and Zoé"
-Heavy graffiti covers a part that you think may have said "and Zoé"
+Uma pichação densa cobre uma parte da placa que dizia "e Zoé".
 I finally got my hands on some Fire Stones!
-I finally got my hands on some Fire Stones!
+Finalmente consegui algumas Pedras De Fogo!
 I got 'em at the Evolution Market.
-I got 'em at the Evolution Market.
+Comprei elas no Mercado De Evolução.
 In case you're wondering -- it's a building in the very north of the Battle Plaza.
-In case you're wondering -- it's a building in the very north of the Battle Plaza.
+Caso esteja se perguntando — é um prédio que fica no extremo norte da Praça De Batalha.
 Right next to the entrance to the Tournament Grounds.
-Right next to the entrance to the Tournament Grounds.
+Bem ao lado da entrada do Local Do Torneio.
 I'm a bit of a Striker.
-I'm a bit of a Striker.
+Eu sou meio que um Atacante.
 I got all sorts of tools that I can use to put the ball in the net.
-I got all sorts of tools that I can use to put the ball in the net.
+Tenho todo tipo de ferramenta para me ajudar a colocar a bola na rede.
 This one's my favorite.
-This one's my favorite.
+Esse carinha aqui é o meu favorito.
 You would not believe the mix-ups I do with this.
-You would not believe the mix-ups I do with this.
+Você não iria acreditar na bagunça que eu faço usando isso.
 I might be the best to ever do it, just saying.
-I might be the best to ever do it, just saying.
+Talvez eu seja o melhor do mundo fazendo isso, modéstia à parte.
 Makyan Air Travel Agency
-Makyan Air Travel Agency
+Agência Makiense De Turismo Aéreo
 Aegis Insurance
-Aegis Insurance
+Seguradora Aegis
 Full Blast Records
-Full Blast Records
+Gravadora Full Blast
 Prizca Traffic Control
-Prizca Traffic Control
+Controle De Tráfego De Prizca
 Look at the shiny bird!
-Look at the shiny bird!
+Olha só para aquele passarinho brilhante!
 I wanna go up there to talk to it, but my dads never let me.
-I wanna go up there to talk to it, but my dads never let me.
+Eu quero subir lá em cima e falar com ele, mas os meus papais não me deixam.
 When I grow up, I wanna be a shiny bird...
-When I grow up, I wanna be a shiny bird...
+Quando eu crescer, eu quero ser um passarinho brilhante...
 Whooo-ee, look at them water towers!
-Whooo-ee, look at them water towers!
+Eitcha eitcha, óia só pra essas torre di água!
 Always surprises me how much is needed for concrete and other such manufacturin'.
-Always surprises me how much is needed for concrete and other such manufacturin'.
+Eu sempre fico surpreso em vê o quanto é necessárir pra fazê concreto i otros produto iguar.
 And I thought growin' crops needed a lot...
-And I thought growin' crops needed a lot...
+I eu achano qui cuidá das plantação precisava di bastante coisa...
 Local legend has it that these stone pillars are quite old.
-Local legend has it that these stone pillars are quite old.
+Lendas locais dizem que esses pilares de pedra são muito antigos.
 Bence claims that they were here before plans to construct Prizca West, let alone specifically this gym.
-Bence claims that they were here before plans to construct Prizca West, let alone specifically this gym.
+O Bence diz que eles estavam aqui antes mesmo dos planos de construir a Prizca Ocidental sequer existirem, quanto mais dos planos para especificamente este Ginásio.
 Makya does have its fair share of strange rock formations, I'll give you that.
-Makya does have its fair share of strange rock formations, I'll give you that.
+Makya tem muitas formações rochosas estranhas, isso é verdade.
 But Chasm members could talk about Pikachu being an Electric-type and I'd still pull out my MasterDex to double check.
-But Chasm members could talk about Pikachu being an Electric-type and I'd still pull out my MasterDex to double check.
+Mas os membros da Chasm poderiam dizer para mim que o Pikachu é um tipo Elétrico, e eu ainda assim daria uma olhada na minha MasterDex para conferir se é verdade.
 Now that there's no cars on the road, there's nobody gonna stop me from tearing it up wherever the hell I want!!
-Now that there's no cars on the road, there's nobody gonna stop me from tearing it up wherever the hell I want!!
+Agora que não tem nenhum carro na estrada, ninguém vai me impedir de botar o pé na tábua com a minha bike onde eu bem entender!!
 Have you heard of the Black Market, located in the sewers beneath the city?
-Have you heard of the Black Market, located in the sewers beneath the city?
+Já ouviu falar do Mercado Negro, que fica nos esgotos debaixo da cidade?
 Once I find it, I'll be sure to dish out some justice.
-Once I find it, I'll be sure to dish out some justice.
+Quando eu conseguir encontrar ele, vou trazer justiça para esses canalhas.
 Those ruffians give Prizca a bad name!
-Those ruffians give Prizca a bad name!
+Esses babacas sujam a imagem de Prizca!
 I'm following a list I found online: "Prizca West's Best Sights for Intrepid Tourists."
-I'm following a list I found online: "Prizca West's Best Sights for Intrepid Tourists."
+Eu tô seguindo um guia que encontrei na Internet: "As melhores vistas da Prizca Ocidental para turistas corajosos".
 The agenda for today includes a visit to a... cement company.
-The agenda for today includes a visit to a... cement company.
+A agenda de hoje inclui uma visita a uma... empresa de cimentos.
 Maybe it'll be less boring than it sounds.
-Maybe it'll be less boring than it sounds.
+Talvez acabe sendo menos chato do que parece.
 I'm on break. Nothing much to do until the rock shipment's done being unloaded.
-I'm on break. Nothing much to do until the rock shipment's done being unloaded.
+Estou fazendo uma pausa. Não tem muito o que fazer enquanto essa remessa de pedras é descarregada.
 What's that? You wanna know where the rocks come from?
-What's that? You wanna know where the rocks come from?
+Como é? Você quer saber de onde as pedras vêm?
 There's a big quarry to the north, near one of the mountains up there.
-There's a big quarry to the north, near one of the mountains up there.
+Tem uma grande pedreiro ao norte, perto de uma das montanhas lá.
 It's not part of Makya anymore, but there's a lot of historic ties, so business relations are good.
-It's not part of Makya anymore, but there's a lot of historic ties, so business relations are good.
+Não faz mais parte de Makya, mas existem muitos laços históricos, então as relações comerciais são boas.
 \PN. Good to see you looking well.
-\PN. Good to see you looking well.
+\PN. É bom ver que você está bem.
 I've heard a lot about your recent exploits.
-I've heard a lot about your recent exploits.
+Ouvi falar muito sobre seus feitos recentes.
 Your performance in the gym challenge has been quite impressive.
-Your performance in the gym challenge has been quite impressive.
+Seu desempenho no desafio de ginásios tem sido bem impressionante.
 I spent some time as a gym trainer under Victoire, so believe me when I say it's rare to see someone of your caliber.
-I spent some time as a gym trainer under Victoire, so believe me when I say it's rare to see someone of your caliber.
+Passei um tempo como um treinador no ginásio da Victoire, então acredite em mim quando digo que é difícil encontrar alguém do seu calibre.
 *sigh*
-*sigh*
+*suspiro*
 You must think I’m so full of shit.
-You must think I’m so full of shit.
+Você deve estar pensando que eu tô falando um monte de baboseiras.
 They told me to impress you, so that’s what I’ve been doing…
-They told me to impress you, so that’s what I’ve been doing…
+Me mandaram te impressionar, então é isso que eu tenho feito…
 I just don’t care anymore.
-I just don’t care anymore.
+Eu não ligo mais.
 You’re more than a rich jerk with connections.
-You’re more than a rich jerk with connections.
+Você é muito mais do que só uma criancinha rica com contatos.
 You're actually good at this stuff. At battling. At Pokemon.
-You're actually good at this stuff. At battling. At Pokemon.
+Você é competente de verdade nessa coisa toda. Em batalhar. Em lidar com Pokémon.
 This one can be used to swap Pokemon into alternate forms.
-This one can be used to swap Pokemon into alternate forms.
+Você pode usar isso aí para trocar a forma de um Pokémon.
 Despite the name, it doesn’t apply to all Pokemon.
-Despite the name, it doesn’t apply to all Pokemon.
+Apesar do nome, não funciona com qualquer Pokémon.
 Just ones that can change outside of battle. Rotom, Deerling, Burmy,... some others...
-Just ones that can change outside of battle. Rotom, Deerling, Burmy,... some others...
+Só com aqueles que podem mudar de forma fora de batalha. Rotom, Deerling, Burmy... e uns outros...
 I hope you enjoyed it, because that’s the last spiel you’re gonna get from me.
-I hope you enjoyed it, because that’s the last spiel you’re gonna get from me.
+Espero que goste, por que vai ser o último apetrecho que estarei te entregando.
 There’s a job that needs doing in the world’s weirdest cave… and I’m the person for the job.
-There’s a job that needs doing in the world’s weirdest cave… and I’m the person for the job.
+Tem um trabalho a ser feito na caverna mais estranha do mundo… e eu sou o cara pro serviço.
 I have to be.
-I have to be.
+Eu <i>tenho</i> que ser.
 That being said... where has Michi gone off to? She was here a moment ago...
-That being said... where has Michi gone off to? She was here a moment ago...
+Tendo dito isso... onde será que a Michi foi parar? Ela estava aqui agorinha há pouco...
 There you are! Come on Michi, we have a job to do.
-There you are! Come on Michi, we have a job to do.
+Aí está você! Vem cá, Michi, temos um trabalho a fazer.
 Stone pillars tower over the gym.
-Stone pillars tower over the gym.
+Pilares de pedra se erguem sobre o ginásio.
 They almost look like fingers, reaching through the ground.
-They almost look like fingers, reaching through the ground.
+Quase se parecem com dedos. Como se estivessem se estendendo por baixo do solo.
 It doesn't look like this has moved in a while.
-It doesn't look like this has moved in a while.
+Essa cancela não parece ter sido movida recentemente.
 What are you doing here?
 O que faz aqui?
 Which one are you?
@@ -10741,9 +10741,9 @@ Um minuto.
 Yeah. Let's go.
 Sim. Vamos.
 Not interested.
-Not interested.
+Não tenho interesse.
 Sure.
-Sure.
+Claro.
 [Map156]
 [Map157]
 The destruction of the bridge over at the Eleig River Crossing has really put a hamper on things.
