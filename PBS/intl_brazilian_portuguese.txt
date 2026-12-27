@@ -10796,35 +10796,35 @@ Bits of Whimsicott fluff are stuck to the tips of the leaves.
 Pedacinhos de plumagem de Whimsicott estão presos às pontas das folhas.
 [Map158]
 I've been hiking through Southern Makya.
-I've been hiking through Southern Makya.
+Tenho feito trilhas pelo Sul de Makya.
 It was great. Even the settled places like Novo Town have a good amount of nature in 'em.
-It was great. Even the settled places like Novo Town have a good amount of nature in 'em.
+Tem sido ótimo. Até mesmo os lugares mais urbanos, como a Cidade Nova, têm uma boa quantidade de natureza neles.
 Being back here feels strange now...
-Being back here feels strange now...
+Estar de volta aqui é um pouco estranho agora...
 A wandering Trainer decided to leave their Galarian Corsola with us.
-A wandering Trainer decided to leave their Galarian Corsola with us.
+Uma treinadora que passava por aqui decidiu deixar seu Corsola De Galar conosco.
 They claimed that they could no longer take care of it.
-They claimed that they could no longer take care of it.
+Ela nos disse que não tinha mais condições de cuidar dele.
 This Center has no capacity to take care of this Pokemon long term, so we are asking Trainers to adopt it.
-This Center has no capacity to take care of this Pokemon long term, so we are asking Trainers to adopt it.
+Este Centro não tem infraestrutura para cuidar dele a longo prazo, então estamos procurando alguém para adotá-lo.
 Very well. You can find me here if you change your mind.
-Very well. You can find me here if you change your mind.
+Certo. Estarei aqui se você mudar de ideia.
 Very well.
-Very well.
+Certo.
 Take good care of it.
-Take good care of it.
+Cuide bem dele.
 Take good care of that Corsola, Trainer.
-Take good care of that Corsola, Trainer.
+Cuide bem desse Corsola, Viajante.
 You can check online for tips on caring for it.
-You can check online for tips on caring for it.
+Você pode procurar na internet por dicas de cuidado.
 Thanks to its ability, Swoobat can wear two pieces of saftey gear! It can work on construction sites!
-Thanks to its ability, Swoobat can wear two pieces of saftey gear! It can work on construction sites!
+Graças à sua habilidade, Swoobat pode vestir dois equipamentos de segurança! Ele pode trabalhar em canteiros de obras! 
 Thanks to my Swoobat's ability, it's completely code compliant for construction!
-Thanks to my Swoobat's ability, it's completely code compliant for construction!
+Graças à habilidade do meu Swoobat, ele está completamente em conformidade com as normas de segurança para construção!
 Not interested.
-Not interested.
+Não tenho interesse.
 Sure, I'll adopt it.
-Sure, I'll adopt it.
+Claro, posso adotar.
 [Map159]
 Yo. I'm the travel guide to Orre.
 Yo. I'm the travel guide to Orre.
