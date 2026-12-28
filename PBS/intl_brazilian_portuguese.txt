@@ -7106,7 +7106,7 @@ Arquivo De Servidores
 Untouched boxes lie covered in frost.
 Caixas intocadas estão cobertas de gelo no chão.
 The shelves are neatly lined with canned food and healing potions.
-As prateleiras estão organizadamente preenchidasa com comida enlatada e poções de cura.
+As prateleiras estão organizadamente preenchidas com comida enlatada e poções de cura.
 [Map99]
 [Map100]
 Hello stranger.
@@ -10827,251 +10827,251 @@ Sure, I'll adopt it.
 Claro, posso adotar.
 [Map159]
 Yo. I'm the travel guide to Orre.
-Yo. I'm the travel guide to Orre.
+Opa. Sou o guia de turismo para Orre.
 Yeah, this setup is pretty scuffed.
-Yeah, this setup is pretty scuffed.
+É, a situação aqui é um tanto precária.
 If you know what Orre's about and you're still here, you probably don't care about fanfare anyways.
-If you know what Orre's about and you're still here, you probably don't care about fanfare anyways.
+Mas, se você sabe como as coisas são em Orre e ainda está aqui, você provavelmente nem liga para formalidades.
 Travel Agency: Galar
-Travel Agency: Galar
+Agência de Turismo: Galar
 Travel Agency: Alola
-Travel Agency: Alola
+Agência de Turismo: Alola
 Travel Agency: Kalos
-Travel Agency: Kalos
+Agência de Turismo: Kalos
 Travel Agency: Orre
-Travel Agency: Orre
+Agência de Turismo: Orre
 There's a lot of places to travel in the world.
-There's a lot of places to travel in the world.
+Há muitos lugares no mundo para viajar.
 It's nice to see that other regions are open to Makya, despite all the stuff with Team Chasm.
-It's nice to see that other regions are open to Makya, despite all the stuff with Team Chasm.
+É legal ver que outras regiões estão abertas para Makya, mesmo com toda a confusão com a Equipe Chasm.
 Interested in a little trip to Kalos, no?
-Interested in a little trip to Kalos, no?
+Tem interesse em fazer uma viagenzinha para Kalos? Não?
 Perhaps you are interested in visiting the grand city of Lumiose?
-Perhaps you are interested in visiting the grand city of Lumiose?
+Talvez queira visitar a grande cidade de Lumiose?
 Or are you enticed by some landmarks like the Pokeball Factory or the Castle of Chivalry?
-Or are you enticed by some landmarks like the Pokeball Factory or the Castle of Chivalry?
+Ou tem mais interesse em pontos turísticos como a Fábrica De Pokébolas ou o Castelo Da Cavalaria?
 Or are you one of those weirdos who want to visit Pikachu Land?
-Or are you one of those weirdos who want to visit Pikachu Land?
+Ou você é uma daquelas pessoas esquisitas que querem visitar a Terra Pikachu?
 Its wings are the color of a Sandstorm.
-Its wings are the color of a Sandstorm.
+Suas asas são da cor de uma Tempestade De Areia.
 Its wings look like a Pokéball!
-Its wings look like a Pokéball!
+Suas asas se parecem com Pokébolas!
 It's a little hard to see, but Makya and Alola have a lot in common.
-It's a little hard to see, but Makya and Alola have a lot in common.
+É meio difícil de notar, mas Makya e Alola têm muita coisa em comum.
 Team Chasm has gone the way of Team Skull.
-Team Chasm has gone the way of Team Skull.
+A Equipe Chasm seguiu o caminho da Equipe Skull.
 While Team Skull was never as menacing, both regions still have to deal with what comes next.
-While Team Skull was never as menacing, both regions still have to deal with what comes next.
+Embora a Equipe Skull não ter sido tão ameaçadora, ambas as regiões ainda têm que lidar com as consequências a seguir.
 Alola! Welcome to the Alolan Travel Agency!
-Alola! Welcome to the Alolan Travel Agency!
+Alola! Boas-vindas à Agência De Turismo de Alola!
 Here we can get you set up with a...
-Here we can get you set up with a...
+Aqui, podemos te providenciar uns...
 ...
 ...
 Hey, is that a surfboard? You surf?
-Hey, is that a surfboard? You surf?
+Pera aí, isso daí é uma prancha de surfe? Você surfa?
 Hey! Parker! C'mere, this dude surfs!
-Hey! Parker! C'mere, this dude surfs!
+Ô, Parker! Vem cá, essa pessoa aqui surfa!
 Man, how cool is that!
-Man, how cool is that!
+Caaara, que maneiro!
 Yo, tell ya what, dude. You might be able to help us.
-Yo, tell ya what, dude. You might be able to help us.
+Vou te falar um negócio, bro. Talvez você consiga nos ajudar.
 We were trying to catch some waves out on County Park Lake.
-We were trying to catch some waves out on County Park Lake.
+A gente tava tentando pegar umas ondas lá no lago do Parque Municipal.
 We had a box of stuff we were gonna use to par --
-We had a box of stuff we were gonna use to par --
+A gente tava com uma caixa cheia de umas coisas que a gente ia usar para fe...
 Enjoy a nice evening with. But we got attacked by this huge Gyarados!
-Enjoy a nice evening with. But we got attacked by this huge Gyarados!
+...Aproveitar uma noite agradável. Mas aí a gente foi atacado por um enorme Gyarados!
 If you manage to grab it and bring it back to us, we'll hook you up with an Alolan Wreath.
-If you manage to grab it and bring it back to us, we'll hook you up with an Alolan Wreath.
+Se você conseguir recuperar a caixa e trazer ela de volta para nós, a gente te dá um Adorno De Alola.
 A whole evolution item! How cool, right?
-A whole evolution item! How cool, right?
+Um item bacana de evolução! Maneiro, né?
 Just bring back the box of stuff, and don't tell anyone.
-Just bring back the box of stuff, and don't tell anyone.
+Só traz aquela caixa com as nossas coisas de volta e não conta para ninguém.
 You got the box of stuff? The one we lost at the County Park Lake?
-You got the box of stuff? The one we lost at the County Park Lake?
+Você pegou a caixa com as nossas coisas? A que a gente perdeu no Lago do Parque Municipal?
 Yo! You got it! Hot damn!
-Yo! You got it! Hot damn!
+Aí! Você pegou! Caraca!
 A deal is a freakin' deal! The Wreath's all yours.
-A deal is a freakin' deal! The Wreath's all yours.
+Um acordo é um acordo! O Adorno é todo seu.
 You know, I bet there's all sorts of cool items tucked away in water-y areas all over Makya.
-You know, I bet there's all sorts of cool items tucked away in water-y areas all over Makya.
+Sabe, eu aposto que tem todo tipo de itens maneiros escondidos em áreas de água ao redor de Makya.
 Tons of dummies have probably lost some important crap while trying to swim.
-Tons of dummies have probably lost some important crap while trying to swim.
+Um montão de imbecis devem ter perdido umas coisas importantes enquanto nadavam.
 It's the same way in Alola.
-It's the same way in Alola.
+Também é assim em Alola.
 C'moooooooon, champ. Don't mess with me like that.
-C'moooooooon, champ. Don't mess with me like that.
+Qual foooi, brooooo. Não brinca comigo desse jeito.
 We owe you one kid. We can't get you a ticket since that would be, like, suuuuuuper illegal.
-We owe you one kid. We can't get you a ticket since that would be, like, suuuuuuper illegal.
+A gente te deve uma, pivete. Infelizmente, não podemos te dar uma passagem, porque seria, tipo, suuuuuuuper ilegal.
 But we owe you one. A non-illegal one.
-But we owe you one. A non-illegal one.
+Mas a gente te deve uma. Uma que não seja ilegal.
 Well hello, young one.
-Well hello, young one.
+Ora, olá, jovem.
 I'm rather spiritless right now. Not many people appreciate the noble history of Galar, I suppose.
-I'm rather spiritless right now. Not many people appreciate the noble history of Galar, I suppose.
+Estou um tanto desanimado no momento. Suponho que não sejam muitas as pessoas que apreciam a nobre história de Galar.
 Would you fancy a battle? If you win, I'll gift you one of these Galarica Wreaths.
-Would you fancy a battle? If you win, I'll gift you one of these Galarica Wreaths.
+Você gostaria de uma batalha? Se você ganhar, te darei um destes Adornos De Galanoz de presente.
 You can use it to evolve certain Pokemon.
-You can use it to evolve certain Pokemon.
+Você pode usá-lo para evoluir certos Pokémon.
 All of this stuff on display are replicas anyways, so don't worry about wrecking the place.
-All of this stuff on display are replicas anyways, so don't worry about wrecking the place.
+Essas coisas em exposição são todas réplicas, de qualquer maneira, então não fique com medo de quebrar algo.
 Very well then. They pay me by the hour, so I can stay here as long as I want.
-Very well then. They pay me by the hour, so I can stay here as long as I want.
+Tudo bem, então. Eles me pagam por hora, entãp posso ficar aqui por quanto tempo quiser.
 Wonderful! Let's get started.
-Wonderful! Let's get started.
+Ótimo! Vamos começar.
 Fantastic showing! You deserve this.
-Fantastic showing! You deserve this.
+Fantástica apresentação! Você merece isto.
 You're a fantastic battler!
-You're a fantastic battler!
+Você treina muito bem seus Pokémon!
 I can see you're busy now.
-I can see you're busy now.
+Posso notar que você tem vários compromissos no momento.
 When you're ready, you should take a trip to Galar.
-When you're ready, you should take a trip to Galar.
+Quanto estiver livre, deveria fazer uma viagem a Galar.
 I'm sure the Trainers there would appreciate having you.
-I'm sure the Trainers there would appreciate having you.
+Tenho certeza que os Treinadores de lá ficariam felizes em te conhecer.
 I just came back from a trip to Alola with some of my co-workers.
-I just came back from a trip to Alola with some of my co-workers.
+Acabei de voltar de uma viagem para Alola com alguns dos meus colegas de trabalho.
 I wanted to catch some Pokemon to help with my dance routines, so I caught a few Oricorio.
-I wanted to catch some Pokemon to help with my dance routines, so I caught a few Oricorio.
+Queria alguns Pokémon que me ajudassem em minhas práticas de dança, então capturei alguns Oricorios.
 Unfortunately, my sound system broke on the flight back, so now I need to either get a new system or have a Pokemon do it.
-Unfortunately, my sound system broke on the flight back, so now I need to either get a new system or have a Pokemon do it.
+Infelizmente, meu equipamento de som quebrou durante o vôo de volta. Agora, preciso arranjar um equipamento novo ou pedir para algum Pokémon fazer esse papel.
 I'd probably need a Pokemon with the Loud ability. If you've got one, I'll trade you one of the Oricorio I caught.
-I'd probably need a Pokemon with the Loud ability. If you've got one, I'll trade you one of the Oricorio I caught.
+Eu provavelmente precisaria de um Pokémon com a habilidade "Barulhento". Se você tiver um, te darei um dos Oricorios que capturei.
 A new sound system it is...
-A new sound system it is...
+Vou arranjar um equipamento novo, então...
 Asking my manager for another huge purchase is gonna suck...
-Asking my manager for another huge purchase is gonna suck...
+Pedir para o meu gerente fazer mais uma compra grande vai ser um saco...
 Oh wow! Yeah, that Pokemon is perfect!
-Oh wow! Yeah, that Pokemon is perfect!
+Ah, uau! Sim, esse Pokémon é perfeito!
 This Pokemon is exactly what I needed.
-This Pokemon is exactly what I needed.
+Esse Pokémon é exatamente o que eu estava precisando!
 Thanks for the help, gotta get back to work now.
-Thanks for the help, gotta get back to work now.
+Obrigada pela ajuda. Tenho que voltar ao trabalho agora.
 Travelling the globe really puts everything in perspective.
-Travelling the globe really puts everything in perspective.
+Viajar pelo mundo realmente coloca as coisas em perspectiva.
 This young lass I met in Alola -- Lainie...? I think was her name.
-This young lass I met in Alola -- Lainie...? I think was her name.
+Uma moça que conheci em Alola — Lainie...? Acho que era esse o nome dela.
 She really was a curious character, but she gave me some amazing advice...
-She really was a curious character, but she gave me some amazing advice...
+Era uma figura bem excêntrica, mas ela me deu uns conselhos incríveis.
 Anyways, I uh... got to go.
-Anyways, I uh... got to go.
+Enfim, eu, hã... tenho que ir.
 I've been on an journey all around the world to hone my artistic talents.
-I've been on an journey all around the world to hone my artistic talents.
+Tenho estado em uma jornada ao redor do mundo para aprimorar meus talentos artísticos.
 If you have a Vivillon, I could change its pattern to one from just about anywhere!
-If you have a Vivillon, I could change its pattern to one from just about anywhere!
+Se você tiver uma Vivillon, posso mudar o padrão das asas dela para um de praticamente de qualquer outro lugar!
 Fantastic! A true work of art, if I do say so myself.
-Fantastic! A true work of art, if I do say so myself.
+Fantástico! Uma verdadeira obra de arte, modéstia à parte.
 That's alright. Sometimes natural is best, after all!
-That's alright. Sometimes natural is best, after all!
+Não tem problema. Às vezes, o natural é melhor, afinal de contas!
 It flutters its Fancy-patterned wings!
-It flutters its Fancy-patterned wings!
+Ela bate suas lindas asas decoradas!
 This Old Amber has been carved into a relief of a dog-like Pokémon.
-This Old Amber has been carved into a relief of a dog-like Pokémon.
+Esse Âmbar Velho foi esculpido para se parecer com um Pokémon canino.
 Lined with classic literature.
-Lined with classic literature.
+Preenchida com literatura clássica.
 Most of the spines look uncracked.
-Most of the spines look uncracked.
+A maioria das lombadas parecem não ter marcas de uso.
 This plant looks well-pruned.
-This plant looks well-pruned.
+Esta planta parece bem cuidada.
 A note identifies this as a Galarica shrub.
-A note identifies this as a Galarica shrub.
+Uma anotação a identifica como um arbusto de Galanoz.
 It looks like some twigs have been snapped off.
-It looks like some twigs have been snapped off.
+Parece que alguns galhos foram podados.
 A painting of the countryside from a cottage window.
-A painting of the countryside from a cottage window.
+Uma pintura de uma zona rural vista da janela de um chalé.
 Flocks of Wooloo mirror the clouds in the sky.
-Flocks of Wooloo mirror the clouds in the sky.
+Rebanhos de Wooloo espelham as nuvens do céu.
 Ahem.
 Ahem.
 Pardon, that's my tea you're eying.
-Pardon, that's my tea you're eying.
+Perdão, este chá que você está espiando é meu.
 I'd offer to brew you a cup, had I a kettle on me.
-I'd offer to brew you a cup, had I a kettle on me.
+Lhe ofereceria uma xícara, mas não tenho uma chaleira.
 Dash it all, I've had enough!
-Dash it all, I've had enough!
+Ora, chega! Cansei disso!
 That's MY tea you're ogling!
-That's MY tea you're ogling!
+O chá que você está cobiçando é MEU!
 I'm not sure why you're so fixated on it, but I simply cannot drink it with you staring like that.
-I'm not sure why you're so fixated on it, but I simply cannot drink it with you staring like that.
+Não sei o motivo de tanta obsessão, mas simplesmente não consigo bebê-lo com você me encarando desse jeito.
 The gentleman behind the counter sputters a bit, but decides it's not worth it to chastise you.
-The gentleman behind the counter sputters a bit, but decides it's not worth it to chastise you.
+O cavalheiro do outro lado do balcão gagueja um pouco, mas acaba decidindo que não vale a pena te repreender.
 The King and First Champion of Galar.
-The King and First Champion of Galar.
+O Rei e Primeiro Medalhista De Galar.
 ...at least according to the plaque.
-...at least according to the plaque.
+...pelo menos, é isso que a placa diz.
 You see your reflection on the glass of the clock, as time ticks on.
-You see your reflection on the glass of the clock, as time ticks on.
+Enquanto o tempo passa, você vê seu reflexo no vidro do relógio.
 A fancy pinboard, decorated with pictures of tropical sun.
-A fancy pinboard, decorated with pictures of tropical sun.
+Um quadro chique de avisos. Está decorado com fotos de um sol tropical.
 Alongside the pictures are various pricing plans.
-Alongside the pictures are various pricing plans.
+Ao lado das fotos, há vários planos de pagamento.
 This statue's smile feels benevolent and kind.
-This statue's smile feels benevolent and kind.
+O sorriso desta estátua te passa uma sensação de benevolência e gentileza.
 It peers down at you protectively.
-It peers down at you protectively.
+Ela te encara de forma protetora.
 This statue's smile feels malicious.
-This statue's smile feels malicious.
+O sorriso desta estátua te dá uma sensação de desconforto.
 It looms over you like it intends to devour you whole.
-It looms over you like it intends to devour you whole.
+Ela se eleva sobre você como se pretendesse te devorar completamente.
 A tall pillar with a celestial symbol on top.
-A tall pillar with a celestial symbol on top.
+Um pilar alto com um símbolo celestial no topo.
 A sign claims it's a scale replica of a pillar found at the Altar of the Moone!
-A sign claims it's a scale replica of a pillar found at the Altar of the Moone!
+Uma placa diz que é uma réplica em escala de um pilar encontrado no Altar Lunar!
 A sign claims it's a scale replica of a pillar found at the Altar of the Sunne!
-A sign claims it's a scale replica of a pillar found at the Altar of the Sunne!
+Uma placa diz que é uma réplica em escala de um pilar encontrado no Altar Solar!
 A globe, with Makya and various other regions highlighted.
-A globe, with Makya and various other regions highlighted.
+Um globo. Makya e várias outras regiões estão destacadas.
 It shows the most common shipment routes between them.
-It shows the most common shipment routes between them.
+Ele mostra as rotas de carregamento mais comuns entre elas.
 A display of colorful brochures.
-A display of colorful brochures.
+Uma exposição de folhetos coloridos.
 Some are focused on regional battle specialties, while others highlight nature and culture.
-Some are focused on regional battle specialties, while others highlight nature and culture.
+Alguns focam em especialidades regionais de batalha, enquanto outros dão destaque à natureza e à cultura.
 This plant is fake.
-This plant is fake.
+Esta planta é falsa.
 Its leaves are made of cheap plastic.
-Its leaves are made of cheap plastic.
+Suas folhas são feitas de plástico barato.
 These flowers have a distinctive smell.
-These flowers have a distinctive smell.
+Estas flores têm um cheiro bem peculiar.
 It almost reminds you of perfume...
-It almost reminds you of perfume...
+Ele quase te lembra de perfume...
 These flowers are rustling slightly...
-These flowers are rustling slightly...
+Estas flores estão farfalhando levemente...
 ...a Flabébé peeks out of hiding!
-...a Flabébé peeks out of hiding!
+...uma Flabébé sai de seu escoderijo!
 A painting of a Pokéball in the process of being made.
-A painting of a Pokéball in the process of being made.
+Uma pintura de uma Pokébola está sendo pintada.
 A machine is about to join the top and bottom halves together.
-A machine is about to join the top and bottom halves together.
+Uma máquina está prestes a juntar as partes de cima e de baixo.
 A painting of a garden.
-A painting of a garden.
+Uma pintura de um jardim.
 The closer you look, the more Fairy-types you see!
-The closer you look, the more Fairy-types you see!
+Quanto mais você olha, mais tipos Fada encontra!
 This looks like an abstract painting of a garden.
-This looks like an abstract painting of a garden.
+Parece uma pintura abstrata de um jardim.
 On closer inspection, it's a painting of Vivillion's wings!
-On closer inspection, it's a painting of Vivillion's wings!
+Olhando mais de perto, é uma pintura das asas de uma Vivillon!
 It's full of packaging.
-It's full of packaging.
+Está cheia de pacotes.
 These crates are covered in stickers.
-These crates are covered in stickers.
+Estas caixas estão cobertas de adesivos.
 It looks like imports from Orre go through heavy screening.
-It looks like imports from Orre go through heavy screening.
+Parece que importações de Orre passam por uma triagem rigorosa.
 Several different drawings of cheerful travel agency rooms.
-Several different drawings of cheerful travel agency rooms.
+Vários desenhos diferentes de salas felizes de agências de turismo.
 If these are serving as inspiration, this room has a long way to go.
-If these are serving as inspiration, this room has a long way to go.
+Se eles estão aqui para servir de inspiração, esta sala ainda tem muito caminho pela frente.
 Nothing's on display yet.
-Nothing's on display yet.
+Nada está à mostra ainda.
 Someone left a half-empty can of lemonade on one of the shelves.
-Someone left a half-empty can of lemonade on one of the shelves.
+Alguém deixou uma jarra meio vazia de limonada em uma das prateleiras.
 Nah.
-Nah.
+Nem.
 Sure.
-Sure.
+Tá bom.
 No thanks.
-No thanks.
+Não, valeu.
 [Map160]
 A small feeding bowl, refilled as needed by the Estate Caretaker.
 Um pequeno pote de ração, preenchido quando necessário pelo Cuidador da Propriedade.
@@ -42436,7 +42436,7 @@ Long-term View
 Loose Cannon
 Loose Cannon
 Loud
-Loud
+Barulhento
 Loud Sleeper
 Loud Sleeper
 Lucky Charm
