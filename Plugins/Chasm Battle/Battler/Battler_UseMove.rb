@@ -452,8 +452,16 @@ class PokeBattle_Battler
                 target.damageState.messagesPerHit = !multiHitAesthetics
             end
             # Record that Parental Bond applies, to weaken the second attack
-            user.applyEffect(:ParentalBond, 3) if move.canParentalBond?(user, targets)
-            user.applyEffect(:Diffraction, 3) if move.canDiffract?(user, targets)
+            if move.canParentalBond?(user, targets)
+                user.applyEffect(:ParentalBond, 3)
+                user.aiLearnsAbility(:PARENTALBOND) if user.hasActiveAbility?(:PARENTALBOND)
+                user.aiLearnsAbility(:STRIKETWICE) if user.hasActiveAbility?(:STRIKETWICE)
+                user.aiLearnsAbility(:RINGWORK) if user.hasActiveAbility?(:RINGWORK)
+            end
+            if move.canDiffract?(user, targets)
+                user.applyEffect(:Diffraction, 3)
+                user.aiLearnsAbility(:DIFFRACTION)
+            end
             # Process each hit in turn
             # Skip all hits if the move is being magic coated, magic bounced, or magic shielded
             # Capture original user before any hit effects that might trigger Eject Pack
@@ -778,15 +786,16 @@ class PokeBattle_Battler
                     b.damageState.unaffected = true
                 end
             end
+            # If failed, trigger effectsOnMiss and display miss messages
+            showedMessage = false
+            targets.each do |b|
+                next if !b.damageState.missed || b.damageState.magicCoat
+                pbMissMessage(move, user, b) unless move.pbRepeatHit? && showedMessage # Dragon Darts only shows one failure message
+                showedMessage = true
+                pbEffectsOnMiss(user, b, move)
+            end
             # If failed against all targets
             if !targets.empty? && numTargets == 0 && !move.worksWithNoTargets?
-                showedMessage = false
-                targets.each do |b|
-                    next if !b.damageState.missed || b.damageState.magicCoat
-                    pbMissMessage(move, user, b) unless move.pbRepeatHit? && showedMessage # Dragon Darts only shows one failure message
-                    showedMessage = true
-                    pbEffectsOnMiss(user, b, move)
-                end
                 move.pbCrashDamage(user)
                 move.pbAllMissed(user, targets)
                 user.pbItemHPHealCheck

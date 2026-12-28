@@ -119,7 +119,8 @@ end
 class PokeBattle_AI_GROUDON < PokeBattle_AI_Boss
     def initialize(user, battle)
         super
-        @wholeRound += %i[ERUPTION PRECIPICEBLADES WARPINGCORE]
+        user.pokemon.ability_index = 0
+        @wholeRound += %i[ERUPTION EARTHQUAKE WARPINGCORE]
 
         @warnedIFFMove.add(:ERUPTION, {
             :condition => proc { |_move, _user, _target, battle|
@@ -130,7 +131,7 @@ class PokeBattle_AI_GROUDON < PokeBattle_AI_Boss
             },
         })
 
-        @warnedIFFMove.add(:PRECIPICEBLADES, {
+        @warnedIFFMove.add(:EARTHQUAKE, {
             :condition => proc { |_move, _user, _target, battle|
                 next battle.turnCount % 3 == 0
             },
@@ -153,7 +154,8 @@ end
 class PokeBattle_AI_KYOGRE < PokeBattle_AI_Boss
     def initialize(user, battle)
         super
-        @wholeRound += %i[WATERSPOUT ORIGINPULSE SEVENSEASEDICT]
+        user.pokemon.ability_index = 0
+        @wholeRound += %i[WATERSPOUT TSUNAMI SEVENSEASEDICT]
 
         @warnedIFFMove.add(:WATERSPOUT, {
             :condition => proc { |_move, _user, _target, battle|
@@ -164,12 +166,12 @@ class PokeBattle_AI_KYOGRE < PokeBattle_AI_Boss
             },
         })
 
-        @warnedIFFMove.add(:ORIGINPULSE, {
+        @warnedIFFMove.add(:SURF, {
             :condition => proc { |_move, _user, _target, battle|
                 next battle.turnCount % 3 == 0
             },
             :warning => proc { |_move, user, _targets, _battle|
-                _INTL("{1} is gathering energy for an attack!", user.pbThis)
+                _INTL("Devastating waves are forming around {1}!", user.pbThis(true))
             },
         })
 
@@ -666,11 +668,11 @@ class PokeBattle_AI_WAILORD < PokeBattle_AI_Boss
 end
 
 class PokeBattle_AI_SAWSBUCK < PokeBattle_AI_Boss
-    FORM_0_MOVESET = %i[PLAYROUGH SEASONSEND].freeze
-    FORM_1_MOVESET = %i[WHIPKICK SEASONSEND].freeze
-    FORM_2_MOVESET = %i[TRAMPLE SEASONSEND].freeze
-    FORM_3_MOVESET = %i[GLACIALRAM SEASONSEND].freeze
-    MOVESETS = [FORM_0_MOVESET, FORM_1_MOVESET, FORM_2_MOVESET, FORM_3_MOVESET].freeze
+    FORM_0_MOVESET = %i[PLAYROUGH SEASONSEND]
+    FORM_1_MOVESET = %i[WHIPKICK SEASONSEND]
+    FORM_2_MOVESET = %i[TRAMPLE SEASONSEND]
+    FORM_3_MOVESET = %i[GLACIALRAM SEASONSEND]
+    MOVESETS = [FORM_0_MOVESET, FORM_1_MOVESET, FORM_2_MOVESET, FORM_3_MOVESET]
 
     def initialize(user, battle)
         super
@@ -685,12 +687,12 @@ class PokeBattle_AI_SAWSBUCK < PokeBattle_AI_Boss
 end
 
 class PokeBattle_AI_ROTOM < PokeBattle_AI_Boss
-    FORM_1_MOVESET = %i[HEATWAVE ARCLAMP].freeze
-    FORM_2_MOVESET = %i[SURF ARCLAMP].freeze
-    FORM_3_MOVESET = %i[FROSTBREATH THUNDERBOLT].freeze
-    FORM_4_MOVESET = %i[AIRSLASH THUNDERBOLT].freeze
-    FORM_5_MOVESET = %i[PETALTEMPEST ARCLAMP].freeze
-    MOVESETS = [FORM_1_MOVESET, FORM_2_MOVESET, FORM_3_MOVESET, FORM_4_MOVESET, FORM_5_MOVESET].freeze
+    FORM_1_MOVESET = %i[HEATWAVE ARCLAMP]
+    FORM_2_MOVESET = %i[SURF ARCLAMP]
+    FORM_3_MOVESET = %i[FROSTBREATH THUNDERBOLT]
+    FORM_4_MOVESET = %i[AIRSLASH THUNDERBOLT]
+    FORM_5_MOVESET = %i[PETALTEMPEST ARCLAMP]
+    MOVESETS = [FORM_1_MOVESET, FORM_2_MOVESET, FORM_3_MOVESET, FORM_4_MOVESET, FORM_5_MOVESET]
 
     def apply_form_moveset(user)
         newMoveset = MOVESETS[user.form - 1].clone
