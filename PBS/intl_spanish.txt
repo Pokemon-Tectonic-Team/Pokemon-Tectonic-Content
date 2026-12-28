@@ -33956,8 +33956,6 @@ Gravity
 Gravedad
 Mud Shot
 Disparo Lodo
-Precipice Blades
-Filo del Abismo
 Sandsear Storm
 Simún de Arena
 Scorching Sands
@@ -34222,8 +34220,6 @@ Life Dew
 Gota Vital
 Liquidation
 Hidroariete
-Origin Pulse
-Pulso Primigenio
 Razor Shell
 Concha Filo
 Scald
@@ -34496,8 +34492,6 @@ Confide
 Confidencia
 Crunch
 Triturar
-Darkest Lariat
-Lariat Oscuro
 Dark Pulse
 Pulso Umbrío
 Fake Tears
@@ -34728,8 +34722,12 @@ Aura Storm
 Tormenta Aural
 Bar
 Veto
+Battle Bellow
+Battle Bellow
 Bear Hug
 Abrazo de Oso
+Berserker Scream
+Berserker Scream
 Breakdance
 Breakdance
 Built Different
@@ -34758,6 +34756,12 @@ Front Kick
 Patada Frontal
 Nerve Block
 Bloqueo Nervioso
+Overawe
+Overawe
+Rapid Ki Combo
+Rapid Ki Combo
+Ray of Rage
+Ray of Rage
 Righteous Kick
 Patada Justiciera
 Scuffle
@@ -34768,12 +34772,18 @@ Sleepwalk Strike
 Golpe Sonámbulo
 Smash
 Desmoronar
+Smiting Light
+Smiting Light
 Stand Together
 Estar Unidos
 Threefold Volley
 Ráfaga Triple
 Valor Bolt
 Descarga de Valor
+War Cry
+War Cry
+Warrior Dance
+Warrior Dance
 Whip Trance
 Ráfaga Látigo
 Whirlwind Kick
@@ -35412,6 +35422,8 @@ Tide Pull
 A La Deriva
 Torrent Scythe
 Guadaña Torrencial
+Tsunami
+Tsunami
 Wakeful Tide
 Ola Desvelada
 Waterlog
@@ -35880,6 +35892,8 @@ Lunatic Pulse
 Lunatic Pulse
 Lurk
 Merodear
+Malicious Moonsault
+Malicious Moonsault
 Mass Destruction
 Destrucción Masiva
 Midnight Hunt
@@ -36561,8 +36575,6 @@ Gravity is intensified for five turns, grounding all Pokémon, doubling weight, 
 La gravedad es intensificada durante cinco turnos, tumbando a Pokémon que estén en el aire y, duplicando peso y la precisión de todo movimiento.
 The user attacks by shooting a beam of mud at the target. It also lowers the target's Speed by two steps.
 The user attacks by shooting a beam of mud at the target. It also lowers the target's Speed by two steps.
-The user attacks its foes by manifesting the power of the land in fearsome blades of stone.
-El usuario ataca a su objetivo manifestando el poder de la tierra en filos gigantes.
 The user wraps foes in fierce winds and searingly hot sand. This has a 30% chance to burn.
 El usuario atrapa a rivales en feroces vientos y arena abrasadora. Tiene un 30% de probabilidad de quemar.
 Throws scorching sand at the target to attack. This has a 10% chance to burn.
@@ -36821,8 +36833,6 @@ The user scatters mysterious water around and heals itself and allies by 25% of 
 El usuario esparce una misteriosa agua que restaura el 25% de los PS totales de sí mismo y el de sus aliados.
 Slams into the target using an aquatic blast with a 20% chance to lower Defense.
 El usuario ataca al objetivo con un poder acuático. Tiene un 20% de probabilidad de disminuir la Defensa del objetivo.
-The user attacks opposing Pokémon with a pulse of water which glows a deep and brilliant blue.
-El usuario dispara una gran cantidad de rayos de luz azules al lado contrario.
 The user cuts the foe with sharp shells. This has a 50% chance to lower Defense.
 El usuario corta a su objetivo con unas conchas afiladas. Tiene un 50% de probabilidad de disminuir la Defensa del objetivo.
 The user shoots boiling hot water at its target. This has a 30% chance to burn.
@@ -37085,8 +37095,6 @@ The user tells the target a secret, lowering its Sp. Atk by three steps. This mo
 El usuario le cuenta un secreto a su objetivo, disminuyendo su Ataque Especial tres grados. Casi siempre va primero.
 The user crunches up the target with sharp fangs. This has a 20% chance to lower Defense.
 El usuario aplasta al objetivo con afilados colmillos. Tiene un 20% de probabilidad de disminuir Defensa.
-The user swings both arms and hits the target. Ignores the target's stat step changes.
-El usuario gira ambos brazos y golpea al objetivo. Ignora los cambios de stats del objetivo.
 The user releases an aura imbued with dark thoughts. This has a 40% chance to flinch the target.
 El usuario libera un aura llena de pensamientos negativos. Tiene un 40% de probabilidad de amedrentar al objetivo.
 The user feigns crying to worry the target, lowering its Sp. Def by four steps.
@@ -37313,8 +37321,12 @@ This Pokémon charges up for a turn, then releases a powerful beam of aura. This
 El Pokémon carga por un turno, luego dispara un poderoso rayo de aura en el segundo. Es más poderoso cuanto menos PS tenga el usuario.
 The target is barred by rules which prevent it from using off-type moves for three more turns.
 El usuario veta al objetivo de usar movimientos que no sean de su propio tipo durante tres turnos.
+Anticipating battle, the user lets out an ear-piercing scream. This deals 50% more damage on the user's first turn out.
+Anticipating battle, the user lets out an ear-piercing scream. This deals 50% more damage on the user's first turn out.
 The user hugs the target intensely, trapping and binding it for three turns.
 El usuario abraza al objetivo con fuerza, atrapándolo y dañándolo durante tres turnos.
+Overcome with lust for battle, the user splits the air with a strong roar. This deals double damage on the user's first turn out.
+Overcome with lust for battle, the user splits the air with a strong roar. This deals double damage on the user's first turn out.
 The user improvises a dance, raising its two weakest stats by three steps.
 El usuario improvisa un baile, aumentando sus dos stats más débiles tres grados.
 The user flexes its rocky skin, raising its Attack and Defense by two steps and gaining the Rock-type.
@@ -37343,6 +37355,12 @@ The user strikes the target with a basic frontal kicking technique.
 El usuario ataca al objetivo con una patada frontal básica.
 The user strikes the target's pressure points with precise punches, numbing it.
 El usuario ataca los puntos de presión del objetivo con golpes precisos, aturdiéndolo.
+Attacks the target and overwhelms its confidence. Lowers the target's Attack by two steps.
+Attacks the target and overwhelms its confidence. Lowers the target's Attack by two steps.
+The user looses a barrage of energy blasts that multi-hit two to five times.
+The user looses a barrage of energy blasts that multi-hit two to five times.
+The user unleashes its anger in a beam of crimson light. It becomes taunted for the next three turns, and loses 10% of its total HP.
+The user unleashes its anger in a beam of crimson light. It becomes taunted for the next three turns, and loses 10% of its total HP.
 A kick that can also eliminate trapping and hazards afflicting your side. Also raises user's Speed.
 Una patada que puede eliminar trampas en tu lado y liberarte. También aumenta la Velocidad del usuario.
 The user grabs the target, slamming both of them into the ground. The user takes 20% recoil.
@@ -37353,12 +37371,18 @@ The user mimics Kung Fu techniques while sleeping. This move can only be used wh
 El usuario imita técnicas de Kung Fu en sus sueños. Este movimiento solo puede ser usado estando dormido.
 The user attacks with a strong punch. This has a 20% chance to lower Defense.
 El usuario ataca con un fuerte puño. Tiene un 20% de probabilidad de disminuir la Defensa del objetivo.
+The user shoots a ray of light to bring justice to evil. Deals 50% more damage versus Dark-types.
+The user shoots a ray of light to bring justice to evil. Deals 50% more damage versus Dark-types.
 The user holds fast with its teammates, raise its Defense by three steps, and its allies' by one.
 El usuario se sujeta a sus aliados, aumentando su Defensa tres grados, y la de sus aliados uno.
 The user shoots three arrows made of Aura with extreme precision. Can random critical hit.
 El usuario dispara tres flechas aurales con extrema precisión. Puede dar un golpe crítico.
 The user manifests a bolt of pure courage. This has a 20% chance of raising the user's Sp. Atk.
 El usuario manifiesta un estallido de puro coraje. Tiene un 20% de probabilidad de aumentar el Ataque Especial del usuario.
+The user lets out a shrill war cry, causing pain to the target.
+The user lets out a shrill war cry, causing pain to the target.
+The user shocks the opposing side with an intense war dance. This lowers their Attack and Sp. Atk.
+The user shocks the opposing side with an intense war dance. This lowers their Attack and Sp. Atk.
 The user relentlessly rampages with its whip-like hands for two turns. Each hit will always be a critical hit.
 El usuario ataca inexorablemente con sus látigos, arrasando durante dos turnos. Siempres es crítico.
 The user kicks while rotating at high speed, dashing across the battlefield to deal damage to all nearby battlers.
@@ -37991,6 +38015,8 @@ The user wields tidal power to grab at the target. This has a 10% chance to wate
 El usuario emplea el poder de las olas para agarrar al objetivo. Esto tiene un 10% de probabilidad de embeber al objetivo.
 The user uses a jet of water like a sword and attacks by slashing. Can random critical hit.
 El usuario usa un jet acuático como una espada para atacar. Puede dar un golpe crítico.
+The user foretells a devastating flood. Two turns later, a towering tsunami crashes down on all near opponents.
+The user foretells a devastating flood. Two turns later, a towering tsunami crashes down on all near opponents.
 The user wakes to unleash devastating tides. Can only be used while asleep, and wakes the user up.
 The user wakes to unleash devastating tides. Can only be used while asleep, and wakes the user up.
 The target is doused with water in order to waterlog it.
@@ -38449,6 +38475,8 @@ The target is struck by a pulse of insane thoughts. During moonglow, the target 
 The target is struck by a pulse of insane thoughts. During moonglow, the target also hits itself in confusion.
 The user hides stealthily, charging and becoming hidden, then strikes on the second turn.
 El usuario se esconde, volviéndose invulnerable, y luego ataca en el segundo turno.
+The user strengthens its body and crashes into the target with full force. Can't miss and skips protections. Only one use per battle.
+The user strengthens its body and crashes into the target with full force. Can't miss and skips protections. Only one use per battle.
 The user emits a wave of anxious feelings which overwhelms all nearby Pokémon, taking 50% recoil.
 El usuario emite una onda de sentimientos ansiosos para abrumar a todos los Pokémon a su alrededor, recibiendo 50% de daño de retroceso.
 Summons moonglow for eight turns and raises the user's Attack by two steps.
@@ -41525,8 +41553,6 @@ Comatose
 Letargo Perenne
 Competitive
 Tenacidad
-Contrary
-Respondón
 Cotton Down
 Pelusa
 Cud Chew
@@ -41799,6 +41825,8 @@ Afrotection
 Afrotección
 Afterimage
 Ninjutsu
+Aftershock
+Aftershock
 Aggravate
 Agravar
 All-Consuming
@@ -42027,8 +42055,6 @@ Dominating
 Dominante
 Domineering
 Autoritario
-Double Check
-Comprobación
 Dragon's Blood
 Sangre Dracónica
 Dragon Slayer
@@ -42669,6 +42695,8 @@ Resolute
 Resoluto
 Resonant
 Resonante
+Ring Work
+Ring Work
 Roaring Flame
 Llama Rugiente
 Roast
@@ -43009,6 +43037,8 @@ Warping Effect
 Efecto Cambiante
 Waterfall Conditioning
 Adepto Entre Cataratas
+Wave Bringer
+Wave Bringer
 Weathered
 Aclimatado
 Well Rounded
@@ -43092,8 +43122,6 @@ This Pokémon is always drowsing, and attacks without waking.
 Este Pokémon siempre está somnoliento, y ataca sin despertarse.
 Raises this Pokémon's Sp. Atk by four steps when a stat is lowered by a foe.
 Aumenta el Ataque Especial de este Pokémon cuatro grados cuando una estadística es disminuida por un rival.
-Makes this Pokémon's stat changes have an opposite effect.
-Hace que los cambios de estadísticas de este Pokémon tengan el efecto contrario.
 Lowers everyone else's Speed by two steps when this Pokémon is hit by an attack.
 Baja la Velocidad de todos los demás Pokémon dos grados cuando este Pokémon es atacado.
 When this Pokémon eats a Berry, it will regurgitate that Berry at the end of the next turn and eat it one more time.
@@ -43356,6 +43384,8 @@ Protects this Pokémon from recoil damage. This Pokémon doesn't trigger items, 
 Protege al Pokémon del daño de retroceso. El Pokémon no activa objetos, habilidades o efectos del objetivo que golpee.
 This Pokémon slips past all types of Spikes hazards. Deals 50% more damage to targets that switched in this turn.
 Este Pokémon ignora todo tipo de púas en el campo. Sus ataques lidian un 50% más daño a enemigos cambiados en el turno.
+This Pokemon's Ground-type attacks are repeated at the end of the turn at half power.
+This Pokemon's Ground-type attacks are repeated at the end of the turn at half power.
 HP-fraction-based damage effects deal 35% more damage to opponents.
 Efectos de daño que se basan en fracciones de los PS del rival son un 35% más fuertes.
 When another Pokémon faints, this Pokémon consumes their item, ability, and stat steps.
@@ -43584,8 +43614,6 @@ Raises this Pokémon's Attack and Defense after knocking out any Pokémon.
 Al debilitar cualquier Pokémon, aumenta tanto el Ataque como la Defensa de este Pokémon un grado.
 This Pokémon takes 50% less move damage when HP is full. Can't be dizzied.
 Reduce el daño que este Pokémon recibe por movimientos un 50% cuando sus PS están al máximo. No puede ser mareado.
-This Pokémon deals 50% more damage to targets who have already taken damage this turn.
-Los movimientos de este Pokémon son un 50% más fuertes contra objetivos que ya han recibido daño en el mismo turno.
 Reduces the damage of each hit against this Pokémon by an amount equal to its level.
 Reduce el daño de cada golpe contra este Pokémon por el mismo número que su nivel.
 This Pokémon is immune to Dragon-type moves. Deals double damage to Dragon-types.
@@ -44222,6 +44250,8 @@ This Pokémon is immune to Dark-type and Bug-type moves.
 Este Pokémon es inmune a movimientos tipo Siniestro y Bicho.
 This Pokémon's spread moves hitting multiple targets deal 50% more damage.
 Movimientos de este Pokémon que golpean múltiples oponentes son potenciados un 50% al hacerlo.
+In Rooms, each of this Pokémon's hits is followed by an extra hit at 25% power.
+In Rooms, each of this Pokémon's hits is followed by an extra hit at 25% power.
 This Pokémon's special moves have a 30% chance to burn targets.
 Este Pokémon tiene un 30% de probabilidad de quemar al objetivo al usar un movimiento especial.
 When this Pokémon eats a Berry, it raises its Attack and Sp. Atk by two steps.
@@ -44560,6 +44590,8 @@ Double this Pokémon's Sp. Def in eclipse.
 Duplica la Defensa Especial de este Pokémon en un eclipse.
 Boosts this Pokémon's Speed by 50% in rainstorm. Can't miss during rainstorm.
 Aumenta la Velocidad de este Pokémon un 50% en tormenta de lluvia. No puede fallar dentro de esta.
+Upon entry, this Pokémon uses Tsunami.
+Upon entry, this Pokémon uses Tsunami.
 This Pokémon is immune to weather downsides, and takes 20% less damage from attacks during weather.
 Este Pokémon es inmune a los aspectos negativos de los climas, y recibe 20% menos de daño si cualquier clima está presente.
 Boosts the power of all tagged moves of this Pokémon by 20%.
@@ -65310,6 +65342,18 @@ But it failed, since there are no valid choices in {1}!
 But it failed, since there are no valid choices in {1}!
 {1} stretched out its arms to guard {2}!
 {1} stretched out its arms to guard {2}!
+Trade for Origin Ore
+Trade for Origin Ore
+But it failed, since {1} can't be numbed!
+But it failed, since {1} can't be numbed!
+But it failed, since {1} can't be leeched!
+But it failed, since {1} can't be leeched!
+Tsunami
+Tsunami
+{1} senses a great wave approaching!
+{1} senses a great wave approaching!
+Devastating waves are forming around {1}!
+Devastating waves are forming around {1}!
 [27]
 0
 Animated
@@ -67163,6 +67207,12 @@ FrigidReflection
 Reflección Frígida
 GutPunch
 GutPunch
+Aftershock Move ID
+Aftershock Move ID
+Aftershock Used
+Aftershock Used
+Aftershock Target
+Aftershock Target
 Spray and Pray
 Bombardeo Masivo
 Curled Up
