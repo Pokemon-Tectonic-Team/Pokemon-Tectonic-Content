@@ -5996,7 +5996,7 @@ Quer dizer, dá uma olhada nisso.
 See how easy that was?
 Viu como isso foi fácil?
 Aren't computers rad? With enough work, it seems like they can do anything!
-Computadores não são de mais? Com os ajustes certos, parece que eles são capazes de fazer qualquer coisa!
+Computadores não são demais? Com os ajustes certos, parece que eles são capazes de fazer qualquer coisa!
 Of course, learning how to make them do what we want is the hard part...
 Claro, saber como fazê-los fazer o que queremos é a parte difícil...
 We host a Porygon on our local network to help with file organization.
@@ -11089,219 +11089,219 @@ A small feeding bowl, refilled as needed by the Estate Caretaker.
 Um pequeno pote de ração, preenchido quando necessário pelo Cuidador da Propriedade.
 [Map165]
 Me and me crew host a Fishing Contest in an ocean preserve on Makya's eastern shore.
-Me and me crew host a Fishing Contest in an ocean preserve on Makya's eastern shore.
+A tripulação e eu promovemos um Concurso De Pesca em uma reserva oceânica na costa leste de Makya.
 You'll earn a prize depending on the best creature yer capable of haulin' in.
-You'll earn a prize depending on the best creature yer capable of haulin' in.
+O prêmio depende da melhor criatura que você for capaz de fisgar.
 Only condition is ya' bring your own Pokeballs and ya' pitch in $1000 for fuelin' costs.
-Only condition is ya' bring your own Pokeballs and ya' pitch in $1000 for fuelin' costs.
+A única condição é que você traga suas próprias Pokébolas e contribua com $1000 para cobrir o gasto de combustível;
 \PN hands over $1000.
-\PN hands over $1000.
+\PN entrega $1000.
 You don't have enough for it.
-You don't have enough for it.
+Você não tem dinheiro suficiente.
 What, lost all yer money in a shipwreck?
-What, lost all yer money in a shipwreck?
+Que foi, perdeu o seu dinheiro em um naufrágio?
 Ay, that's too bad.
-Ay, that's too bad.
+Ah, é uma pena.
 Boss loves to bring us out to crazy spots to catch rare Pokemon.
-Boss loves to bring us out to crazy spots to catch rare Pokemon.
+O chefe adora levar a gente para uns lugares malucos para capturarmos Pokémon raros.
 A few weeks ago we were facing 20 meter waves.
-A few weeks ago we were facing 20 meter waves.
+Há algumas semanas, a gente tava enfrentando ondas de 20 metros de altura.
 That was a crazy ride, but boss got us through it.
-That was a crazy ride, but boss got us through it.
+Foi uma loucura, mas o chefe conseguiu tirar a gente daquela situação.
 The fishing spot we found is great, but the storms are ferocious.
-The fishing spot we found is great, but the storms are ferocious.
+O lugar que a gente encontrou é ótimo para pescar, mas as tempestades são ferozes.
 During one of the worst ones, I swear I saw a massive Pokemon inside one of the waves.
-During one of the worst ones, I swear I saw a massive Pokemon inside one of the waves.
+Durante uma das piores, eu juro que vi um enorme Pokémon dentro de uma das ondas.
 It had to be almost 5 meters long.
-It had to be almost 5 meters long.
+Ele tinha quase 5 metros de comprimento.
 It wasn't a Wailord, that's for sure.
-It wasn't a Wailord, that's for sure.
+Não foi um Wailord, disso eu tenho certeza.
 Being a cook on a ship is hard work.
-Being a cook on a ship is hard work.
+Ser um cozinheiro em um navio não é nada fácil.
 All that rocking back and forth can lead to tons of spills if you're not careful.
-All that rocking back and forth can lead to tons of spills if you're not careful.
+Todo aquele bamboleio para frente e para trás pode te fazer derramar tudinho se não tomar cuidado.
 I keep myself rooted by using one of these.
-I keep myself rooted by using one of these.
+Eu me mantenho firme no chão usando isto aqui.
 It'll be hard to do anything except standing still, but it gets the job done.
-It'll be hard to do anything except standing still, but it gets the job done.
+Vai ser bem difícil fazer qualquer coisa que não seja ficar no lugar, mas isso aí dá pro gasto.
 You ever think about becoming an electrician?
-You ever think about becoming an electrician?
+Já considerou virar eletricista?
 We could sure use one on the ship...
-We could sure use one on the ship...
+A gente definitivamente tá precisando no navio...
 We hope you enjoy your trip to The Aquatopia Menagerie.
-We hope you enjoy your trip to The Aquatopia Menagerie.
+Esperamos que goste de sua viagem à Coleção De Aquatopia.
 While it is encouraged to interact with the Pokemon, bringing them outside of their designated pool is strictly prohibited.
-While it is encouraged to interact with the Pokemon, bringing them outside of their designated pool is strictly prohibited.
+Apesar de encorajarmos interações com os Pokémon, tirá-los de suas respectivas piscinas é estritamente proibido.
 If you're interested in taking part in the Ocean Fishing Contest, speak to The Captain in the western room.
-If you're interested in taking part in the Ocean Fishing Contest, speak to The Captain in the western room.
+Se você tem interesse em participar no Concurso De Pesca Oceânica, fale com O Capitão na sala a oeste.
 Aquatopia hires a few Trainers to take care of the Pokemon here.
-Aquatopia hires a few Trainers to take care of the Pokemon here.
+Aquatopia contrata alguns Treinadores para cuidar dos Pokémons daqui.
 While Water-type Pokemon have similar needs, there are some specifics to freshwater and saltwater care.
-While Water-type Pokemon have similar needs, there are some specifics to freshwater and saltwater care.
+Apesar de Pokémon do tipo Água terem necessidades parecidas entre si, existem algumas nuances para cuidar Pokémon de água doce ou de água salgada.
 I love swimming with the Pokemon!
-I love swimming with the Pokemon!
+Eu amo nadar com os Pokémon!
 Sometimes I touch the Qwilfish and it hurts!
-Sometimes I touch the Qwilfish and it hurts!
+Às vezes eu toco no Qwilfish e dói!
 Hey, don't run when near a pool.
-Hey, don't run when near a pool.
+Ei, não corra enquanto está perto de uma piscina.
 Slips and falls are one of the most common causes of pool injuries.
-Slips and falls are one of the most common causes of pool injuries.
+Escorregões e quedas são as causas mais comuns de lesões em piscinas.
 Hey Trainer! I found this weird rock!
-Hey Trainer! I found this weird rock!
+Ei, ei! Eu encontrei esta pedra estranha!
 Want to take a look?
-Want to take a look?
+Quer dar uma olhada?
 Awwww...
-Awwww...
+Ahhhh...
 Here! Take a look!
-Here! Take a look!
+Aqui! Dá uma olhada!
 Make sure you give it back when you're done with it.
-Make sure you give it back when you're done with it.
+Devolve ela pra mim quando tiver terminado de olhar.
 Are you done looking at my cool rock?
-Are you done looking at my cool rock?
+Terminou de olhar a minha pedra maneira?
 That's cool, I'm glad you like the rock as much as me.
-That's cool, I'm glad you like the rock as much as me.
+Tudo bem. Que bom que você gosta da pedra tanto quanto eu.
 You hand back the Big Pearl.
-You hand back the Big Pearl.
+Você devolve a Pérola Grande.
 Thanks! It's a pretty cool rock, huh?
-Thanks! It's a pretty cool rock, huh?
+Obrigado! É uma pedra bem maneira, né?
 Huh? Where's my rock?
-Huh? Where's my rock?
+Hã? Cadê a minha pedra?
 Did you lose it somewhere?
-Did you lose it somewhere?
+Você perdeu ela em algum lugar?
 That's ok, just bring it back when you find it.
-That's ok, just bring it back when you find it.
+Não tem problema, só traz ela de volta quando encontrar.
 I love my rock! I'm gonna show it to my mom later!
-I love my rock! I'm gonna show it to my mom later!
+Eu amo a minha pedra! Vou mostrar ela pra minha mãe depois!
 I'm having fun hanging out here, but my mom packed too much in my lunch.
-I'm having fun hanging out here, but my mom packed too much in my lunch.
+Tô me divertindo à beça por aqui, mas a minha mãe colocou coisas demais no meu lanche.
 Want some?
-Want some?
+Quer um pouco?
 Ah, ok. I guess you aren't hungry.
-Ah, ok. I guess you aren't hungry.
+Ah, tá bom. Você não deve estar com fome.
 Cool. Here ya go.
-Cool. Here ya go.
+Legal. Pega aí.
 It's my favorite combo.
-It's my favorite combo.
+É a minha combinação favorita.
 That was a pretty satisfying lunch.
-That was a pretty satisfying lunch.
+Esse lanche tava muito gostoso.
 I kinda want to eat it again tomorrow.
-I kinda want to eat it again tomorrow.
+Acho que eu quero comer outro igual amanhã.
 Heh.
 Heh.
 I could sense your darkness the minute you entered this place.
-I could sense your darkness the minute you entered this place.
+Fui capaz de sentir a sua escuridão no momento em que entrou neste lugar.
 \PN, wasn't it? You do seem like the type of Trainer I'm looking for.
-\PN, wasn't it? You do seem like the type of Trainer I'm looking for.
+\PN, não é? Você parece ser o tipo de pessoa que estou procurando.
 One that can stand the cold, crushing depths of battle. One that flows through the night like a stalking Gliscor.
-One that can stand the cold, crushing depths of battle. One that flows through the night like a stalking Gliscor.
+Alguém capaz de resistir às profundezas frias e esmagadoras da batalha. De fluir pela noite como um Gliscor à espreita.
 Are you ready to show your overwhelming darkness in full force? Are you ready to face my pressure?
-Are you ready to show your overwhelming darkness in full force? Are you ready to face my pressure?
+Vai me mostrar toda a força dessa sua esmagadora escuridão? Vai encarar a minha pressão?
 Very well! But be wary that when darkness meets darkness, the yearning to battle does not cease!
-Very well! But be wary that when darkness meets darkness, the yearning to battle does not cease!
+Pois bem! Mas esteja ciente de que, quando escuridão encontra escuridão, o anseio pela batalha não vai embora!
 Then come forth, my challenger!
-Then come forth, my challenger!
+Então dê um passo à frente, desafiante!
 Excellent! A true practitioner of the depths! One familiar with the overwhelming pressure of battle!
-Excellent! A true practitioner of the depths! One familiar with the overwhelming pressure of battle!
+Excelente! Alguém verdadeiramente familiar com as profundezas! Familiar com a esmagadora pressão da batalha!
 En garde!
-En garde!
+<i>En garde!</i>
 Amazing! Your darkness is overpowering! Pulverizing! Shattering!
-Amazing! Your darkness is overpowering!  Pulverizing! Shattering!
+Fantástico! Sua escuridão é esmagadora! Pulverizante! Estilhaçante!
 You're just the type of Trainer that I'm looking for! One that can withstand dark, crushing depths.
-You're just the type of Trainer that I'm looking for! One that can withstand dark, crushing depths.
+Você é exatamente o tipo de pessoa que estou procurando! Alguém capaz de resistir às profundezas escuras e esmagadoras.
 There is a place... far from the safety of the continent.
-There is a place... far from the safety of the continent.
+Há um lugar... distante da segurança do continente.
 I once visited there to train. It is where I got my first glimpse of such crushing pressure.
-I once visited there to train. It is where I got my first glimpse of such crushing pressure.
+Uma vez fui lá para treinar. Foi onde pude vislumbrar, pela primeira vez, uma pressão tão esmagadora.
 The guardians there understand my darkness, and I think they'll appreciate yours as well.
-The guardians there understand my darkness, and I think they'll appreciate yours as well.
+Os guardiões de lá entendem minha escuridão, e acredito que gostarão da sua também.
 I've already informed them of your imminent presence. I cannot control you, but your darkness can.
-I've already informed them of your imminent presence. I cannot control you, but your darkness can.
+Já os informei de sua presença iminente. Não posso te controlar, mas sua escuridão pode.
 Go forth, and master your darkness, Trainer. Great things await you.
-Go forth, and master your darkness, Trainer. Great things await you.
+Vá em frente e domine sua escuridão, Viajante. Grandes coisas te aguardam.
 For now... I go.
-For now... I go.
+Por agora... retiro-me.
 All o' us saw a great Pokemon under the waves during one trip or another.
-All o' us saw a great Pokemon under the waves during one trip or another.
+Vimos uma grande Pokémon sob as águas durante uma de nossas viajens.
 I ordered me one o' them fancy Master Balls in case I e'er saw her again.
-I ordered me one o' them fancy Master Balls in case I e'er saw her again.
+Acabei comprando uma dessas Bolas Mestras chiques para caso eu a visse de novo.
 Been years now, since I last saw her. Thinkin' that the ocean be teachin' me a lesson.
-Been years now, since I last saw her. Thinkin' that the ocean be teachin' me a lesson.
+Já fazem anos desde a última vez que a vi. Acho que isso é o oceano me dando uma lição de moral.
 You got a spark in yer eye. Maybe it be time someone else take the mantle.
-You got a spark in yer eye. Maybe it be time someone else take the mantle.
+Você tem um brilho nos olhos. Talvez esteja na hora de alguém calçar os meus sapatos.
 Tell ye' what, I ain't drank a coffee in ages. Always thought it was nothin' but landlubber comforts.
-Tell ye' what, I ain't drank a coffee in ages. Always thought it was nothin' but landlubber comforts.
+Sabe de uma coisa? Faz muito tempo que não tomo um café. Sempre achei uma frescurite do povo que vive em terra.
 You bring me a cup, I'll give you this here Master Ball.
-You bring me a cup, I'll give you this here Master Ball.
+Se me trouxer uma xícara, te dou esta Bola Mestra aqui.
 This Master Ball won't be going nowhere. Take yer time.
-This Master Ball won't be going nowhere. Take yer time.
+Esta Bola Mestra não vai a lugar algum. Demore o quanto precisar.
 There it is! A cuppa o' Joe fer me.
-There it is! A cuppa o' Joe fer me.
+Aí está! Uma boa xícara de café para mim.
 A deal's a deal, take this Master Ball, and use her well.
-A deal's a deal, take this Master Ball, and use her well.
+Um acordo é um acordo. Pegue esta Bola Mestra e faça bom uso dela.
 Maybe one day that Pokemon will show herself to ya.
-Maybe one day that Pokemon will show herself to ya.
+Talvez, algum dia, aquela Pokémon acabe aparecendo para você.
 Hah! I like yer spirit, but ye' ain't gonna pull one over my eyes.
-Hah! I like yer spirit, but ye' ain't gonna pull one over my eyes.
+Hah! Eu gosto do seu ânimo, mas não vai conseguir me enganar.
 So? Ye' got that cup o' coffee?
-So? Ye' got that cup o' coffee?
+E então? Conseguiu aquele copo de café?
 Maybe one day you'll get a glimpse...
-Maybe one day you'll get a glimpse...
+Talvez um dia você a encontre...
 Ah, it's good to see ya again.
-Ah, it's good to see ya again.
+Ah, é bom te ver de novo.
 Here to reminisce with me about your best catch?
-Here to reminisce with me about your best catch?
+Veio aqui para relembrar comigo a sua melhor fisgada?
 Don't recognize ya. Must never have joined us on an ocean fishing trip, eh?
-Don't recognize ya. Must never have joined us on an ocean fishing trip, eh?
+Não tô te reconhecendo. Nunca fez uma viagem de pesca com a gente, né?
 Talk to the captain if you want to try.
-Talk to the captain if you want to try.
+Converse com o capitão se quiser tentar.
 I love hanging with my boy Shellder.
-I love hanging with my boy Shellder.
+Eu amo passar tempo com o meu garoto Shellder.
 He justs sits around all day and eats whatever is given to him.
-He justs sits around all day and eats whatever is given to him.
+Ele só fica de boa o dia todo e come o que a gente dá pra ele.
 I respect that, we can all learn a bit from Shellder.
-I respect that, we can all learn a bit from Shellder.
+Eu respeito isso, todos poderíamos aprender um pouco com o Shellder.
 Oh, no payment required for entry!
-Oh, no payment required for entry!
+Ah, não precisa pagar para entrar!
 This is just for the gift shop.
-This is just for the gift shop.
+Isto aqui é só pra loja de presentes.
 A stack of Magikarp plushies.
-A stack of Magikarp plushies.
+Um montinho de pelúcias de Magikarp.
 They're large enough that they'd be hard to carry around.
-They're large enough that they'd be hard to carry around.
+São grandes o bastante para parecerem difíceis de carregar por aí.
 It holds snacks you can feed to the Pokémon here.
-It holds snacks you can feed to the Pokémon here.
+Vários petiscos para alimentar os Pokémon daqui.
 Brochures advertising cruises, fishing trips, and submarine dives.
-Brochures advertising cruises, fishing trips, and submarine dives.
+Folhetos anunciando cruzeiros, viagens de pesca e mergulhos em submarinos.
 Brochures advertising other aquariums and Pokémon sanctuaries.
-Brochures advertising other aquariums and Pokémon sanctuaries.
+Folhetos anunciando outros aquários e santuários Pokémon.
 This plant is thriving in the humid air.
-This plant is thriving in the humid air.
+Esta planta está crescendo bem por causa do ar húmido.
 It's open to a forum page.
-It's open to a forum page.
+Uma página de um fórum está aberta.
 Dozens of blurry photos of a large, white Pokémon are being discussed.
-Dozens of blurry photos of a large, white Pokémon are being discussed.
+Dezenas de fotos de um enorme Pokémon branco estão sendo discutidas.
 One user insists it's a Flygon.
-One user insists it's a Flygon.
+Um usuário insiste se tratar de um Flygon.
 Fishing Contest! Sign up here!
-Fishing Contest! Sign up here!
+Concurso De Pesca! Inscreva-se aqui!
 Not really.
-Not really.
+Na verdade, não.
 Sure.
-Sure.
+Pode ser.
 No.
-No.
+Não.
 Yeah.
-Yeah.
+Sim.
 Nah.
-Nah.
+Nem.
 Sure, I guess.
-Sure, I guess.
+Tá bom, eu acho.
 Yes, to show my darkness.
-Yes, to show my darkness.
+Sim, minha escuridão.
 Don't give coffee.
-Don't give coffee.
+Não dar café.
 Give coffee.
-Give coffee.
+Dar café.
 [Map166]
 Ah, you must be the new intern.
 Ah, you must be the new intern.
@@ -11413,9 +11413,9 @@ A familiar name stands out!
 Dense books on commercial law.
 Dense books on commercial law.
 Don't give coffee.
-Don't give coffee.
+Não dar café.
 Give coffee.
-Give coffee.
+Dar café.
 [Map168]
 W-what is the meaning of this?
 W-what is the meaning of this?
@@ -19116,9 +19116,9 @@ But I've already explored all the legal ones. And most of the illegal ones.
 Maybe you could do me a favor and... make a few more?
 Maybe you could do me a favor and... make a few more?
 Don't give coffee.
-Don't give coffee.
+Não dar café.
 Give coffee.
-Give coffee.
+Dar café.
 [Map291]
 [Map292]
 [Map293]
@@ -21562,9 +21562,9 @@ Even an encounter with an Avatar can't keep me down!
 The ranger is painstakingly removing Maractus spines from the trainer's arms and back.
 The ranger is painstakingly removing Maractus spines from the trainer's arms and back.
 Don't give coffee.
-Don't give coffee.
+Não dar café.
 Give coffee.
-Give coffee.
+Dar café.
 [Map323]
 Fossil records show that Pokemon in ancient times were significantly more powerful than they are today.
 Registros de fósseis mostram que Pokémon em tempos ancestrais eram significantemente mais poderosos do que são hoje.
@@ -26584,9 +26584,9 @@ One of Probopass' mini-noses taps your shoulder, politely asking you to move out
 You can feel the heat from far enough away that you'd rather not touch it.
 You can feel the heat from far enough away that you'd rather not touch it.
 Don't give coffee.
-Don't give coffee.
+Não dar café.
 Give coffee.
-Give coffee.
+Dar café.
 [Map439]
 [Map440]
 [Map441]
@@ -63351,9 +63351,9 @@ Maybe later.
 No way.
 No way.
 Don't give coffee.
-Don't give coffee.
+Não dar café.
 Give coffee.
-Give coffee.
+Dar café.
 Your Pokémon...?
 Your Pokémon...?
 Your friends...?
