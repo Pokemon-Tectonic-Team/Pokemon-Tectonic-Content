@@ -10469,7 +10469,7 @@ Você é babaca mesmo, não é?
 You just want an opportunity to be smugly superior, like you always have.
 Você só quer uma oportunidade para ter uma vantagenzinha e ser arrogante, como sempre fez.
 Figures. The only reason you’re doing this is to get more attention from mom.
-Faz sentido. O único motivo de você estar fazendo isso é para ter mais atenção da nossa mãe. 
+Faz sentido. O único motivo de você estar fazendo isso é para ter mais atenção da nossa mãe.
 Well, go on. See how far that attitude gets you.
 Bom, vai em frente. Vamos ver até onde essa atitude vai te levar.
 I’m leaving.
@@ -10755,7 +10755,7 @@ Tivemos que bloquear todo o tráfego que vinha para cá, e agora as pessoas est�
 It might look humble, but from this place we manage the entirety of the city's traffic flow.
 É um lugar bem modesto, mas é daqui que gerenciamos todo o fluxo de tráfego da cidade.
 It's a whole lotta paperwork and a whole lot more micromanagement.
-Tem um montão de papelada para preencher e um montão ainda maior de microgerenciamento. 
+Tem um montão de papelada para preencher e um montão ainda maior de microgerenciamento.
 But without us, the city's logistics would be in utter chaos.
 Mas, sem a gente, a logística da cidade estaria em completo caos.
 Not that it already isn't, with the bridge collapse and the service tunnel to Sweetrock destroyed by plant growth.
@@ -10791,7 +10791,7 @@ Se esses forem os únicos caminhões usando a estrada, isso dá ao Controle De T
 A variety of books about transportation methods.
 Uma variedade de livros sobre meios de transporte.
 They've been so thoroughly bookmarked that they look feathered.
-As páginas foram marcadas tantas vezes que ficaram com um aspecto de pluma. 
+As páginas foram marcadas tantas vezes que ficaram com um aspecto de pluma.
 Bits of Whimsicott fluff are stuck to the tips of the leaves.
 Pedacinhos de plumagem de Whimsicott estão presos às pontas das folhas.
 [Map158]
@@ -10818,7 +10818,7 @@ Cuide bem desse Corsola, Viajante.
 You can check online for tips on caring for it.
 Você pode procurar na internet por dicas de cuidado.
 Thanks to its ability, Swoobat can wear two pieces of saftey gear! It can work on construction sites!
-Graças à sua habilidade, Swoobat pode vestir dois equipamentos de segurança! Ele pode trabalhar em canteiros de obras! 
+Graças à sua habilidade, Swoobat pode vestir dois equipamentos de segurança! Ele pode trabalhar em canteiros de obras!
 Thanks to my Swoobat's ability, it's completely code compliant for construction!
 Graças à habilidade do meu Swoobat, ele está completamente em conformidade com as normas de segurança para construção!
 Not interested.
@@ -41553,8 +41553,6 @@ Comatose
 Comatose
 Competitive
 Competitive
-Contrary
-Contrary
 Cotton Down
 Cotton Down
 Cud Chew
@@ -43124,8 +43122,6 @@ This Pokémon is always drowsing, and attacks without waking.
 This Pokémon is always drowsing, and attacks without waking.
 Raises this Pokémon's Sp. Atk by four steps when a stat is lowered by a foe.
 Raises this Pokémon's Sp. Atk by four steps when a stat is lowered by a foe.
-Makes this Pokémon's stat changes have an opposite effect.
-Makes this Pokémon's stat changes have an opposite effect.
 Lowers everyone else's Speed by two steps when this Pokémon is hit by an attack.
 Lowers everyone else's Speed by two steps when this Pokémon is hit by an attack.
 When this Pokémon eats a Berry, it will regurgitate that Berry at the end of the next turn and eat it one more time.
@@ -43376,8 +43372,8 @@ This Pokémon gains twice as many stats from leveling up. It can't have its base
 This Pokémon gains twice as many stats from leveling up. It can't have its base stats modified.
 At the end of each turn in rainstorm, each Pokémon not immune to rainstorm has their Defense and Sp. Def lowered.
 At the end of each turn in rainstorm, each Pokémon not immune to rainstorm has their Defense and Sp. Def lowered.
-After landing a super-effective or hyper-effective hit, deals 30% more damage on its next Normal-type move.
-After landing a super-effective or hyper-effective hit, deals 30% more damage on its next Normal-type move.
+After landing a super-effective or hyper-effective hit, deals 50% more damage on its next Normal-type move.
+After landing a super-effective or hyper-effective hit, deals 50% more damage on its next Normal-type move.
 Powers up this Pokémon's moves of the same type as it by 33%.
 Powers up this Pokémon's moves of the same type as it by 33%.
 Raises this Pokémon's Speed by four steps if an attack lowers its HP below half.
