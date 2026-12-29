@@ -36335,7 +36335,7 @@ The target is physically pounded with a long tail or a foreleg, etc.
 使用長長的尾巴或手等拍打對手進行攻擊。
 It enables the user to evade all attacks. It fails if used in succession.
 完全抵擋對手的攻擊。連續使出則容易失敗。
-The user lunges at the target at a speed that makes it almost invisible. It is sure to strike first.
+The user lunges at the target at a speed that makes it almost invisible. This attack strikes before most other moves.
 以迅雷不及掩耳之勢撲向對手。必定能夠先制攻擊。
 A spin attack that can also eliminate trapping and hazards afflicting your side. Also raises the user's Speed.
 一種旋轉攻擊，可以消除對我方的束縛和陷阱類效果。同時增加使用者的速度1級。
@@ -36589,7 +36589,7 @@ This move also hits Pokémon that are in the air. Those Pokémon are knocked dow
 可以擊中浮在空中的精靈。空中的對手被擊落後，會掉到地面。
 The user attacks with a wave that crawls along the ground. Those it hits are trapped.
 使用者用波浪進行攻擊。被擊中的目標會被困住。
-The user smashes into the target at high speed. This move always goes first.
+The user smashes into the target at high speed. This attack strikes before most other moves.
 透過敏捷的動作撞擊對手，一定能先發制人進行攻擊。
 The user attacks with a prehistoric power. This has a 20% chance to raise all stats.
 用原始之力進行攻擊。20%概率增加自己所有的能力。
@@ -41553,8 +41553,6 @@ Comatose
 絕對睡眠
 Competitive
 好勝
-Contrary
-唱反調
 Cotton Down
 棉絮
 Cud Chew
@@ -43124,8 +43122,6 @@ This Pokémon is always drowsing, and attacks without waking.
 總是半夢半醒的狀態，絕對不會醒來。可以就這麼睡著進行攻擊。
 Raises this Pokémon's Sp. Atk by four steps when a stat is lowered by a foe.
 如果能力被減小，特攻就會極大幅增加。
-Makes this Pokémon's stat changes have an opposite effect.
-能力的變化發生逆轉，原本增加時會減小,而原本減小時會增加。
 Lowers everyone else's Speed by two steps when this Pokémon is hit by an attack.
 受到攻擊後撒下棉絮，大幅度減小除自己以外的所有精靈的速度。
 When this Pokémon eats a Berry, it will regurgitate that Berry at the end of the next turn and eat it one more time.
@@ -43376,8 +43372,8 @@ This Pokémon gains twice as many stats from leveling up. It can't have its base
 This Pokémon gains twice as many stats from leveling up. It can't have its base stats modified.
 At the end of each turn in rainstorm, each Pokémon not immune to rainstorm has their Defense and Sp. Def lowered.
 在暴雨的每個回合結束時，每個不免疫暴雨的負面效果的精靈的雙防減小1級。
-After landing a super-effective or hyper-effective hit, deals 30% more damage on its next Normal-type move.
-After landing a super-effective or hyper-effective hit, deals 30% more damage on its next Normal-type move.
+After landing a super-effective or hyper-effective hit, deals 50% more damage on its next Normal-type move.
+After landing a super-effective or hyper-effective hit, deals 50% more damage on its next Normal-type move.
 Powers up this Pokémon's moves of the same type as it by 33%.
 與自身同屬性的技能威力增加33%。
 Raises this Pokémon's Speed by four steps if an attack lowers its HP below half.
