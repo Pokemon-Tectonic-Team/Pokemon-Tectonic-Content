@@ -368,7 +368,7 @@ Event 25 "Vivillon styler" at 16,11
       Step Down
       Step Up
       Step Left
-    Text "I've been on an journey all around the"
+    Text "I've been on a journey all around the"
     Text+ "world to hone my artistic talents."
     Text "If you have a Vivillon, I could change its"
     Text+ "pattern to one from just about anywhere!"
@@ -540,7 +540,7 @@ Event 48 "EV048" at 13,10
 Event 49 "EV049" at 16,10
   Page
     Text "This looks like an abstract painting of a garden."
-    Text "On closer inspection, it's a painting of Vivillion's "
+    Text "On closer inspection, it's a painting of Vivillon's "
     Text+ "wings!"
 
 Event 50 "EV050" at 20,13
