@@ -11418,25 +11418,25 @@ Give coffee.
 Dar café.
 [Map168]
 W-what is the meaning of this?
-W-what is the meaning of this?
+O-o que significa isso?
 You said we had privacy!
-You said we had privacy!
+Você nos disse que teríamos privacidade!
 We did. That detective might have a lackey now.
-We did. That detective might have a lackey now.
+Nós tínhamos. Aquela detetive deve ter ajudantes agora.
 Though, they can't possibly be a threat. They don't have enough Pokemon!
-Though, they can't possibly be a threat. They don't have enough Pokemon!
+Todavia, acho que esta pessoa não é uma ameaça. Nem mesmo tem Pokémon suficientes!
 Now get out, and stay out!
-Now get out, and stay out!
+Agora suma daqui. E não volte mais!
 No matter. You three, take care of them.
-No matter. You three, take care of them.
+Não importa. Vocês três, cuidem disso.
 It appears our business here has concluded.
-It appears our business here has concluded.
+Parece que nossos negócios por aqui chegaram ao fim.
 Gentlemen, it is time to take our leave.
-Gentlemen, it is time to take our leave.
+Cavalheiros, é hora de nos retirarmos.
 You. Follow me.
-You. Follow me.
+Você. Siga-me.
 These flowers are a little dry.
-These flowers are a little dry.
+Estas flores estão um pouco secas.
 [Map169]
 A small feeding bowl, refilled as needed by the Estate Caretaker.
 Um pequeno pote de ração, preenchido quando necessário pelo Cuidador da Propriedade.
