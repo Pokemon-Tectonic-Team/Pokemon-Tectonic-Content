@@ -11335,83 +11335,83 @@ You touch a leaf and realize it's plastic.
 Você toca uma folha e percebe que é feita de plástico.
 [Map167]
 Tell the client that he needs those documents or I can't help him!
-Tell the client that he needs those documents or I can't help him!
+Diga ao cliente que ele vai precisar daqueles documentos. Caso contrário, não consigo ajudá-lo!
 ...
 ...
 What? No, some idiot is staring at me.
-What? No, some idiot is staring at me.
+Quê? Não, tem alguém me encarando aqui. Que idiota.
 I don't know! Must be some new intern or something.
-I don't know! Must be some new intern or something.
+Eu sei lá! Deve estar fazendo estágio ou coisa assim.
 There's gotta be some loophole here...
-There's gotta be some loophole here...
+Tem que ter alguma brecha legal aqui...
 Hey, you're the new intern right?
-Hey, you're the new intern right?
+Opa, você tá em estágio, né?
 Well, first task. Get me some coffee.
-Well, first task. Get me some coffee.
+Bom, tarefa número um: me traz um cafezinho.
 I don't care how or where. Chop chop.
-I don't care how or where. Chop chop.
+Não ligo para como nem onde. Anda, vai.
 You got the coffee?
-You got the coffee?
+Você trouxe o café?
 You're lucky you're unpaid.
-You're lucky you're unpaid.
+Você tem sorte que a gente já não te paga nada.
 Thanks.
-Thanks.
+Valeu.
 Nice one, real funny.
-Nice one, real funny.
+Haha, muito engraçado.
 What? You expected something?
-What? You expected something?
+Que foi? Tava esperando alguma coisa?
 You're unpaid.
-You're unpaid.
+A gente não te paga.
 Your reward is the experience.
-Your reward is the experience.
+Sua recompensa é a experiência.
 Don't cause any trouble.
-Don't cause any trouble.
+Não arranja nenhuma confusão.
 Names are written under almost every day.
-Names are written under almost every day.
+Nomes estão escritos sob quase todos os dias.
 Several notes are about the weaknesses of various clients.
-Several notes are about the weaknesses of various clients.
+Muitas destas notas são sobre as fraquezas de vários clientes.
 ...none of them are names you know.
-...none of them are names you know.
+...nenhum deles são nomes que você conhece.
 The title "Protection Rackets for Dummies" stands out to you.
-The title "Protection Rackets for Dummies" stands out to you.
+O título "Esquemas de Extorsão para Novatos" chama a sua atenção.
 Binders thick with paperwork.
-Binders thick with paperwork.
+Pastas cheias de papelada.
 'Ey, this is private!
-'Ey, this is private!
+Ei, isto é privado!
 He turns the screen away from you.
-He turns the screen away from you.
+Ele esconde a tela de você.
 You're almost entirely sure he's doing a crossword.
-You're almost entirely sure he's doing a crossword.
+Você tem quase certeza de que ele estava jogando palavras cruzadas.
 A half-finished crossword is still on the screen.
-A half-finished crossword is still on the screen.
+Um jogo incompleto de palavras cruzadas ainda está na tela.
 "Insurance: The Easiest Coverup"
-"Insurance: The Easiest Coverup"
+"Seguros: O Disfarce Mais Fácil"
 You pick up the book and the sleeve slips off!
-You pick up the book and the sleeve slips off!
+Você pega o livro e a capa desliza para fora!
 "Blackmail: How to Get Rich Quick"
-"Blackmail: How to Get Rich Quick"
+"Chantagem: Como Enriquecer Rápido"
 Sst! Hands off!
-Sst! Hands off!
+Ô, ô! Tira a mão!
 He moves the phone reciever back to his ear.
-He moves the phone reciever back to his ear.
+Ele leva o gancho do telefone de volta à orelha.
 Sorry 'bout that, some people don't understand the concept of personal property. Anyways...
-Sorry 'bout that, some people don't understand the concept of personal property. Anyways...
+Desculpe por isso, tem gente que não entende o que "propriedade pessoal" significa. Enfim...
 There's so many tabs open, you can't even see the icons.
-There's so many tabs open, you can't even see the icons.
+Há tantas abas abertas que você nem consegue ver os ícones.
 You sneak a peek at an open email.
-You sneak a peek at an open email.
+Você espia um e-mail que está aberto.
 "Keep an eye out for that ranger, she might hire someone to sneak around."
-"Keep an eye out for that ranger, she might hire someone to sneak around."
+"Fica de olho naquela Ranger, pode ser que ela contrate alguém para se infiltrar".
 ...you casually walk away.
-...you casually walk away.
+...você sai de perto casualmente.
 Someone has hastily scribbled over the laptop screen with a sharpie.
-Someone has hastily scribbled over the laptop screen with a sharpie.
+Alguém rabiscou a tela do notebook com muita pressa usando caneta permanente.
 A familiar name stands out!
-A familiar name stands out!
+Um nome familiar chama a sua atenção.
 "Don't even try to mess with Tamarind. Threats don't mean anything to her."
-"Don't even try to mess with Tamarind. Threats don't mean anything to her."
+"Nem tente mexer com a Tamarind. Ameaças não significam nada para ela."
 Dense books on commercial law.
-Dense books on commercial law.
+Livros densos sobre direito comercial.
 Don't give coffee.
 Não dar café.
 Give coffee.
