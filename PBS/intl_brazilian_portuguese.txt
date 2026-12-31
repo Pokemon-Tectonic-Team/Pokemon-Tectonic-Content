@@ -11304,35 +11304,35 @@ Give coffee.
 Dar café.
 [Map166]
 Ah, you must be the new intern.
-Ah, you must be the new intern.
+Ah, me disseram que tinha alguém novo em estágio. É você?
 Come on in.
-Come on in.
+Pode entrar.
 Huh? Do you work here?
-Huh? Do you work here?
+Hã? Você trabalha aqui?
 Ya don't?
-Ya don't?
+Não?
 Scram, then. Employees only up here.
-Scram, then. Employees only up here.
+Então mete o pé. Só funcionários podem subir.
 "Aegis Insurance, proud to protect you!"
-"Aegis Insurance, proud to protect you!"
+"Seguradora Aegis, te protegendo com orgulho!"
 A gaudy copper statue of an Aegislash in Shield Form.
-A gaudy copper statue of an Aegislash in Shield Form.
+Uma estátua chique de cobre de um Aegislash em sua Forma Escudo.
 It looks like it has seen better days.
-It looks like it has seen better days.
+Parece que já teve dias melhores.
 Hey. Wanna play some Voltorb Flip?
-Hey. Wanna play some Voltorb Flip?
+Opa. Quer jogar um pouquinho de Giratorb?
 I got nothin' to give you for winnin', so it'd be just for the joy of it.
-I got nothin' to give you for winnin', so it'd be just for the joy of it.
+Não tenho nada para te dar se ganhar, então seria realmente só por diversão.
 Alright, let's get started!
-Alright, let's get started!
+Beleza, vamos começar!
 Oh yeah, a good bit of fun that was.
-Oh yeah, a good bit of fun that was.
+Ah, sim. Foi bem divertido.
 Well, see ya.
-Well, see ya.
+Bem, té mais.
 Can't fault ya. Game's addictin'.
-Can't fault ya. Game's addictin'.
+Não julgo. O jogo é viciante.
 You touch a leaf and realize it's plastic.
-You touch a leaf and realize it's plastic.
+Você toca uma folha e percebe que é feita de plástico.
 [Map167]
 Tell the client that he needs those documents or I can't help him!
 Tell the client that he needs those documents or I can't help him!
