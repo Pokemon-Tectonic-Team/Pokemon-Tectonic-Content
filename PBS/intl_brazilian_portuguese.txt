@@ -11445,49 +11445,49 @@ A small feeding bowl, refilled as needed by the Estate Caretaker.
 Um pequeno pote de ração, preenchido quando necessário pelo Cuidador da Propriedade.
 [Map171]
 Take a seat.
-Take a seat.
+Sente-se.
 Let me heal your Pokemon first, as a token of goodwill.
-Let me heal your Pokemon first, as a token of goodwill.
+Deixe-me curar seus Pokémon primeiro, como um gesto de boa vontade.
 If you want something to take down the company, you can try to take it from me.
-If you want something to take down the company, you can try to take it from me.
+Se você quer algo para conseguir derrubar a empresa, pode tentar tirar de mim.
 But I want to make a deal.
-But I want to make a deal.
+Mas quero fazer um acordo.
 I want to go clean. I'll admit that I'm way over my head.
-I want to go clean. I'll admit that I'm way over my head.
+Quero sair dessa vida. Admito que me meti em algo muito além da minha capacidade.
 If you let me keep the evidence, I'll shut down the whole thing myself.
-If you let me keep the evidence, I'll shut down the whole thing myself.
+Se me deixar ficar com as provas, eu mesma encerro as atividades.
 Everything will be done. You'll never hear from me again.
-Everything will be done. You'll never hear from me again.
+Vou encerrar tudo. Você nunca mais vai ouvir falar de mim.
 And I'll throw in a rare Pokemon to sweeten the deal. A Rotom, to be specific.
-And I'll throw in a rare Pokemon to sweeten the deal.  A Rotom, to be specific.
+E vou até oferecer um Pokémon raro para melhorar o acordo. Um Rotom, especificamente.
 I won't just give it to you. You'll have to take it by force.
-I won't just give it to you. You'll have to take it by force.
+Não vou simplesmente dar elas a você. Vai ter que tirá-las de mim à força.
 Alright. You've got me beat. Can't say I didn't try.
-Alright. You've got me beat. Can't say I didn't try.
+Ok. Você venceu. Pelo menos eu tentei.
 Here. It's all yours.
-Here. It's all yours.
+Aqui. É toda sua.
 I'm gonna have to make a few calls. I'm sure someone will find me eventually.
-I'm gonna have to make a few calls. I'm sure someone will find me eventually.
+Vou ter que fazer algumas ligações. Tenho certeza que, uma hora ou outra, alguém vai me encontrar.
 Thank you. You won't regret this choice.
-Thank you. You won't regret this choice.
+Agradeço. Você não se arrependerá desta escolha.
 And this Pokemon took a pretty penny to get, but it wasn't honest money anyways.
-And this Pokemon took a pretty penny to get, but it wasn't honest money anyways.
+E este Pokémon custou bem caro, mas não era dinheiro honesto, de qualquer forma.
 I'll make sure not to repeat the same mistakes again.
-I'll make sure not to repeat the same mistakes again.
+Prometo não cometer os mesmos erros de novo.
 A calendar so full, most of the events are abbreviated.
-A calendar so full, most of the events are abbreviated.
+Um calendário tão lotado que a maioria dos eventos estão abreviados.
 A painting of the view outside the office.
-A painting of the view outside the office.
+Uma pintura da vista do lado de fora do escritório.
 A safety net of important contacts.
-A safety net of important contacts.
+Uma rede de segurança de contatos importantes.
 Seems like a lot of government officials in other regions owe favors.
-Seems like a lot of government officials in other regions owe favors.
+Parece que vários oficiais de governos de outras regiões estão devendo favores.
 The computer is password protected.
-The computer is password protected.
+O computador está protegido por senha.
 I'm taking the evidence.
-I'm taking the evidence.
+Vou ficar com as provas.
 I'll let you walk.
-I'll let you walk.
+Vou deixar você escapar.
 [Map172]
 A small feeding bowl, refilled as needed by the Estate Caretaker.
 Um pequeno pote de ração, preenchido quando necessário pelo Cuidador da Propriedade.
@@ -64021,7 +64021,7 @@ Sure, I'll take the place.
 Onwards! Into battle!
 Onwards! Into battle!
 Whatd'ya say?
-Whatd'ya say?
+O que me diz?
 Not Now
 Not Now
 Skwovet
