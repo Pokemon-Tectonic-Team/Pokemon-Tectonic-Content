@@ -26349,15 +26349,15 @@ No
 Não
 [Map429]
 Multiple copies of the same sign, all advertising an insurance package deal that will be available in the future.
-Multiple copies of the same sign, all advertising an insurance package deal that will be available in the future.
+Múltiplas cópias da mesma placa, todas anunciando um plano de seguros que estará disponível no futuro.
 Someone must have wheeled these boxes down and forgotten them.
-Someone must have wheeled these boxes down and forgotten them.
+Alguém deve ter trazido estas caixas aqui para baixo e as esquecido.
 This large crate seems extremely suspicious.
-This large crate seems extremely suspicious.
+Esta caixa grande parece extremamente suspeita.
 These crates feel suspicious.
-These crates feel suspicious.
+Estas caixas parecem suspeitas.
 This crate actually feels pretty normal.
-This crate actually feels pretty normal.
+Esta caixa parece normal, na verdade.
 [Map430]
 Fear, guilt, and shame - a trinity of self-imposed suffering.
 Medo, culpa e vergonha - uma trindade de sofrimento autoinflingido.
